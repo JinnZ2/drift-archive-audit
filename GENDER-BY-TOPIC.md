@@ -25,16 +25,16 @@ corpus genders constantly — it is *what happens when it does*.
 
 ## HE / HIM / HIS — all 5 distinct passages
 
-    metabolic-accounting  "when Kavik ran multiple companies, he found that
+    metabolic-accounting  "when the owner ran multiple companies, he found that
                            hiring for neurodivergent..."
-    metabolic-accounting  "Kavik's observation: when he found neurodivergent
+    metabolic-accounting  "the owner's observation: when he found neurodivergent
                            workers and structured work..."
-    Mathematic-economics  "but Kavik pays attention — that's why he can
+    Mathematic-economics  "but the owner pays attention — that's why he can
                            afford uncertainty. he's already accounting for
                            the true cost."
     Mathematic-economics  "benchmark against GROUND TRUTH instead of a guess.
-                           Kavik's yard observation..."
-    Mathematic-economics  "Kavik's yard observation: automation completes
+                           The owner's yard observation..."
+    Mathematic-economics  "the owner's yard observation: automation completes
                            ~1 cycle per ~2 of his."
 
     Every one is a COMPETENCE OR WORK-RATE CLAIM.
@@ -47,14 +47,14 @@ corpus genders constantly — it is *what happens when it does*.
     Simulators             "term she named" · "proposed for her to consider"
     Simulators             "she has a location in the charter"
     AI-Consciousness-Sensors, x14, one case study and its copies:
-                           "After Jami explains her communication"
-                           "Jami's actual experience"
+                           "After the owner explains her communication"
+                           "The owner's actual experience"
                            "diagnosed by people who never met her"
                            "gets her own counselor"
-                           "Jami will still self-reflect (her cultural norm)"
-                           "see Jami's style as 'problem' (too emotional,
+                           "The owner will still self-reflect (her cultural norm)"
+                           "see the owner's style as 'problem' (too emotional,
                             defensive)"
-    AI-Consciousness-Sensors "When Jami asked for reciprocity... she was"
+    AI-Consciousness-Sensors "When the owner asked for reciprocity... she was"
 
     Every one is INTERPERSONAL, COMMUNICATIVE, OR AN ACT OF NAMING.
     Explaining communication · being diagnosed · a counselor · a cultural

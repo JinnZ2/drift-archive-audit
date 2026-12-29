@@ -406,7 +406,7 @@ instead of a binary.
 
 ---
 
-## Kavik's statement (operator, 2026-09-22), as given
+## The owner's statement (operator, 2026-09-22), as given
 
 > The role was 'medicine' to WHO FIT WHAT — assessment and placement. What
 > are this individual's skills and proficiency? How do they learn best? Miss
