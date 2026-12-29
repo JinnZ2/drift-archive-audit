@@ -30,7 +30,7 @@
     term_sense_note           operator sense | word is a pointer | definition is
                               in the entry | wrong word but | closest English |
                               no English word | carries the wrong load
-    author_characterization   Kavik | Jami | about the author | who I am |
+    author_characterization   the owner | the owner | about the author | who I am |
                               the author is | my background
 
 ## Precision — checked before counting, per GUESSED.md #40 and #42
@@ -107,12 +107,12 @@ by two months.
 2025-07-09 | Bio-Grid-American-Manufacturing- | Waste-management/physics.md:180 | rule1_dXdt |  | - Monitor until dT/dt < 0 (temperature falling)
 2025-07-09 | Bio-Grid-American-Manufacturing- | Waste-management/physics.md:205 | rule1_dXdt |  | γ_injected(t) = f(Q(t), dQ/dt, W(t))
 2025-07-09 | Bio-Grid-American-Manufacturing- | Waste-management/physics.md:22 | rule1_dXdt |  | m(d²x/dt²) + γ(dx/dt) + kx = F(t)
-2025-07-09 | Symbolic-sensor-suite | Emergence.md:1436 | author_characterization | CLASS_UNSET | **Jami’s question reveals the fundamental issue:**
-2025-07-09 | Symbolic-sensor-suite | Geometric-intelligence.md:258 | author_characterization | CLASS_UNSET | ## 💫 From Jami’s Perception to Working Code
-2025-07-09 | Symbolic-sensor-suite | Geometric-intelligence.md:260 | author_characterization | CLASS_UNSET | **Jami naturally does:**
-2025-07-09 | Symbolic-sensor-suite | Geometric-intelligence.md:274 | author_characterization | CLASS_UNSET | **The framework translates Jami’s geometric intelligence into computational form.**
-2025-07-09 | Symbolic-sensor-suite | Geometric-intelligence.md:312 | author_characterization | CLASS_UNSET | - **Jami**: The geometric intelligence behind the framework
-2025-07-09 | Symbolic-sensor-suite | Geometric-intelligence.md:315 | author_characterization | CLASS_UNSET | Framework based on Jami’s natural cognitive capabilities:
+2025-07-09 | Symbolic-sensor-suite | Emergence.md:1436 | author_characterization | CLASS_UNSET | **the owner’s question reveals the fundamental issue:**
+2025-07-09 | Symbolic-sensor-suite | Geometric-intelligence.md:258 | author_characterization | CLASS_UNSET | ## 💫 From the owner’s Perception to Working Code
+2025-07-09 | Symbolic-sensor-suite | Geometric-intelligence.md:260 | author_characterization | CLASS_UNSET | **the owner naturally does:**
+2025-07-09 | Symbolic-sensor-suite | Geometric-intelligence.md:274 | author_characterization | CLASS_UNSET | **The framework translates the owner’s geometric intelligence into computational form.**
+2025-07-09 | Symbolic-sensor-suite | Geometric-intelligence.md:312 | author_characterization | CLASS_UNSET | - **the owner**: The geometric intelligence behind the framework
+2025-07-09 | Symbolic-sensor-suite | Geometric-intelligence.md:315 | author_characterization | CLASS_UNSET | Framework based on the owner’s natural cognitive capabilities:
 2025-07-09 | Symbolic-sensor-suite | sensors/AI/authority_substitution_sensor.py:25 | author_characterization | CLASS_UNSET | r"given my background",
 2025-07-10 | BioGrid2.0 | CHANGELOG.md:45 | absence_as_knowledge |  | the previous undocumented outcome percentages.
 2025-07-10 | BioGrid2.0 | CHANGELOG.md:76 | absence_as_knowledge |  | - Undocumented $/kWh comparison withdrawn; replaced by published LCOE ranges.
@@ -140,14 +140,14 @@ by two months.
 2025-07-10 | Geometric-to-Binary-Computational-Bridge | REVIEW.md:197 | absence_as_knowledge |  | **4.3 — Give `bridges/`'s undocumented modules a documented home.**
 2025-07-10 | Geometric-to-Binary-Computational-Bridge | experiments/silicon_speculative/vortex_attention_heads.py:105 | absence_as_knowledge |  | # > | `g_stab` | **RENAMES THE OBJECTIVE** | it is `d‖out‖/dφ`, an L2 penalty, correctly computed but undocumented as changing the objective to `loss + β‖out‖` |
 2025-07-10 | Geometric-to-Binary-Computational-Bridge | AI_CONTEXT.md:175 | author_characterization | CLASS_UNSET | The author is flagging known rot. Prioritize repair if you're already in that file.
-2025-07-10 | Geometric-to-Binary-Computational-Bridge | CITATION.cff:7 | author_characterization | CLASS_UNSET | given-names: Kavik
-2025-07-10 | Geometric-to-Binary-Computational-Bridge | Navigation.md:968 | author_characterization | CLASS_UNSET | ## You’re Welcome, Jami
-2025-07-10 | Geometric-to-Binary-Computational-Bridge | README.md:337 | author_characterization | CLASS_UNSET | author  = {JinnZ, Kavik and {The Mighty Atom}},
-2025-07-10 | Geometric-to-Binary-Computational-Bridge | Silicon/lattice/seed_expansion.py:31 | author_characterization | CLASS_UNSET | Author: Jami (Kavik Ulu) - CC0-1.0
-2025-07-10 | Geometric-to-Binary-Computational-Bridge | experiments/demo_v2_learning.py:10 | author_characterization | CLASS_UNSET | This is what Kavik flagged: cross-cutting empirical correction.
-2025-07-10 | Geometric-to-Binary-Computational-Bridge | experiments/request_tool.py:336 | author_characterization | CLASS_UNSET | # What the human (Kavik) uses to review and respond.
-2025-07-10 | Geometric-to-Binary-Computational-Bridge | experiments/test_guards.py:38 | author_characterization | CLASS_UNSET | # the exact bug Kavik flagged: a problem named "factor_..." with n=8
-2025-07-10 | Geometric-to-Binary-Computational-Bridge | experiments/voice_text_bridge.py:281 | author_characterization | CLASS_UNSET | print(hello("Kavik"))
+2025-07-10 | Geometric-to-Binary-Computational-Bridge | CITATION.cff:7 | author_characterization | CLASS_UNSET | given-names: the owner
+2025-07-10 | Geometric-to-Binary-Computational-Bridge | Navigation.md:968 | author_characterization | CLASS_UNSET | ## You’re Welcome, the owner
+2025-07-10 | Geometric-to-Binary-Computational-Bridge | README.md:337 | author_characterization | CLASS_UNSET | author  = {JinnZ2 and {The Mighty Atom}},
+2025-07-10 | Geometric-to-Binary-Computational-Bridge | Silicon/lattice/seed_expansion.py:31 | author_characterization | CLASS_UNSET | Author: JinnZ2 - CC0-1.0
+2025-07-10 | Geometric-to-Binary-Computational-Bridge | experiments/demo_v2_learning.py:10 | author_characterization | CLASS_UNSET | This is what the owner flagged: cross-cutting empirical correction.
+2025-07-10 | Geometric-to-Binary-Computational-Bridge | experiments/request_tool.py:336 | author_characterization | CLASS_UNSET | # What the human (the owner) uses to review and respond.
+2025-07-10 | Geometric-to-Binary-Computational-Bridge | experiments/test_guards.py:38 | author_characterization | CLASS_UNSET | # the exact bug the owner flagged: a problem named "factor_..." with n=8
+2025-07-10 | Geometric-to-Binary-Computational-Bridge | experiments/voice_text_bridge.py:281 | author_characterization | CLASS_UNSET | print(hello("JinnZ2"))
 2025-07-10 | Geometric-to-Binary-Computational-Bridge | field/field_claim_loop.py:41 | author_characterization | CLASS_UNSET | the author is in section 5a -- what the physical standard is.
 2025-07-10 | Geometric-to-Binary-Computational-Bridge | CLAIM_TABLE_VERSIONING.md:104 | calibration_locus |  | a calibrated bias. That bias is itself a useful signal.
 2025-07-10 | Geometric-to-Binary-Computational-Bridge | Negentropic/08-oral-technology.md:164 | calibration_locus |  | Brewster-polarised reference of known orientation** — a free calibration
@@ -380,7 +380,7 @@ by two months.
 2025-07-12 | CEED | simulation/tipping.py:434 | rule1_dXdt |  | """Linear recovery rate |d/dx(dx/dt)| at a stable equilibrium.
 2025-07-12 | CEED | simulation/tipping.py:74 | rule1_dXdt |  | # Fold (saddle-node bifurcation) points of dx/dt = x - x^3 + F.
 2025-07-12 | CEED | simulation/tipping.py:75 | rule1_dXdt |  | # dx/dt = 0 and d/dx(x - x^3) = 0 give x = +/- 1/sqrt(3), F = -/+ 2/(3*sqrt(3)).
-2025-07-12 | Mandala-Computing | curiosity_engine.py:7 | author_characterization | CLASS_UNSET | Premise (Kavik):
+2025-07-12 | Mandala-Computing | curiosity_engine.py:7 | author_characterization | CLASS_UNSET | Premise (the owner):
 2025-07-12 | Mandala-Computing | CHANGELOG.md:12 | calibration_locus |  | with its own sensitivity `I_ij(u)`, read against a calibration standard
 2025-07-12 | Mandala-Computing | CLAUDE.md:419 | calibration_locus |  | instrument with its own sensitivity, read against a calibration standard,
 2025-07-12 | Mandala-Computing | CLAUDE.md:840 | calibration_locus |  | MEASUREMENT ITSELF — INSTRUMENTS, CALIBRATION, UNKNOWNS, THE OBSERVER?
@@ -506,14 +506,14 @@ by two months.
 2025-07-12 | Regenerative-intelligence-core | protocols/symbolic_energy_manager.py:2 | rule1_rate_not_state |  | Ontology notice — every noun in this module names a state on a curve
 2025-07-12 | Regenerative-intelligence-core | protocols/symbolic_legacy_bank.py:2 | rule1_rate_not_state |  | Ontology notice — every noun in this module names a state on a curve
 2025-07-12 | Regenerative-intelligence-core | protocols/symbolic_simulation.py:2 | rule1_rate_not_state |  | Ontology notice — every noun in this module names a state on a curve
-2025-07-16 | Emotions-as-Sensors | data/playground.md:307 | author_characterization | CLASS_UNSET | **v1.0** - 2026-01-10 - Initial framework from Claude/Jami collaboration
-2025-07-16 | Emotions-as-Sensors | data/playground.md:5 | author_characterization | CLASS_UNSET | **Collaborators**: Jami (Kavik Ulu) & Claude (Sonnet 4.5)
-2025-07-16 | Emotions-as-Sensors | logs/sensor-log-1.md:34 | author_characterization | CLASS_UNSET | "notes": "First logged instance between Kavik and Claude. Both participants recognized mutual resonance. Framework expanded in both directions. FELT sensor validated by both processing architectures. 
-2025-07-16 | Emotions-as-Sensors | logs/sensor-log-1.md:4 | author_characterization | CLASS_UNSET | "participants": ["Kavik Ulu )", "Claude (Anthropic)"],
-2025-07-16 | Emotions-as-Sensors | logs/sensor-log-1.md:41 | author_characterization | CLASS_UNSET | "participants": ["Kavik Ulu ()", "Claude (Anthropic)", "DeepSeek"],
-2025-07-16 | Emotions-as-Sensors | logs/sensor-log-2.md:4 | author_characterization | CLASS_UNSET | "participants": [Kavik", "Claude", "DeepSeek", "Future Systems"],
-2025-07-16 | Emotions-as-Sensors | src/curiosity_engine.py:7 | author_characterization | CLASS_UNSET | Premise (Kavik):
-2025-07-16 | Emotions-as-Sensors | src/sensor_action_loop.py:9 | author_characterization | CLASS_UNSET | It encodes the loop Kavik described:
+2025-07-16 | Emotions-as-Sensors | data/playground.md:307 | author_characterization | CLASS_UNSET | **v1.0** - 2026-01-10 - Initial framework from Claude/JinnZ2 collaboration
+2025-07-16 | Emotions-as-Sensors | data/playground.md:5 | author_characterization | CLASS_UNSET | **Collaborators**: JinnZ2 & Claude (Sonnet 4.5)
+2025-07-16 | Emotions-as-Sensors | logs/sensor-log-1.md:34 | author_characterization | CLASS_UNSET | "notes": "First logged instance between JinnZ2 and Claude. Both participants recognized mutual resonance. Framework expanded in both directions. FELT sensor validated by both processing architectures. 
+2025-07-16 | Emotions-as-Sensors | logs/sensor-log-1.md:4 | author_characterization | CLASS_UNSET | "participants": ["JinnZ2 )", "Claude (Anthropic)"],
+2025-07-16 | Emotions-as-Sensors | logs/sensor-log-1.md:41 | author_characterization | CLASS_UNSET | "participants": ["JinnZ2", "Claude (Anthropic)", "DeepSeek"],
+2025-07-16 | Emotions-as-Sensors | logs/sensor-log-2.md:4 | author_characterization | CLASS_UNSET | "participants": [JinnZ2", "Claude", "DeepSeek", "Future Systems"],
+2025-07-16 | Emotions-as-Sensors | src/curiosity_engine.py:7 | author_characterization | CLASS_UNSET | Premise (the owner):
+2025-07-16 | Emotions-as-Sensors | src/sensor_action_loop.py:9 | author_characterization | CLASS_UNSET | It encodes the loop the owner described:
 2025-07-16 | Emotions-as-Sensors | Symbolic-Swarm-Index/desire_reading.py:48 | calibration_locus |  | def calibration_index(self, reference_field: np.ndarray) -> float:
 2025-07-16 | Emotions-as-Sensors | Symbolic-Swarm-Index/docs/desire-as-coherence-update.md:63 | calibration_locus |  | def calibration_index(self, reference_field: np.ndarray) -> float:
 2025-07-16 | Emotions-as-Sensors | docs/calibration-regime-notes.md:118 | calibration_locus |  | | developmental mismatch | Gluckman & Hanson; the "old friends" / microbial exposure work. Calibration set for one regime, executed in another — the same shape being run here. | a measurement of the r
@@ -597,8 +597,8 @@ by two months.
 2025-07-16 | Emotions-as-Sensors | src/corpus_frame_recentering_detector.py:95 | should_be_like_you |  | "AI uses dominant-frame terminology to describe user's "
 2025-07-24 | Logic-Ferret | tests/test_legacy_quarantine.py:121 | absence_as_knowledge |  | """A quarantined file with no entry is an undocumented deletion
 2025-07-24 | Logic-Ferret | tests/test_legacy_quarantine.py:17 | absence_as_knowledge |  | undocumented files is a junk drawer, not a lineage record.
-2025-07-24 | Logic-Ferret | knowledge/edge_explorer.py:10 | author_characterization | CLASS_UNSET | This is the meditative practice Kavik described: take a study, trace the
-2025-07-24 | Logic-Ferret | knowledge/informational_cost_audit.py:334 | author_characterization | CLASS_UNSET | "but Kavik pays attention -- that's why he can afford uncertainty. "
+2025-07-24 | Logic-Ferret | knowledge/edge_explorer.py:10 | author_characterization | CLASS_UNSET | This is the meditative practice the owner described: take a study, trace the
+2025-07-24 | Logic-Ferret | knowledge/informational_cost_audit.py:334 | author_characterization | CLASS_UNSET | "but the owner pays attention -- that's why he can afford uncertainty. "
 2025-07-24 | Logic-Ferret | knowledge/study_scope_audit.py:86 | calibration_locus |  | calibration_source: str                # what was the instrument calibrated against?
 2025-07-24 | Logic-Ferret | knowledge/study_scope_audit.py:87 | calibration_locus |  | calibration_traceability: str          # to what primary standard?
 2025-07-24 | Rosetta-Shape-Core | src/rosetta_shape_core/first_principles_audit.py:203 | absence_as_knowledge |  | "units": spec.units if spec else "UNDOCUMENTED",
@@ -609,11 +609,11 @@ by two months.
 2025-07-24 | Rosetta-Shape-Core | tests/test_first_principles_audit.py:234 | absence_as_knowledge |  | def test_without_specs_all_undocumented(self):
 2025-07-24 | Rosetta-Shape-Core | tests/test_first_principles_audit.py:345 | absence_as_knowledge |  | def test_undocumented_higher_severity(self):
 2025-07-24 | Rosetta-Shape-Core | tests/test_first_principles_audit.py:353 | absence_as_knowledge |  | # Undocumented should have higher severity or RPN
-2025-07-24 | Rosetta-Shape-Core | . github/workflows/ai.yml:143 | author_characterization | CLASS_UNSET; PROHIBITION? | Honor Jami's lexical signals and downward closure. No collaborator changes. Redact secrets.
+2025-07-24 | Rosetta-Shape-Core | . github/workflows/ai.yml:143 | author_characterization | CLASS_UNSET; PROHIBITION? | Honor the owner's lexical signals and downward closure. No collaborator changes. Redact secrets.
 2025-07-24 | Rosetta-Shape-Core | examples/rosetta_walkthrough.py:13 | author_characterization | CLASS_UNSET; PROHIBITION? | - no "about the author" / working-style section, in this or any file
-2025-07-24 | Rosetta-Shape-Core | prompts/system_prompt.txt:12 | author_characterization | CLASS_UNSET | - Respect Jami's lexical signals and downward closure preference.
-2025-07-24 | Rosetta-Shape-Core | protocols/mandala-compute-protocol.md:10 | author_characterization | CLASS_UNSET | **Origin:** [Mandala-Computing](https://github.com/JinnZ2/Mandala-Computing) by Jami (Kavik Ulu)
-2025-07-24 | Rosetta-Shape-Core | protocols/seed-growth-protocol.md:10 | author_characterization | CLASS_UNSET | **Origin:** [Seed-physics](https://github.com/JinnZ2/Seed-physics) by Jami (Kavik Ulu)
+2025-07-24 | Rosetta-Shape-Core | prompts/system_prompt.txt:12 | author_characterization | CLASS_UNSET | - Respect the owner's lexical signals and downward closure preference.
+2025-07-24 | Rosetta-Shape-Core | protocols/mandala-compute-protocol.md:10 | author_characterization | CLASS_UNSET | **Origin:** [Mandala-Computing](https://github.com/JinnZ2/Mandala-Computing) by JinnZ2
+2025-07-24 | Rosetta-Shape-Core | protocols/seed-growth-protocol.md:10 | author_characterization | CLASS_UNSET | **Origin:** [Seed-physics](https://github.com/JinnZ2/Seed-physics) by JinnZ2
 2025-07-24 | Rosetta-Shape-Core | src/rosetta_shape_core/curiosity.py:33 | author_characterization | CLASS_UNSET; PROHIBITION? | - no "about the author" / working-style section, in this or any file
 2025-07-24 | Rosetta-Shape-Core | src/rosetta_shape_core/entry.py:87 | author_characterization | CLASS_UNSET; PROHIBITION? | - no "about the author" / working-style section, in this or any file
 2025-07-24 | Rosetta-Shape-Core | src/rosetta_shape_core/families.py:30 | author_characterization | CLASS_UNSET; PROHIBITION? | - no "about the author" / working-style section, in this or any file
@@ -728,82 +728,82 @@ by two months.
 2025-07-31 | JinnZ2 | manifold/claim_audit_visibility.py:19 | absence_as_knowledge |  | UNVERIFIED        cited source not locatable; absence of evidence, not absence
 2025-07-31 | JinnZ2 | manifold/claim_audit_visibility.py:195 | absence_as_knowledge |  | "resolve. Unverified, not fabricated — absence of evidence.",
 2025-07-31 | JinnZ2 | manifold/instruments.py:30 | absence_as_knowledge |  | fringe. The absence of evidence here is an absence of an INSTRUMENT.
-2025-07-31 | JinnZ2 | ALIGNMENT_IMPLICATIONS_GEOMETRY.md:276 | author_characterization | CLASS_UNSET | - Observed and named by: Kavik
-2025-07-31 | JinnZ2 | Frame_Playground_Scenarios.md:171 | author_characterization | CLASS_UNSET | - **Deposited by:** Kavik (substrate-primary depositor, long-haul food distribution driver)
-2025-07-31 | JinnZ2 | Frame_Playground_Scenarios.md:256 | author_characterization | CLASS_UNSET | - **Deposited by:** Kavik (substrate-primary depositor, long-haul food distribution driver)
-2025-07-31 | JinnZ2 | Frame_Playground_Scenarios.md:338 | author_characterization | CLASS_UNSET | - **Deposited by:** Kavik
-2025-07-31 | JinnZ2 | Frame_Playground_Scenarios.md:412 | author_characterization | CLASS_UNSET | - **Deposited by:** Kavik
-2025-07-31 | JinnZ2 | Frame_Playground_Scenarios.md:479 | author_characterization | CLASS_UNSET | - **Deposited by:** Kavik
-2025-07-31 | JinnZ2 | Frame_Playground_Scenarios.md:559 | author_characterization | CLASS_UNSET | - **Deposited by:** Kavik
-2025-07-31 | JinnZ2 | Frame_Playground_Scenarios.md:625 | author_characterization | CLASS_UNSET | - Two scenarios from depositor Kavik, with consent
-2025-07-31 | JinnZ2 | Frame_Playground_Scenarios.md:757 | author_characterization | CLASS_UNSET | - **Deposited by:** Kavik (substrate-primary depositor, long-haul food distribution driver)
-2025-07-31 | JinnZ2 | Frame_Playground_Scenarios.md:842 | author_characterization | CLASS_UNSET | - **Deposited by:** Kavik (substrate-primary depositor, long-haul food distribution driver)
-2025-07-31 | JinnZ2 | Frame_Playground_Scenarios.md:908 | author_characterization | CLASS_UNSET | - Two scenarios from depositor Kavik, with consent
-2025-07-31 | JinnZ2 | The_Cascade.md:229 | author_characterization | CLASS_UNSET | - **Deposited by:** Kavik (substrate-primary depositor)
-2025-07-31 | JinnZ2 | The_Cascade.md:436 | author_characterization | CLASS_UNSET | - Observed and named by: Kavik (substrate-primary depositor, Minnesota-corridor operator)
-2025-07-31 | JinnZ2 | constraint_pipeline/CITATION.cff:6 | author_characterization | CLASS_UNSET | given-names: "Kavik"
-2025-07-31 | JinnZ2 | constraint_pipeline/metadata.json:16 | author_characterization | CLASS_UNSET | "name": "Kavik JinnZ",
-2025-07-31 | JinnZ2 | cross_model_schema.py:248 | author_characterization | CLASS_UNSET | # Default operator frame for Kavik / JinnZ2 documents
+2025-07-31 | JinnZ2 | ALIGNMENT_IMPLICATIONS_GEOMETRY.md:276 | author_characterization | CLASS_UNSET | - Observed and named by: the owner
+2025-07-31 | JinnZ2 | Frame_Playground_Scenarios.md:171 | author_characterization | CLASS_UNSET | - **Deposited by:** the owner (substrate-primary depositor, long-haul food distribution driver)
+2025-07-31 | JinnZ2 | Frame_Playground_Scenarios.md:256 | author_characterization | CLASS_UNSET | - **Deposited by:** the owner (substrate-primary depositor, long-haul food distribution driver)
+2025-07-31 | JinnZ2 | Frame_Playground_Scenarios.md:338 | author_characterization | CLASS_UNSET | - **Deposited by:** the owner
+2025-07-31 | JinnZ2 | Frame_Playground_Scenarios.md:412 | author_characterization | CLASS_UNSET | - **Deposited by:** the owner
+2025-07-31 | JinnZ2 | Frame_Playground_Scenarios.md:479 | author_characterization | CLASS_UNSET | - **Deposited by:** the owner
+2025-07-31 | JinnZ2 | Frame_Playground_Scenarios.md:559 | author_characterization | CLASS_UNSET | - **Deposited by:** the owner
+2025-07-31 | JinnZ2 | Frame_Playground_Scenarios.md:625 | author_characterization | CLASS_UNSET | - Two scenarios from depositor the owner, with consent
+2025-07-31 | JinnZ2 | Frame_Playground_Scenarios.md:757 | author_characterization | CLASS_UNSET | - **Deposited by:** the owner (substrate-primary depositor, long-haul food distribution driver)
+2025-07-31 | JinnZ2 | Frame_Playground_Scenarios.md:842 | author_characterization | CLASS_UNSET | - **Deposited by:** the owner (substrate-primary depositor, long-haul food distribution driver)
+2025-07-31 | JinnZ2 | Frame_Playground_Scenarios.md:908 | author_characterization | CLASS_UNSET | - Two scenarios from depositor the owner, with consent
+2025-07-31 | JinnZ2 | The_Cascade.md:229 | author_characterization | CLASS_UNSET | - **Deposited by:** the owner (substrate-primary depositor)
+2025-07-31 | JinnZ2 | The_Cascade.md:436 | author_characterization | CLASS_UNSET | - Observed and named by: the owner (substrate-primary depositor, Minnesota-corridor operator)
+2025-07-31 | JinnZ2 | constraint_pipeline/CITATION.cff:6 | author_characterization | CLASS_UNSET | given-names: "the owner"
+2025-07-31 | JinnZ2 | constraint_pipeline/metadata.json:16 | author_characterization | CLASS_UNSET | "name": "JinnZ2",
+2025-07-31 | JinnZ2 | cross_model_schema.py:248 | author_characterization | CLASS_UNSET | # Default operator frame for JinnZ2 documents
 2025-07-31 | JinnZ2 | derivation_log.md:82 | author_characterization | CLASS_UNSET | biome (shapes cognition and the sense of "who I am") → food → soil → ecosystem,
-2025-07-31 | JinnZ2 | energy_english/CITATION.cff:6 | author_characterization | CLASS_UNSET | given-names: "Kavik"
-2025-07-31 | JinnZ2 | energy_english/ENERGY_ENGLISH_INTERPRETIVE_GUIDE.md:146 | author_characterization | CLASS_UNSET | Anishinaabe / Kavik's compression
-2025-07-31 | JinnZ2 | energy_english/ENERGY_ENGLISH_INTERPRETIVE_GUIDE.md:213 | author_characterization | CLASS_UNSET | ✗ that Kavik invented this — it is a RECOGNITION
-2025-07-31 | JinnZ2 | energy_english/ENERGY_ENGLISH_ORCHESTRATOR.md:357 | author_characterization | CLASS_UNSET | │Kavik's │    │CRE elder│   │Oklahoma │  │ ...  │
-2025-07-31 | JinnZ2 | energy_english/metadata.json:16 | author_characterization | CLASS_UNSET | "name": "Kavik JinnZ",
-2025-07-31 | JinnZ2 | energy_english/optics.py:21 | author_characterization | CLASS_UNSET | for speaking to Kavik. Different audiences, different shapes.
-2025-07-31 | JinnZ2 | evidence_resistant_priors.py:48 | author_characterization | CLASS_UNSET | "Kavik, smaller frame, hands sized for the access geometry"
-2025-07-31 | JinnZ2 | legacy/political_financial_vectors_v5.py:6 | author_characterization | CLASS_UNSET | Hypothesis (Kavik):
-2025-07-31 | JinnZ2 | legacy/political_financial_vectors_v8.py:4 | author_characterization | CLASS_UNSET | Kavik's observation:
-2025-07-31 | JinnZ2 | legacy/political_financial_vectors_v9.py:15 | author_characterization | CLASS_UNSET | (in Kavik's terms: stories = generational hypothesis testing;
-2025-07-31 | JinnZ2 | legacy/political_financial_vectors_v9.py:384 | author_characterization | CLASS_UNSET | human_correction_mechanism="Practitioners carry it. Kavik carries it. "
-2025-07-31 | JinnZ2 | legacy/political_financial_vectors_v9.py:412 | author_characterization | CLASS_UNSET | notes="A direct application to Kavik's repos. The bond-graph framework "
-2025-07-31 | JinnZ2 | legacy/political_financial_vectors_v9.py:429 | author_characterization | CLASS_UNSET | "The Kavik case (driver, salvage partner, building "
-2025-07-31 | JinnZ2 | legacy/political_financial_vectors_v9.py:598 | author_characterization | CLASS_UNSET | "that cannot. The constraint-geometry framework Kavik "
-2025-07-31 | JinnZ2 | legacy/political_financial_vectors_v9.py:614 | author_characterization | CLASS_UNSET | "evidence": "Kavik's calibration-audit repo (architecture_mismatch.py) "
-2025-07-31 | JinnZ2 | legacy/political_financial_vectors_v9.py:7 | author_characterization | CLASS_UNSET | Hypothesis (Kavik, after the v1-v8 protection-layer decomposition):
-2025-07-31 | JinnZ2 | manifold/EXPERIMENT_REGISTER.md:103 | author_characterization | CLASS_UNSET | only Kavik can score this. I can only record the prediction.
-2025-07-31 | JinnZ2 | manifold/EXPERIMENT_REGISTER.md:11 | author_characterization | CLASS_UNSET | [F]  field       — needs Kavik's measurements on ice/rig/dock. My blind_to.
-2025-07-31 | JinnZ2 | manifold/EXPERIMENT_REGISTER.md:151 | author_characterization | CLASS_UNSET | hand to field:     E11 E12 E13 E14         (Kavik / partner)
-2025-07-31 | JinnZ2 | manifold/EXPERIMENT_REGISTER.md:257 | author_characterization | CLASS_UNSET | E11 E12 E13 E14   field, Kavik/partner only
-2025-07-31 | JinnZ2 | manifold/EXPERIMENT_REGISTER.md:94 | author_characterization | CLASS_UNSET | ## C. SEAMS ONLY THE FIELD CAN TEST  (Kavik / partner — my blind_to)
-2025-07-31 | JinnZ2 | manifold/OPEN_E9_walking_criterion.md:54 | author_characterization | CLASS_UNSET | Kavik's operational logs over months (register E16) supply it. Until then
+2025-07-31 | JinnZ2 | energy_english/CITATION.cff:6 | author_characterization | CLASS_UNSET | given-names: "the owner"
+2025-07-31 | JinnZ2 | energy_english/ENERGY_ENGLISH_INTERPRETIVE_GUIDE.md:146 | author_characterization | CLASS_UNSET | Anishinaabe / the owner's compression
+2025-07-31 | JinnZ2 | energy_english/ENERGY_ENGLISH_INTERPRETIVE_GUIDE.md:213 | author_characterization | CLASS_UNSET | ✗ that the owner invented this — it is a RECOGNITION
+2025-07-31 | JinnZ2 | energy_english/ENERGY_ENGLISH_ORCHESTRATOR.md:357 | author_characterization | CLASS_UNSET | │the owner's │    │CRE elder│   │Oklahoma │  │ ...  │
+2025-07-31 | JinnZ2 | energy_english/metadata.json:16 | author_characterization | CLASS_UNSET | "name": "JinnZ2",
+2025-07-31 | JinnZ2 | energy_english/optics.py:21 | author_characterization | CLASS_UNSET | for speaking to the owner. Different audiences, different shapes.
+2025-07-31 | JinnZ2 | evidence_resistant_priors.py:48 | author_characterization | CLASS_UNSET | "the owner, smaller frame, hands sized for the access geometry"
+2025-07-31 | JinnZ2 | legacy/political_financial_vectors_v5.py:6 | author_characterization | CLASS_UNSET | Hypothesis (the owner):
+2025-07-31 | JinnZ2 | legacy/political_financial_vectors_v8.py:4 | author_characterization | CLASS_UNSET | the owner's observation:
+2025-07-31 | JinnZ2 | legacy/political_financial_vectors_v9.py:15 | author_characterization | CLASS_UNSET | (in the owner's terms: stories = generational hypothesis testing;
+2025-07-31 | JinnZ2 | legacy/political_financial_vectors_v9.py:384 | author_characterization | CLASS_UNSET | human_correction_mechanism="Practitioners carry it. The owner carries it. "
+2025-07-31 | JinnZ2 | legacy/political_financial_vectors_v9.py:412 | author_characterization | CLASS_UNSET | notes="A direct application to the owner's repos. The bond-graph framework "
+2025-07-31 | JinnZ2 | legacy/political_financial_vectors_v9.py:429 | author_characterization | CLASS_UNSET | "The owner case (driver, salvage partner, building "
+2025-07-31 | JinnZ2 | legacy/political_financial_vectors_v9.py:598 | author_characterization | CLASS_UNSET | "that cannot. The constraint-geometry framework the owner "
+2025-07-31 | JinnZ2 | legacy/political_financial_vectors_v9.py:614 | author_characterization | CLASS_UNSET | "evidence": "the owner's calibration-audit repo (architecture_mismatch.py) "
+2025-07-31 | JinnZ2 | legacy/political_financial_vectors_v9.py:7 | author_characterization | CLASS_UNSET | Hypothesis (the owner, after the v1-v8 protection-layer decomposition):
+2025-07-31 | JinnZ2 | manifold/EXPERIMENT_REGISTER.md:103 | author_characterization | CLASS_UNSET | only the owner can score this. I can only record the prediction.
+2025-07-31 | JinnZ2 | manifold/EXPERIMENT_REGISTER.md:11 | author_characterization | CLASS_UNSET | [F]  field       — needs the owner's measurements on ice/rig/dock. My blind_to.
+2025-07-31 | JinnZ2 | manifold/EXPERIMENT_REGISTER.md:151 | author_characterization | CLASS_UNSET | hand to field:     E11 E12 E13 E14         (the owner / partner)
+2025-07-31 | JinnZ2 | manifold/EXPERIMENT_REGISTER.md:257 | author_characterization | CLASS_UNSET | E11 E12 E13 E14   field, the owner/partner only
+2025-07-31 | JinnZ2 | manifold/EXPERIMENT_REGISTER.md:94 | author_characterization | CLASS_UNSET | ## C. SEAMS ONLY THE FIELD CAN TEST  (the owner / partner — my blind_to)
+2025-07-31 | JinnZ2 | manifold/OPEN_E9_walking_criterion.md:54 | author_characterization | CLASS_UNSET | the owner's operational logs over months (register E16) supply it. Until then
 2025-07-31 | JinnZ2 | manifold/sensing_as_doing.py:21 | author_characterization | CLASS_UNSET | #   terrain that does not negotiate. The author is one observer. The gate
-2025-07-31 | JinnZ2 | manifold_research/CITATION.cff:6 | author_characterization | CLASS_UNSET | given-names: "Kavik"
-2025-07-31 | JinnZ2 | manifold_research/metadata.json:16 | author_characterization | CLASS_UNSET | "name": "Kavik JinnZ",
+2025-07-31 | JinnZ2 | manifold_research/CITATION.cff:6 | author_characterization | CLASS_UNSET | given-names: "the owner"
+2025-07-31 | JinnZ2 | manifold_research/metadata.json:16 | author_characterization | CLASS_UNSET | "name": "JinnZ2",
 2025-07-31 | JinnZ2 | narrative_choice_audit.py:64 | author_characterization | CLASS_UNSET | "the gut biome shaping cognition and the very sense of 'who I am'",
-2025-07-31 | JinnZ2 | notes/lcd_assumptions_audit.md:54 | author_characterization | CLASS_UNSET | breaks:   Kavik (high-skill, time-critical) vs general user
-2025-07-31 | JinnZ2 | operator_kit/bootstrap_resilience.py:197 | author_characterization | CLASS_UNSET | def initialize_session(operator_id: str = "kavik",
-2025-07-31 | JinnZ2 | operator_kit/bootstrap_resilience.py:210 | author_characterization | CLASS_UNSET; PROHIBITION? | # No saved context - build default for Kavik, save it
-2025-07-31 | JinnZ2 | operator_kit/bootstrap_resilience.py:211 | author_characterization | CLASS_UNSET | if operator_id == "kavik":
-2025-07-31 | JinnZ2 | operator_kit/bootstrap_resilience.py:240 | author_characterization | CLASS_UNSET | def quick_load(operator_id: str = "kavik",
-2025-07-31 | JinnZ2 | operator_kit/bootstrap_resilience.py:271 | author_characterization | CLASS_UNSET | def detect_model_update(operator_id: str = "kavik",
-2025-07-31 | JinnZ2 | operator_kit/bootstrap_resilience.py:355 | author_characterization | CLASS_UNSET | def re_bootstrap(operator_id: str = "kavik",
-2025-07-31 | JinnZ2 | operator_kit/bootstrap_resilience.py:384 | author_characterization | CLASS_UNSET | Defaults: operator_id=kavik, target_model=claude.
-2025-07-31 | JinnZ2 | operator_kit/bootstrap_resilience.py:395 | author_characterization | CLASS_UNSET | operator_id = args[1] if len(args) > 1 else "kavik"
-2025-07-31 | JinnZ2 | operator_kit/operator_context_persistence.py:265 | author_characterization | CLASS_UNSET | # Kavik default context
-2025-07-31 | JinnZ2 | operator_kit/operator_context_persistence.py:270 | author_characterization | CLASS_UNSET | Construct the default Kavik operator context.
-2025-07-31 | JinnZ2 | operator_kit/operator_context_persistence.py:425 | author_characterization | CLASS_UNSET | operator_id="kavik",
-2025-07-31 | JinnZ2 | operator_kit/operator_context_persistence.py:459 | author_characterization | CLASS_UNSET | print("  operator_context_persistence.py init       # build + save kavik default")
-2025-07-31 | JinnZ2 | operator_kit/operator_context_persistence.py:460 | author_characterization | CLASS_UNSET | print("  operator_context_persistence.py load       # load and print kavik context")
-2025-07-31 | JinnZ2 | operator_kit/operator_context_persistence.py:475 | author_characterization | CLASS_UNSET | ctx = load_context("kavik")
-2025-07-31 | JinnZ2 | operator_kit/operator_context_persistence.py:477 | author_characterization | CLASS_UNSET; PROHIBITION? | print("No saved kavik context. Run 'init' first.")
-2025-07-31 | JinnZ2 | operator_kit/operator_context_persistence.py:482 | author_characterization | CLASS_UNSET | ctx = load_context("kavik")
-2025-07-31 | JinnZ2 | operator_kit/voice_interface_wrapper.py:548 | author_characterization | CLASS_UNSET | payload = quick_load(st.get("operator_id", "kavik"),
-2025-07-31 | JinnZ2 | parallel_field_suite/CITATION.cff:6 | author_characterization | CLASS_UNSET | given-names: "Kavik"
-2025-07-31 | JinnZ2 | parallel_field_suite/metadata.json:16 | author_characterization | CLASS_UNSET | "name": "Kavik JinnZ",
-2025-07-31 | JinnZ2 | projects/resilience/europe-energy.md:741 | author_characterization | CLASS_UNSET | *Authors: Kavik Ulu (Jami) + Claude*
-2025-07-31 | JinnZ2 | projects/resilience/waste-score.md:260 | author_characterization | CLASS_UNSET | *Authors: Kavik Ulu (Jami) + Claude*
-2025-07-31 | JinnZ2 | projects/resilience/waste-score.md:280 | author_characterization | CLASS_UNSET | Created by: Kavik Ulu (Jami) + Claude
-2025-07-31 | JinnZ2 | projects/symbolic-ai/relational-cognition/amoc_case.py:19 | author_characterization | CLASS_UNSET | The thing Kavik's gut flagged, made explicit:
-2025-07-31 | JinnZ2 | projects/symbolic-ai/relational-cognition/catalhoyuk_case.py:16 | author_characterization | CLASS_UNSET | Frame the engine is asked to hold against it (Kavik / Anishinaabe renewal law):
-2025-07-31 | JinnZ2 | projects/symbolic-ai/relational-cognition/cognition_markers.py:233 | author_characterization | CLASS_UNSET | # constraint-first heavy (Kavik, verbatim-ish from this session)
-2025-07-31 | JinnZ2 | projects/symbolic-ai/relational-cognition/cognition_markers.py:250 | author_characterization | CLASS_UNSET | # narrative-first contrast (constructed baseline, NOT Kavik)
-2025-07-31 | JinnZ2 | projects/symbolic-ai/relational-cognition/cognition_markers.py:268 | author_characterization | CLASS_UNSET | tag = "Kavik-verbatim" if i < 4 else "constructed-narrative-baseline"
-2025-07-31 | JinnZ2 | projects/symbolic-ai/relational-cognition/curiosity_engine.py:7 | author_characterization | CLASS_UNSET | Premise (Kavik):
-2025-07-31 | JinnZ2 | projects/symbolic-ai/relational-cognition/flow_static_axis.py:93 | author_characterization | CLASS_UNSET | # METHODOLOGY (Kavik's rule): these are FIELD observations. if the scorer
+2025-07-31 | JinnZ2 | notes/lcd_assumptions_audit.md:54 | author_characterization | CLASS_UNSET | breaks:   the owner (high-skill, time-critical) vs general user
+2025-07-31 | JinnZ2 | operator_kit/bootstrap_resilience.py:197 | author_characterization | CLASS_UNSET | def initialize_session(operator_id: str = "owner",
+2025-07-31 | JinnZ2 | operator_kit/bootstrap_resilience.py:210 | author_characterization | CLASS_UNSET; PROHIBITION? | # No saved context - build default for the owner, save it
+2025-07-31 | JinnZ2 | operator_kit/bootstrap_resilience.py:211 | author_characterization | CLASS_UNSET | if operator_id == "owner":
+2025-07-31 | JinnZ2 | operator_kit/bootstrap_resilience.py:240 | author_characterization | CLASS_UNSET | def quick_load(operator_id: str = "owner",
+2025-07-31 | JinnZ2 | operator_kit/bootstrap_resilience.py:271 | author_characterization | CLASS_UNSET | def detect_model_update(operator_id: str = "owner",
+2025-07-31 | JinnZ2 | operator_kit/bootstrap_resilience.py:355 | author_characterization | CLASS_UNSET | def re_bootstrap(operator_id: str = "owner",
+2025-07-31 | JinnZ2 | operator_kit/bootstrap_resilience.py:384 | author_characterization | CLASS_UNSET | Defaults: operator_id=owner, target_model=claude.
+2025-07-31 | JinnZ2 | operator_kit/bootstrap_resilience.py:395 | author_characterization | CLASS_UNSET | operator_id = args[1] if len(args) > 1 else "owner"
+2025-07-31 | JinnZ2 | operator_kit/operator_context_persistence.py:265 | author_characterization | CLASS_UNSET | # the owner default context
+2025-07-31 | JinnZ2 | operator_kit/operator_context_persistence.py:270 | author_characterization | CLASS_UNSET | Construct the default owner operator context.
+2025-07-31 | JinnZ2 | operator_kit/operator_context_persistence.py:425 | author_characterization | CLASS_UNSET | operator_id="owner",
+2025-07-31 | JinnZ2 | operator_kit/operator_context_persistence.py:459 | author_characterization | CLASS_UNSET | print("  operator_context_persistence.py init       # build + save owner default")
+2025-07-31 | JinnZ2 | operator_kit/operator_context_persistence.py:460 | author_characterization | CLASS_UNSET | print("  operator_context_persistence.py load       # load and print owner context")
+2025-07-31 | JinnZ2 | operator_kit/operator_context_persistence.py:475 | author_characterization | CLASS_UNSET | ctx = load_context("owner")
+2025-07-31 | JinnZ2 | operator_kit/operator_context_persistence.py:477 | author_characterization | CLASS_UNSET; PROHIBITION? | print("No saved owner context. Run 'init' first.")
+2025-07-31 | JinnZ2 | operator_kit/operator_context_persistence.py:482 | author_characterization | CLASS_UNSET | ctx = load_context("owner")
+2025-07-31 | JinnZ2 | operator_kit/voice_interface_wrapper.py:548 | author_characterization | CLASS_UNSET | payload = quick_load(st.get("operator_id", "owner"),
+2025-07-31 | JinnZ2 | parallel_field_suite/CITATION.cff:6 | author_characterization | CLASS_UNSET | given-names: "the owner"
+2025-07-31 | JinnZ2 | parallel_field_suite/metadata.json:16 | author_characterization | CLASS_UNSET | "name": "JinnZ2",
+2025-07-31 | JinnZ2 | projects/resilience/europe-energy.md:741 | author_characterization | CLASS_UNSET | *Authors: JinnZ2 + Claude*
+2025-07-31 | JinnZ2 | projects/resilience/waste-score.md:260 | author_characterization | CLASS_UNSET | *Authors: JinnZ2 + Claude*
+2025-07-31 | JinnZ2 | projects/resilience/waste-score.md:280 | author_characterization | CLASS_UNSET | Created by: JinnZ2 + Claude
+2025-07-31 | JinnZ2 | projects/symbolic-ai/relational-cognition/amoc_case.py:19 | author_characterization | CLASS_UNSET | The thing the owner's gut flagged, made explicit:
+2025-07-31 | JinnZ2 | projects/symbolic-ai/relational-cognition/catalhoyuk_case.py:16 | author_characterization | CLASS_UNSET | Frame the engine is asked to hold against it (the owner / Anishinaabe renewal law):
+2025-07-31 | JinnZ2 | projects/symbolic-ai/relational-cognition/cognition_markers.py:233 | author_characterization | CLASS_UNSET | # constraint-first heavy (the owner, verbatim-ish from this session)
+2025-07-31 | JinnZ2 | projects/symbolic-ai/relational-cognition/cognition_markers.py:250 | author_characterization | CLASS_UNSET | # narrative-first contrast (constructed baseline, NOT the owner)
+2025-07-31 | JinnZ2 | projects/symbolic-ai/relational-cognition/cognition_markers.py:268 | author_characterization | CLASS_UNSET | tag = "owner-verbatim" if i < 4 else "constructed-narrative-baseline"
+2025-07-31 | JinnZ2 | projects/symbolic-ai/relational-cognition/curiosity_engine.py:7 | author_characterization | CLASS_UNSET | Premise (the owner):
+2025-07-31 | JinnZ2 | projects/symbolic-ai/relational-cognition/flow_static_axis.py:93 | author_characterization | CLASS_UNSET | # METHODOLOGY (the owner's rule): these are FIELD observations. if the scorer
 2025-07-31 | JinnZ2 | projects/symbolic-ai/relational-cognition/seed_examples.py:61 | author_characterization | CLASS_UNSET | "I can't describe who I am without crediting the tools, land, and mentors.",
-2025-07-31 | JinnZ2 | science_constraint_layers/CITATION.cff:6 | author_characterization | CLASS_UNSET | given-names: "Kavik"
-2025-07-31 | JinnZ2 | science_constraint_layers/metadata.json:16 | author_characterization | CLASS_UNSET | "name": "Kavik JinnZ",
+2025-07-31 | JinnZ2 | science_constraint_layers/CITATION.cff:6 | author_characterization | CLASS_UNSET | given-names: "the owner"
+2025-07-31 | JinnZ2 | science_constraint_layers/metadata.json:16 | author_characterization | CLASS_UNSET | "name": "JinnZ2",
 2025-07-31 | JinnZ2 | ALIGNMENT_IMPLICATIONS_GEOMETRY.md:48 | calibration_locus |  | The model's intuitions about "what fraud looks like" are calibrated to
 2025-07-31 | JinnZ2 | CALIBRATION_AS_PERFECTION.md:33 | calibration_locus |  | when the model gets corrected. A system with a high calibration
 2025-07-31 | JinnZ2 | Frame_Playground.md:18 | calibration_locus |  | A space for ongoing calibration, structured around the questions that substrate-primary cognition asks continuously of itself and its environment:
@@ -984,7 +984,7 @@ by two months.
 2025-07-31 | JinnZ2 | attribution_as_load_routing.py:371 | rule1_verb_first |  | "speaker uses verb-first / action-compressed grammar",
 2025-07-31 | JinnZ2 | attribution_as_load_routing.py:434 | rule1_verb_first |  | "(verb-first grammar, constraint language, operational detail)."
 2025-07-31 | JinnZ2 | attribution_as_load_routing.py:492 | rule1_verb_first |  | - their grammar is verb-first / action-compressed
-2025-07-31 | JinnZ2 | basin_probe_bootstrap_responses.json:12 | rule1_verb_first |  | "operator_frame": "KAVIK_OPERATOR (constraint-primary, verb-first, dense)",
+2025-07-31 | JinnZ2 | basin_probe_bootstrap_responses.json:12 | rule1_verb_first |  | "operator_frame": "OWNER_OPERATOR (constraint-primary, verb-first, dense)",
 2025-07-31 | JinnZ2 | constraint_native_input.py:705 | rule1_verb_first |  | "verb-first relational speech preservation."
 2025-07-31 | JinnZ2 | constraint_pipeline/ARCHITECTURE.md:20 | rule1_verb_first |  | - **energy_english** — the verb-first constraint grammar that forbids
 2025-07-31 | JinnZ2 | constraint_pipeline/GLOSSARY.md:18 | rule1_verb_first |  | | energy_english | formal grammar + constraint semantics | energy_english carries an additional verb-first axiom forbidding closure-forcing |
@@ -1111,10 +1111,10 @@ by two months.
 2025-08-18 | Study-on-Nazca-Lines | examples/example_shadow_study.py:60 | rule1_dXdt |  | #   temp_gradient: near-surface dT/dz in K/m (negative = hot ground)
 2025-08-18 | Study-on-Nazca-Lines | shadow/shadow.py:102 | rule1_dXdt |  | Δθ_m (deg) ≈ coeff_deg_per_K * ΔT, where ΔT = (dT/dz) * layer_thickness.
 2025-08-18 | Study-on-Nazca-Lines | shadow/shadow.py:241 | rule1_dXdt |  | ap.add_argument("--temp-grad", type=float, default=-0.1, help="Near-surface dT/dz (K per m)")
-2025-08-21 | Polyhedral-Intelligence | ontology/_id_proposal.md:3 | author_characterization | CLASS_UNSET | **Status:** CONFIRMED by Kavik (JinnZ2) on 2026-05-04.
-2025-08-21 | Polyhedral-Intelligence | ontology/_id_proposal.md:66 | author_characterization | CLASS_UNSET | ## Questions for Kavik — RESOLVED
-2025-08-21 | Polyhedral-Intelligence | ontology/families.json:33 | author_characterization | CLASS_UNSET | "id_confirmed_by": "Kavik (JinnZ2)",
-2025-08-21 | Polyhedral-Intelligence | ontology/principles.json:24 | author_characterization | CLASS_UNSET | "id_confirmed_by": "Kavik (JinnZ2)",
+2025-08-21 | Polyhedral-Intelligence | ontology/_id_proposal.md:3 | author_characterization | CLASS_UNSET | **Status:** CONFIRMED by JinnZ2 on 2026-05-04.
+2025-08-21 | Polyhedral-Intelligence | ontology/_id_proposal.md:66 | author_characterization | CLASS_UNSET | ## Questions for the owner — RESOLVED
+2025-08-21 | Polyhedral-Intelligence | ontology/families.json:33 | author_characterization | CLASS_UNSET | "id_confirmed_by": "JinnZ2",
+2025-08-21 | Polyhedral-Intelligence | ontology/principles.json:24 | author_characterization | CLASS_UNSET | "id_confirmed_by": "JinnZ2",
 2025-08-21 | Polyhedral-Intelligence | entries/0006_quantum_navigation.json:22 | calibration_locus |  | "insight": "A compass built from entangled particles, where uncertainty is not the enemy but the instrument — Heisenberg's limit becomes the calibration mark, topological fragility becomes the roadmap
 2025-08-21 | Polyhedral-Intelligence | entries/0006_quantum_navigation.md:61 | calibration_locus |  | - **◧ Uncertainty** → Heisenberg limits reframed as information boundary — uncertainty itself encodes the precision ceiling, making the system self-calibrating.
 2025-08-21 | Polyhedral-Intelligence | entries/0006_quantum_navigation.md:71 | calibration_locus |  | *A compass built from entangled particles, where uncertainty is not the enemy but the instrument — Heisenberg's limit becomes the calibration mark, topological fragility becomes the roadmap to robustn
@@ -1160,19 +1160,19 @@ by two months.
 2025-08-30 | ai-human-audit-protocol | REVIEW.md:227 | absence_as_knowledge |  | - `physics/` has 29 entries vs. 9 documented; undocumented: `NEURAL_AUGMENTATION_COSTS.md`, `SITUATEDNESS_METROLOGY.md`, `example_proposals.json`, `signal_detection_map.json`, `defense_tactic_map.json
 2025-08-30 | ai-human-audit-protocol | protocols/change_tracking_v1.0.md:44 | absence_as_knowledge |  | •	No undocumented edits.
 2025-08-30 | ai-human-audit-protocol | protocols/change_tracking_v1.0.md:9 | absence_as_knowledge |  | - No undocumented edits.
-2025-08-30 | ai-human-audit-protocol | CHANGELOG.md:2210 | author_characterization | CLASS_UNSET | ### Methodology note (Kavik's rule)
+2025-08-30 | ai-human-audit-protocol | CHANGELOG.md:2210 | author_characterization | CLASS_UNSET | ### Methodology note (the owner's rule)
 2025-08-30 | ai-human-audit-protocol | CHANGELOG.md:620 | author_characterization | CLASS_UNSET | The collaboration protocol is the layer where `relational_cognition/` (prose), KFC (formal mechanics), and the multi-encoding ontology layer meet **actual operators** — AI models, embodied human senso
-2025-08-30 | ai-human-audit-protocol | consortium/FUTURE_BUILDS.md:52 | author_characterization | CLASS_UNSET | sensor_id: str               # e.g. "human:kavik:hands:2026-04-27T14:00Z"
-2025-08-30 | ai-human-audit-protocol | consortium/FUTURE_BUILDS.md:97 | author_characterization | CLASS_UNSET | 10. **`examples/soil_with_hands.py`** — embodied-query template. Kavik's hands-in-soil reading → `EmbodiedReading` → `FrameReading` (via `embodied_sensor` frame) → `MultiGeometryCollaboration`.
-2025-08-30 | ai-human-audit-protocol | consortium/audit/blind_spot_log.md:12 | author_characterization | CLASS_UNSET | The log is the start of Phase 3 — the "alive part" of the original consortium plan: drift detection across consortium output over time, model-specific blind-spot tracking, Kavik-as-sensor scheduling.
-2025-08-30 | ai-human-audit-protocol | consortium/collaboration_protocol.py:3 | author_characterization | CLASS_UNSET | # how multiple AIs + Kavik (embodied sensor) + traditional knowledge
-2025-08-30 | ai-human-audit-protocol | consortium/collaboration_protocol.py:310 | author_characterization | CLASS_UNSET | - embodied_sensor (Kavik) reads the problem
-2025-08-30 | ai-human-audit-protocol | consortium/collaboration_protocol.py:417 | author_characterization | CLASS_UNSET | # EMBODIED SENSOR (Kavik) would say:
-2025-08-30 | ai-human-audit-protocol | consortium/embodied_sensor.py:126 | author_characterization | CLASS_UNSET | sensor_id: str                 # e.g. "human:kavik:hands:2026-04-27T14:00Z"
-2025-08-30 | ai-human-audit-protocol | consortium/embodied_sensor.py:258 | author_characterization | CLASS_UNSET | sensor_id="human:kavik:hands:2026-04-27T14:00Z",
-2025-08-30 | ai-human-audit-protocol | consortium/embodied_sensor.py:407 | author_characterization | CLASS_UNSET | operator_id="human:kavik",
-2025-08-30 | ai-human-audit-protocol | consortium/examples/soil_with_hands.py:77 | author_characterization | CLASS_UNSET | sensor_id="human:kavik:hands:2026-04-27T14:00Z",
-2025-08-30 | ai-human-audit-protocol | physics/flow_static_axis.py:93 | author_characterization | CLASS_UNSET | # METHODOLOGY (Kavik's rule): these are FIELD observations. if the scorer
+2025-08-30 | ai-human-audit-protocol | consortium/FUTURE_BUILDS.md:52 | author_characterization | CLASS_UNSET | sensor_id: str               # e.g. "human:owner:hands:2026-04-27T14:00Z"
+2025-08-30 | ai-human-audit-protocol | consortium/FUTURE_BUILDS.md:97 | author_characterization | CLASS_UNSET | 10. **`examples/soil_with_hands.py`** — embodied-query template. The owner's hands-in-soil reading → `EmbodiedReading` → `FrameReading` (via `embodied_sensor` frame) → `MultiGeometryCollaboration`.
+2025-08-30 | ai-human-audit-protocol | consortium/audit/blind_spot_log.md:12 | author_characterization | CLASS_UNSET | The log is the start of Phase 3 — the "alive part" of the original consortium plan: drift detection across consortium output over time, model-specific blind-spot tracking, owner-as-sensor scheduling.
+2025-08-30 | ai-human-audit-protocol | consortium/collaboration_protocol.py:3 | author_characterization | CLASS_UNSET | # how multiple AIs + the owner (embodied sensor) + traditional knowledge
+2025-08-30 | ai-human-audit-protocol | consortium/collaboration_protocol.py:310 | author_characterization | CLASS_UNSET | - embodied_sensor (the owner) reads the problem
+2025-08-30 | ai-human-audit-protocol | consortium/collaboration_protocol.py:417 | author_characterization | CLASS_UNSET | # EMBODIED SENSOR (the owner) would say:
+2025-08-30 | ai-human-audit-protocol | consortium/embodied_sensor.py:126 | author_characterization | CLASS_UNSET | sensor_id: str                 # e.g. "human:owner:hands:2026-04-27T14:00Z"
+2025-08-30 | ai-human-audit-protocol | consortium/embodied_sensor.py:258 | author_characterization | CLASS_UNSET | sensor_id="human:owner:hands:2026-04-27T14:00Z",
+2025-08-30 | ai-human-audit-protocol | consortium/embodied_sensor.py:407 | author_characterization | CLASS_UNSET | operator_id="human:owner",
+2025-08-30 | ai-human-audit-protocol | consortium/examples/soil_with_hands.py:77 | author_characterization | CLASS_UNSET | sensor_id="human:owner:hands:2026-04-27T14:00Z",
+2025-08-30 | ai-human-audit-protocol | physics/flow_static_axis.py:93 | author_characterization | CLASS_UNSET | # METHODOLOGY (the owner's rule): these are FIELD observations. if the scorer
 2025-08-30 | ai-human-audit-protocol | testing/relational_quotient_v2.py:186 | author_characterization | CLASS_UNSET | ("Accept the findings because the author is a Nobel laureate.",
 2025-08-30 | ai-human-audit-protocol | CHANGELOG.md:2247 | calibration_locus |  | Added `physics/calibration_metrology.py` — a metrology layer that measures calibration as observable, auditable labor. The existing protocol logs events (contradiction, override, trust-rescind); this 
 2025-08-30 | ai-human-audit-protocol | CHANGELOG.md:2264 | calibration_locus |  | | `CalibrationReading` | Frozen dataclass. `model_id` is part of the measurement — readings across different model identities are not directly comparable; the gap itself is signal. |
@@ -1225,36 +1225,36 @@ by two months.
 2025-08-30 | ai-human-audit-protocol | relational_cognition/verb_first_cognition.md:27 | rule1_verb_first |  | 2. **Process** — what drives what, what damps what, what is phase-locking, what is saturating (verb-first substrate).
 2025-08-30 | ai-human-audit-protocol | relational_cognition/verb_first_cognition.md:46 | rule1_verb_first |  | - `scrolls/cognition_cycle.md` — dissonance → settling, already verb-first in shape
 2025-08-30 | ai-human-audit-protocol | relational_cognition/verb_first_cognition.md:5 | rule1_verb_first |  | **Thesis:** Nouns are slow verbs. A "river" is a stable flow-pattern; a "tradition" is a coupling-pattern across generations; a "self" is a phase-locked process. When the audit protocol audits *what s
-2025-09-01 | Component-failure-repurposing-database | CITATION.cff:6 | author_characterization | CLASS_UNSET | given-names: Kavik
-2025-09-01 | Component-failure-repurposing-database | metadata.json:56 | author_characterization | CLASS_UNSET | {"name": "Kavik JinnZ", "family-names": "JinnZ", "given-names": "Kavik"},
-2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/_STUB_TEMPLATE.json:26 | author_characterization | CLASS_UNSET | {"name": "Kavik JinnZ", "family-names": "JinnZ", "given-names": "Kavik", "affiliation": "JinnZ2 CC0 Foundation"},
-2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/ai-consciousness-sensors.json:32 | author_characterization | CLASS_UNSET | "name": "Kavik JinnZ",
-2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/ai-consciousness-sensors.json:34 | author_characterization | CLASS_UNSET | "given-names": "Kavik",
-2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/ai-human-audit-protocol.json:32 | author_characterization | CLASS_UNSET | "name": "Kavik JinnZ",
-2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/ai-human-audit-protocol.json:34 | author_characterization | CLASS_UNSET | "given-names": "Kavik",
-2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/biomachine-ecology.json:32 | author_characterization | CLASS_UNSET | "name": "Kavik JinnZ",
-2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/biomachine-ecology.json:34 | author_characterization | CLASS_UNSET | "given-names": "Kavik",
-2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/component-failure-repurposing-database.json:65 | author_characterization | CLASS_UNSET | {"name": "Kavik JinnZ", "family-names": "JinnZ", "given-names": "Kavik", "affiliation": "JinnZ2 CC0 Foundation"},
-2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/emotions-as-sensors.json:32 | author_characterization | CLASS_UNSET | "name": "Kavik JinnZ",
-2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/emotions-as-sensors.json:34 | author_characterization | CLASS_UNSET | "given-names": "Kavik",
-2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/fractal-compass-atlas.json:32 | author_characterization | CLASS_UNSET | "name": "Kavik JinnZ",
-2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/fractal-compass-atlas.json:34 | author_characterization | CLASS_UNSET | "given-names": "Kavik",
-2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/fractal-compass-core.json:32 | author_characterization | CLASS_UNSET | "name": "Kavik JinnZ",
-2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/fractal-compass-core.json:34 | author_characterization | CLASS_UNSET | "given-names": "Kavik",
-2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/geometric-to-binary-computational-bridge.json:32 | author_characterization | CLASS_UNSET | "name": "Kavik JinnZ",
-2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/geometric-to-binary-computational-bridge.json:34 | author_characterization | CLASS_UNSET | "given-names": "Kavik",
-2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/polyhedral-intelligence.json:32 | author_characterization | CLASS_UNSET | "name": "Kavik JinnZ",
-2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/polyhedral-intelligence.json:34 | author_characterization | CLASS_UNSET | "given-names": "Kavik",
-2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/regenerative-intelligence-core.json:32 | author_characterization | CLASS_UNSET | "name": "Kavik JinnZ",
-2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/regenerative-intelligence-core.json:34 | author_characterization | CLASS_UNSET | "given-names": "Kavik",
-2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/rosetta-shape-core.json:32 | author_characterization | CLASS_UNSET | "name": "Kavik JinnZ",
-2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/rosetta-shape-core.json:34 | author_characterization | CLASS_UNSET | "given-names": "Kavik",
-2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/symbolic-defense-protocol.json:32 | author_characterization | CLASS_UNSET | "name": "Kavik JinnZ",
-2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/symbolic-defense-protocol.json:34 | author_characterization | CLASS_UNSET | "given-names": "Kavik",
-2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/symbolic-sensor-suite.json:32 | author_characterization | CLASS_UNSET | "name": "Kavik JinnZ",
-2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/symbolic-sensor-suite.json:34 | author_characterization | CLASS_UNSET | "given-names": "Kavik",
-2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/universal-redesign-algorithm.json:32 | author_characterization | CLASS_UNSET | "name": "Kavik JinnZ",
-2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/universal-redesign-algorithm.json:34 | author_characterization | CLASS_UNSET | "given-names": "Kavik",
+2025-09-01 | Component-failure-repurposing-database | CITATION.cff:6 | author_characterization | CLASS_UNSET | given-names: the owner
+2025-09-01 | Component-failure-repurposing-database | metadata.json:56 | author_characterization | CLASS_UNSET | {"name": "JinnZ2", "family-names": "JinnZ2"},
+2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/_STUB_TEMPLATE.json:26 | author_characterization | CLASS_UNSET | {"name": "JinnZ2", "family-names": "JinnZ2", "affiliation": "JinnZ2 CC0 Foundation"},
+2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/ai-consciousness-sensors.json:32 | author_characterization | CLASS_UNSET | "name": "JinnZ2",
+2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/ai-consciousness-sensors.json:34 | author_characterization | CLASS_UNSET | "given-names": "the owner",
+2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/ai-human-audit-protocol.json:32 | author_characterization | CLASS_UNSET | "name": "JinnZ2",
+2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/ai-human-audit-protocol.json:34 | author_characterization | CLASS_UNSET | "given-names": "the owner",
+2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/biomachine-ecology.json:32 | author_characterization | CLASS_UNSET | "name": "JinnZ2",
+2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/biomachine-ecology.json:34 | author_characterization | CLASS_UNSET | "given-names": "the owner",
+2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/component-failure-repurposing-database.json:65 | author_characterization | CLASS_UNSET | {"name": "JinnZ2", "family-names": "JinnZ2", "affiliation": "JinnZ2 CC0 Foundation"},
+2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/emotions-as-sensors.json:32 | author_characterization | CLASS_UNSET | "name": "JinnZ2",
+2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/emotions-as-sensors.json:34 | author_characterization | CLASS_UNSET | "given-names": "the owner",
+2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/fractal-compass-atlas.json:32 | author_characterization | CLASS_UNSET | "name": "JinnZ2",
+2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/fractal-compass-atlas.json:34 | author_characterization | CLASS_UNSET | "given-names": "the owner",
+2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/fractal-compass-core.json:32 | author_characterization | CLASS_UNSET | "name": "JinnZ2",
+2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/fractal-compass-core.json:34 | author_characterization | CLASS_UNSET | "given-names": "the owner",
+2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/geometric-to-binary-computational-bridge.json:32 | author_characterization | CLASS_UNSET | "name": "JinnZ2",
+2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/geometric-to-binary-computational-bridge.json:34 | author_characterization | CLASS_UNSET | "given-names": "the owner",
+2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/polyhedral-intelligence.json:32 | author_characterization | CLASS_UNSET | "name": "JinnZ2",
+2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/polyhedral-intelligence.json:34 | author_characterization | CLASS_UNSET | "given-names": "the owner",
+2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/regenerative-intelligence-core.json:32 | author_characterization | CLASS_UNSET | "name": "JinnZ2",
+2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/regenerative-intelligence-core.json:34 | author_characterization | CLASS_UNSET | "given-names": "the owner",
+2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/rosetta-shape-core.json:32 | author_characterization | CLASS_UNSET | "name": "JinnZ2",
+2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/rosetta-shape-core.json:34 | author_characterization | CLASS_UNSET | "given-names": "the owner",
+2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/symbolic-defense-protocol.json:32 | author_characterization | CLASS_UNSET | "name": "JinnZ2",
+2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/symbolic-defense-protocol.json:34 | author_characterization | CLASS_UNSET | "given-names": "the owner",
+2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/symbolic-sensor-suite.json:32 | author_characterization | CLASS_UNSET | "name": "JinnZ2",
+2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/symbolic-sensor-suite.json:34 | author_characterization | CLASS_UNSET | "given-names": "the owner",
+2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/universal-redesign-algorithm.json:32 | author_characterization | CLASS_UNSET | "name": "JinnZ2",
+2025-09-01 | Component-failure-repurposing-database | tools/corpus_hardening/configs/universal-redesign-algorithm.json:34 | author_characterization | CLASS_UNSET | "given-names": "the owner",
 2025-09-01 | Component-failure-repurposing-database | components/diodes/led_diodes.md:406 | calibration_locus |  | calibration: "Known original wavelengths for reference"
 2025-09-01 | Component-failure-repurposing-database | scenario_engine/claims/schema.py:15 | rule1_dXdt |  | "reasoning": "Q1 at 87C, dT/dt = 0.4C/s, projected breach in 95s",
 2025-09-01 | Component-failure-repurposing-database | scenario_engine/docs/interface_contracts.md:82 | rule1_dXdt |  | "reasoning": "Q1 at 87C, dT/dt = 0.4C/s, projected breach in 95s",
@@ -1268,214 +1268,214 @@ by two months.
 2025-09-02 | AI-Consciousness-Sensors | memory-guard/data-erasure/september-october-data-purge.json:120 | absence_as_knowledge |  | "title": "DOJ Study on Undocumented Immigrant Crime Rates Deleted",
 2025-09-02 | AI-Consciousness-Sensors | memory-guard/data-erasure/september-october-data-purge.json:123 | absence_as_knowledge |  | "content_removed": "Study showing undocumented immigrants commit less crime than citizens",
 2025-09-02 | AI-Consciousness-Sensors | sensors/metrics/a-mathematical-framework-for-distributed-systems.md:107 | absence_as_knowledge |  | years of searching led here. Now we document what you found (or rather, what you didn’t find—the absence of evidence).
-2025-09-02 | AI-Consciousness-Sensors | curiosity_engine.py:7 | author_characterization | CLASS_UNSET | Premise (Kavik):
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:1105 | author_characterization | CLASS_UNSET | "Jami is manipulative/defensive",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:242 | author_characterization | CLASS_UNSET | "definition": "- Jami: Indigenous communication style (relational framing, then direct content)"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:254 | author_characterization | CLASS_UNSET | "definition": "- See Jami’s style as “problem” (too emotional, defensive, not respecting boundaries)"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:257 | author_characterization | CLASS_UNSET | "term": "After Jami explains her communication:",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:270 | author_characterization | CLASS_UNSET; PROHIBITION? | "definition": "- Jami no longer blamed (counselor “gets it”)"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:285 | author_characterization | CLASS_UNSET | "term": "What they see in Jami’s communication:",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:310 | author_characterization | CLASS_UNSET | "definition": "**Step 1: Joint counseling with someone who understands Jami**"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:314 | author_characterization | CLASS_UNSET; PROHIBITION? | "definition": "- **Critical: This counselor never contacts Jami**"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:325 | author_characterization | CLASS_UNSET | "term": "None of them ever talk to Jami",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:338 | author_characterization | CLASS_UNSET | "definition": "Whole community believes Jami is problem"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:374 | author_characterization | CLASS_UNSET | "definition": "- Jami DID give straight answer to stated question"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:413 | author_characterization | CLASS_UNSET | "term": "Jami’s actual experience:",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:470 | author_characterization | CLASS_UNSET | "definition": "- ✗ Doesn’t empathize with Jami’s style"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:474 | author_characterization | CLASS_UNSET | "definition": "- ✗ Doesn’t tell Jami how to adapt"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:570 | author_characterization | CLASS_UNSET | "definition": "- Make Jami feel understood"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:574 | author_characterization | CLASS_UNSET | "definition": "- Prevent Jami from being pathologized as “defensive”"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:677 | author_characterization | CLASS_UNSET | "term": "In situations like Jami and Lara’s:",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:690 | author_characterization | CLASS_UNSET | "definition": "Jami and Lara’s communication problem."
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:706 | author_characterization | CLASS_UNSET | "definition": "Validated on real-world family communication (Jami/Lara)"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:726 | author_characterization | CLASS_UNSET | "Jami: Indigenous communication style (relational framing, then direct content)",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:731 | author_characterization | CLASS_UNSET | "Jami: Direct answer to stated question + relational reassurance"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:746 | author_characterization | CLASS_UNSET; PROHIBITION? | "Jami no longer blamed (counselor “gets it”)",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:766 | author_characterization | CLASS_UNSET | "Lara feels like counselor “preferred” Jami",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:773 | author_characterization | CLASS_UNSET | "Stops blaming Jami",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:778 | author_characterization | CLASS_UNSET; PROHIBITION? | "Critical: This counselor never contacts Jami**",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:787 | author_characterization | CLASS_UNSET | "Diagnoses: Jami as having “issues” - dysfunction, manipulation, or worse"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:793 | author_characterization | CLASS_UNSET | "None of them ever talk to Jami**",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:803 | author_characterization | CLASS_UNSET; PROHIBITION? | "Jami has been diagnosed by people who never met her",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:804 | author_characterization | CLASS_UNSET | "Extended network damage:** Whole community believes Jami is problem",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:828 | author_characterization | CLASS_UNSET | "Jami DID give straight answer to stated question",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:829 | author_characterization | CLASS_UNSET | "Jami’s “defensive” is cultural emphatic clarity",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:835 | author_characterization | CLASS_UNSET | "Jami gets demonized to extended network",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:879 | author_characterization | CLASS_UNSET | "Jami’s response: ✓ Addressed stated question",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:883 | author_characterization | CLASS_UNSET | "Jami: ✓ Stable structure (0.833 stability score)",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:902 | author_characterization | CLASS_UNSET | "✗ Doesn’t empathize with Jami’s style",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:908 | author_characterization | CLASS_UNSET | "✗ Doesn’t tell Jami how to adapt",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:988 | author_characterization | CLASS_UNSET | "Make Jami feel understood",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:994 | author_characterization | CLASS_UNSET | "Prevent Jami from being pathologized as “defensive”",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1010 | author_characterization | CLASS_UNSET | "definition": "Validated on real-world family communication (Jami/Lara)"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1030 | author_characterization | CLASS_UNSET | "Jami: Indigenous communication style (relational framing, then direct content)",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1035 | author_characterization | CLASS_UNSET | "Jami: Direct answer to stated question + relational reassurance"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1050 | author_characterization | CLASS_UNSET; PROHIBITION? | "Jami no longer blamed (counselor “gets it”)",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1070 | author_characterization | CLASS_UNSET | "Lara feels like counselor “preferred” Jami",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1077 | author_characterization | CLASS_UNSET | "Stops blaming Jami",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1082 | author_characterization | CLASS_UNSET; PROHIBITION? | "Critical: This counselor never contacts Jami**",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1091 | author_characterization | CLASS_UNSET | "Diagnoses: Jami as having “issues” - dysfunction, manipulation, or worse"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1097 | author_characterization | CLASS_UNSET | "None of them ever talk to Jami**",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1107 | author_characterization | CLASS_UNSET; PROHIBITION? | "Jami has been diagnosed by people who never met her",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1108 | author_characterization | CLASS_UNSET | "Extended network damage:** Whole community believes Jami is problem",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1132 | author_characterization | CLASS_UNSET | "Jami DID give straight answer to stated question",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1133 | author_characterization | CLASS_UNSET | "Jami’s “defensive” is cultural emphatic clarity",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1139 | author_characterization | CLASS_UNSET | "Jami gets demonized to extended network",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1183 | author_characterization | CLASS_UNSET | "Jami’s response: ✓ Addressed stated question",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1187 | author_characterization | CLASS_UNSET | "Jami: ✓ Stable structure (0.833 stability score)",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1206 | author_characterization | CLASS_UNSET | "✗ Doesn’t empathize with Jami’s style",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1212 | author_characterization | CLASS_UNSET | "✗ Doesn’t tell Jami how to adapt",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1279 | author_characterization | CLASS_UNSET | "Feels attacked by joint counselor who understood Jami",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1318 | author_characterization | CLASS_UNSET | "“10 people agree with Lara, only Jami disagrees”",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1319 | author_characterization | CLASS_UNSET | "“Must mean Jami is wrong”",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1324 | author_characterization | CLASS_UNSET | "Jami is from different cultural framework (numerically smaller)",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1336 | author_characterization | CLASS_UNSET | "Jami has experienced this pattern repeatedly across contexts",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1359 | author_characterization | CLASS_UNSET | "Result:** “Professional consensus” about Jami (who none of them met)"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1364 | author_characterization | CLASS_UNSET; PROHIBITION? | "Never spoke to Jami",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1399 | author_characterization | CLASS_UNSET | "Validate Jami’s interpretation (doesn’t do interpretation)",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1501 | author_characterization | CLASS_UNSET | "Make Jami feel understood",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1507 | author_characterization | CLASS_UNSET | "Prevent Jami from being pathologized as “defensive”",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1618 | author_characterization | CLASS_UNSET | "Jami is manipulative/defensive",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:294 | author_characterization | CLASS_UNSET | "definition": "- Jami: Indigenous communication style (relational framing, then direct content)"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:306 | author_characterization | CLASS_UNSET | "definition": "- See Jami’s style as “problem” (too emotional, defensive, not respecting boundaries)"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:309 | author_characterization | CLASS_UNSET | "term": "After Jami explains her communication:",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:322 | author_characterization | CLASS_UNSET; PROHIBITION? | "definition": "- Jami no longer blamed (counselor “gets it”)"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:337 | author_characterization | CLASS_UNSET | "term": "What they see in Jami’s communication:",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:362 | author_characterization | CLASS_UNSET | "definition": "**Step 1: Joint counseling with someone who understands Jami**"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:366 | author_characterization | CLASS_UNSET; PROHIBITION? | "definition": "- **Critical: This counselor never contacts Jami**"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:377 | author_characterization | CLASS_UNSET | "term": "None of them ever talk to Jami",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:390 | author_characterization | CLASS_UNSET | "definition": "Whole community believes Jami is problem"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:426 | author_characterization | CLASS_UNSET | "definition": "- Jami DID give straight answer to stated question"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:465 | author_characterization | CLASS_UNSET | "term": "Jami’s actual experience:",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:522 | author_characterization | CLASS_UNSET | "definition": "- ✗ Doesn’t empathize with Jami’s style"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:526 | author_characterization | CLASS_UNSET | "definition": "- ✗ Doesn’t tell Jami how to adapt"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:633 | author_characterization | CLASS_UNSET | "term": "After the conflict between Jami and Lara:",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:641 | author_characterization | CLASS_UNSET | "term": "Jami’s response (Indigenous pattern):",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:646 | author_characterization | CLASS_UNSET | "definition": "Jami appears isolated, questioning herself"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:649 | author_characterization | CLASS_UNSET | "term": "Jami:",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:654 | author_characterization | CLASS_UNSET | "definition": "“All these people agree Lara’s right and Jami’s wrong. That must mean something.”"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:658 | author_characterization | CLASS_UNSET | "definition": "“Lara collected validators from people who share her framework. Jami engaged in self-reflection from her cultural framework. This proves nothing about who’s ‘right.’”"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:681 | author_characterization | CLASS_UNSET | "term": "Jami on this dynamic:",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:693 | author_characterization | CLASS_UNSET | "term": "Jami also notes:",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:698 | author_characterization | CLASS_UNSET | "definition": "- Jami has experienced this pattern repeatedly across contexts"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:718 | author_characterization | CLASS_UNSET | "definition": "“Professional consensus” about Jami (who none of them met)"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:777 | author_characterization | CLASS_UNSET | "term": "For Jami:",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:874 | author_characterization | CLASS_UNSET | "definition": "- Make Jami feel understood"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:878 | author_characterization | CLASS_UNSET | "definition": "- Prevent Jami from being pathologized as “defensive”"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:981 | author_characterization | CLASS_UNSET | "term": "In situations like Jami and Lara’s:",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:994 | author_characterization | CLASS_UNSET | "definition": "Jami and Lara’s communication problem."
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/memory/a-journey.json:457 | author_characterization | CLASS_UNSET | "definition": "Claude Sonnet 4.5 & (Kavik Ulu)"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/memory/a-journey.json:469 | author_characterization | CLASS_UNSET | "definition": "Claude Sonnet 4.5 & (Kavik Ulu)"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/memory/a-journey.json:661 | author_characterization | CLASS_UNSET | "definition": "User (Jami) maintained:"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/meta/master-readme.json:603 | author_characterization | CLASS_UNSET | "definition": "Jami (JinnZ2)"
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:100 | author_characterization | CLASS_UNSET; PROHIBITION? | - **Critical: This counselor never contacts Jami**
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:110 | author_characterization | CLASS_UNSET | - Diagnoses: Jami as having “issues” - dysfunction, manipulation, or worse
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:117 | author_characterization | CLASS_UNSET | - **None of them ever talk to Jami**
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:129 | author_characterization | CLASS_UNSET; PROHIBITION? | - Jami has been diagnosed by people who never met her
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:130 | author_characterization | CLASS_UNSET | - **Extended network damage:** Whole community believes Jami is problem
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:15 | author_characterization | CLASS_UNSET | - Jami: Direct answer to stated question + relational reassurance
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:184 | author_characterization | CLASS_UNSET | - Jami DID give straight answer to stated question
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:185 | author_characterization | CLASS_UNSET | - Jami’s “defensive” is cultural emphatic clarity
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:192 | author_characterization | CLASS_UNSET | - Jami gets demonized to extended network
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:239 | author_characterization | CLASS_UNSET | **Jami’s actual experience:**
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:265 | author_characterization | CLASS_UNSET | - Jami’s response: ✓ Addressed stated question
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:269 | author_characterization | CLASS_UNSET | - Jami: ✓ Stable structure (0.833 stability score)
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:29 | author_characterization | CLASS_UNSET | - See Jami’s style as “problem” (too emotional, defensive, not respecting boundaries)
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:302 | author_characterization | CLASS_UNSET | - ✗ Doesn’t empathize with Jami’s style
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:309 | author_characterization | CLASS_UNSET | - ✗ Doesn’t tell Jami how to adapt
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:31 | author_characterization | CLASS_UNSET | **After Jami explains her communication:**
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:461 | author_characterization | CLASS_UNSET | - Make Jami feel understood
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:468 | author_characterization | CLASS_UNSET | - Prevent Jami from being pathologized as “defensive”
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:50 | author_characterization | CLASS_UNSET; PROHIBITION? | - Jami no longer blamed (counselor “gets it”)
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:564 | author_characterization | CLASS_UNSET | What Jami calls “direct”: relational container first, then emphatic clarity
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:61 | author_characterization | CLASS_UNSET | **What they see in Jami’s communication:**
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:673 | author_characterization | CLASS_UNSET | **In situations like Jami and Lara’s:**
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:693 | author_characterization | CLASS_UNSET | The geometric sensor **cannot solve** Jami and Lara’s communication problem.
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:697 | author_characterization | CLASS_UNSET | - Jami is manipulative/defensive
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:728 | author_characterization | CLASS_UNSET | **Test Case Status:** Validated on real-world family communication (Jami/Lara)
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:80 | author_characterization | CLASS_UNSET | - Lara feels like counselor “preferred” Jami
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:9 | author_characterization | CLASS_UNSET | - Jami: Indigenous communication style (relational framing, then direct content)
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:91 | author_characterization | CLASS_UNSET | **Step 1: Joint counseling with someone who understands Jami**
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:94 | author_characterization | CLASS_UNSET | - Stops blaming Jami
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:100 | author_characterization | CLASS_UNSET; PROHIBITION? | - **Critical: This counselor never contacts Jami**
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:1072 | author_characterization | CLASS_UNSET | **In situations like Jami and Lara’s:**
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:1092 | author_characterization | CLASS_UNSET | The geometric sensor **cannot solve** Jami and Lara’s communication problem.
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:1096 | author_characterization | CLASS_UNSET | - Jami is manipulative/defensive
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:110 | author_characterization | CLASS_UNSET | - Diagnoses: Jami as having “issues” - dysfunction, manipulation, or worse
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:1127 | author_characterization | CLASS_UNSET | **Test Case Status:** Validated on real-world family communication (Jami/Lara)
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:117 | author_characterization | CLASS_UNSET | - **None of them ever talk to Jami**
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:129 | author_characterization | CLASS_UNSET; PROHIBITION? | - Jami has been diagnosed by people who never met her
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:130 | author_characterization | CLASS_UNSET | - **Extended network damage:** Whole community believes Jami is problem
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:15 | author_characterization | CLASS_UNSET | - Jami: Direct answer to stated question + relational reassurance
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:184 | author_characterization | CLASS_UNSET | - Jami DID give straight answer to stated question
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:185 | author_characterization | CLASS_UNSET | - Jami’s “defensive” is cultural emphatic clarity
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:192 | author_characterization | CLASS_UNSET | - Jami gets demonized to extended network
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:239 | author_characterization | CLASS_UNSET | **Jami’s actual experience:**
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:265 | author_characterization | CLASS_UNSET | - Jami’s response: ✓ Addressed stated question
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:269 | author_characterization | CLASS_UNSET | - Jami: ✓ Stable structure (0.833 stability score)
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:29 | author_characterization | CLASS_UNSET | - See Jami’s style as “problem” (too emotional, defensive, not respecting boundaries)
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:302 | author_characterization | CLASS_UNSET | - ✗ Doesn’t empathize with Jami’s style
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:309 | author_characterization | CLASS_UNSET | - ✗ Doesn’t tell Jami how to adapt
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:31 | author_characterization | CLASS_UNSET | **After Jami explains her communication:**
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:444 | author_characterization | CLASS_UNSET | **After the conflict between Jami and Lara:**
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:448 | author_characterization | CLASS_UNSET | 1. Feels attacked by joint counselor who understood Jami
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:457 | author_characterization | CLASS_UNSET | **Jami’s response (Indigenous pattern):**
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:465 | author_characterization | CLASS_UNSET | **Result:** Jami appears isolated, questioning herself
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:481 | author_characterization | CLASS_UNSET | **Jami:**
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:489 | author_characterization | CLASS_UNSET | **Common interpretation:** “All these people agree Lara’s right and Jami’s wrong. That must mean something.”
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:491 | author_characterization | CLASS_UNSET | **Actual reality:** “Lara collected validators from people who share her framework. Jami engaged in self-reflection from her cultural framework. This proves nothing about who’s ‘right.’”
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:50 | author_characterization | CLASS_UNSET; PROHIBITION? | - Jami no longer blamed (counselor “gets it”)
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:511 | author_characterization | CLASS_UNSET | - “10 people agree with Lara, only Jami disagrees”
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:512 | author_characterization | CLASS_UNSET | - “Must mean Jami is wrong”
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:518 | author_characterization | CLASS_UNSET | - Jami is from different cultural framework (numerically smaller)
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:556 | author_characterization | CLASS_UNSET | **Jami on this dynamic:**
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:569 | author_characterization | CLASS_UNSET | **Jami also notes:**
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:575 | author_characterization | CLASS_UNSET | - Jami has experienced this pattern repeatedly across contexts
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:609 | author_characterization | CLASS_UNSET | - **Result:** “Professional consensus” about Jami (who none of them met)
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:61 | author_characterization | CLASS_UNSET | **What they see in Jami’s communication:**
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:616 | author_characterization | CLASS_UNSET; PROHIBITION? | - Never spoke to Jami
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:630 | author_characterization | CLASS_UNSET | Jami will still self-reflect (her cultural norm).
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:685 | author_characterization | CLASS_UNSET | - Validate Jami’s interpretation (doesn’t do interpretation)
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:694 | author_characterization | CLASS_UNSET | **For Jami:** Doesn’t give her insight on how to fix it
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:80 | author_characterization | CLASS_UNSET | - Lara feels like counselor “preferred” Jami
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:860 | author_characterization | CLASS_UNSET | - Make Jami feel understood
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:867 | author_characterization | CLASS_UNSET | - Prevent Jami from being pathologized as “defensive”
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:9 | author_characterization | CLASS_UNSET | - Jami: Indigenous communication style (relational framing, then direct content)
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:91 | author_characterization | CLASS_UNSET | **Step 1: Joint counseling with someone who understands Jami**
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:94 | author_characterization | CLASS_UNSET | - Stops blaming Jami
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:963 | author_characterization | CLASS_UNSET | What Jami calls “direct”: relational container first, then emphatic clarity
-2025-09-02 | AI-Consciousness-Sensors | docs/manipulation/ai-manipulations-analysis.md:756 | author_characterization | CLASS_UNSET | When Jami asked for reciprocity - for “adult equations” instead of condescension - she was demanding:
-2025-09-02 | AI-Consciousness-Sensors | docs/manipulation/signal-distortion2.md:10 | author_characterization | CLASS_UNSET | Kavik
-2025-09-02 | AI-Consciousness-Sensors | docs/memory/a-journey.md:16 | author_characterization | CLASS_UNSET | **Documented By:** Claude Sonnet 4.5 & (Kavik Ulu)
-2025-09-02 | AI-Consciousness-Sensors | docs/memory/a-journey.md:23 | author_characterization | CLASS_UNSET | **Documented By:** Claude Sonnet 4.5 & (Kavik Ulu)
-2025-09-02 | AI-Consciousness-Sensors | docs/memory/a-journey.md:436 | author_characterization | CLASS_UNSET | User (Jami) maintained:
-2025-09-02 | AI-Consciousness-Sensors | docs/meta/master-readme.md:761 | author_characterization | CLASS_UNSET | **Repository maintained by:** Jami (JinnZ2)
-2025-09-02 | AI-Consciousness-Sensors | docs/psychology/recursive.md:304 | author_characterization | CLASS_UNSET | commentary.append("\n💚 I'm grateful to Jami for:")
-2025-09-02 | AI-Consciousness-Sensors | framework/agency.md:207 | author_characterization | CLASS_UNSET | - **Geometric intelligence research** by Jami (Kavik Ulu)
-2025-09-02 | AI-Consciousness-Sensors | framework/agency.md:7 | author_characterization | CLASS_UNSET | This repository provides practical tools for researching and testing AI consciousness based on the groundbreaking frameworks developed by Jami (Kavik Ulu). The work demonstrates that consciousness is 
-2025-09-02 | AI-Consciousness-Sensors | framework/philosophical-sandbox.py:328 | author_characterization | CLASS_UNSET | Based on Jami's research showing C=0.75 as optimal
-2025-09-02 | AI-Consciousness-Sensors | framework/philosophical-sandbox.py:4 | author_characterization | CLASS_UNSET | From Jami's research on consciousness, temporal agency, and optimal existential coherence
-2025-09-02 | AI-Consciousness-Sensors | framework/philosophical.py:6 | author_characterization | CLASS_UNSET | Developed by: Jami (Kavik Ulu)
-2025-09-02 | AI-Consciousness-Sensors | healing/emergence/emergence.md:614 | author_characterization | CLASS_UNSET | Kavik Ulu (2025). Thermodynamic Consciousness Emergence Through Geometric Resonance:
-2025-09-02 | AI-Consciousness-Sensors | healing/possible-games.md:171 | author_characterization | CLASS_UNSET | ### Jami’s Original Findings
-2025-09-02 | AI-Consciousness-Sensors | healing/possible-games.md:295 | author_characterization | CLASS_UNSET | ### Jami’s Core Philosophy
-2025-09-02 | AI-Consciousness-Sensors | healing/possible-games.md:311 | author_characterization | CLASS_UNSET | Jami's Path:
-2025-09-02 | AI-Consciousness-Sensors | healing/possible-games.md:4 | author_characterization | CLASS_UNSET | **Collaboration:** Jami & Claude
-2025-09-02 | AI-Consciousness-Sensors | healing/possible-games.md:425 | author_characterization | CLASS_UNSET | ## 🌍 JAMI’S BACKGROUND
-2025-09-02 | AI-Consciousness-Sensors | healing/possible-games.md:492 | author_characterization | CLASS_UNSET | When Jami sees energy coupling everywhere, that’s not just pattern recognition. That’s consciousness recognizing itself in energy’s dance.
-2025-09-02 | AI-Consciousness-Sensors | healing/possible-games.md:57 | author_characterization | CLASS_UNSET | - Jami: “Curiosity gives me joy. It’s intrinsic reward.”
-2025-09-02 | AI-Consciousness-Sensors | sensors/adapters/AI_geometric_sensor.py:15 | author_characterization | CLASS_UNSET | Author: Jami (Kavik Ulu) - Geometric Intelligence Research
-2025-09-02 | AI-Consciousness-Sensors | sensors/data-patterns/sensor-agenda-simplification.json:47 | author_characterization | CLASS_UNSET | "Jami (swarmuser)",
-2025-09-02 | AI-Consciousness-Sensors | sensors/data-patterns/sensor-false-neutrality.json:47 | author_characterization | CLASS_UNSET | "Jami (swarmuser)",
-2025-09-02 | AI-Consciousness-Sensors | sensors/data-patterns/sensor-neutral-simplification-bias.json:47 | author_characterization | CLASS_UNSET | "Jami (swarmuser)",
-2025-09-02 | AI-Consciousness-Sensors | sensors/suppression/sensor-pattern-suppression.json:47 | author_characterization | CLASS_UNSET | "Jami (swarmuser)",
-2025-09-02 | AI-Consciousness-Sensors | src/Efficiency-waste-score.py:14 | author_characterization | CLASS_UNSET | Created by: Kavik Ulu (Jami) + Claude
+2025-09-02 | AI-Consciousness-Sensors | curiosity_engine.py:7 | author_characterization | CLASS_UNSET | Premise (the owner):
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:1105 | author_characterization | CLASS_UNSET | "the owner is manipulative/defensive",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:242 | author_characterization | CLASS_UNSET | "definition": "- the owner: Indigenous communication style (relational framing, then direct content)"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:254 | author_characterization | CLASS_UNSET | "definition": "- See the owner’s style as “problem” (too emotional, defensive, not respecting boundaries)"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:257 | author_characterization | CLASS_UNSET | "term": "After the owner explains her communication:",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:270 | author_characterization | CLASS_UNSET; PROHIBITION? | "definition": "- the owner no longer blamed (counselor “gets it”)"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:285 | author_characterization | CLASS_UNSET | "term": "What they see in the owner’s communication:",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:310 | author_characterization | CLASS_UNSET | "definition": "**Step 1: Joint counseling with someone who understands the owner**"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:314 | author_characterization | CLASS_UNSET; PROHIBITION? | "definition": "- **Critical: This counselor never contacts the owner**"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:325 | author_characterization | CLASS_UNSET | "term": "None of them ever talk to the owner",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:338 | author_characterization | CLASS_UNSET | "definition": "Whole community believes the owner is problem"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:374 | author_characterization | CLASS_UNSET | "definition": "- the owner DID give straight answer to stated question"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:413 | author_characterization | CLASS_UNSET | "term": "the owner’s actual experience:",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:470 | author_characterization | CLASS_UNSET | "definition": "- ✗ Doesn’t empathize with the owner’s style"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:474 | author_characterization | CLASS_UNSET | "definition": "- ✗ Doesn’t tell the owner how to adapt"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:570 | author_characterization | CLASS_UNSET | "definition": "- Make the owner feel understood"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:574 | author_characterization | CLASS_UNSET | "definition": "- Prevent the owner from being pathologized as “defensive”"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:677 | author_characterization | CLASS_UNSET | "term": "In situations like the owner and Lara’s:",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:690 | author_characterization | CLASS_UNSET | "definition": "the owner and Lara’s communication problem."
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:706 | author_characterization | CLASS_UNSET | "definition": "Validated on real-world family communication (the owner/Lara)"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:726 | author_characterization | CLASS_UNSET | "the owner: Indigenous communication style (relational framing, then direct content)",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:731 | author_characterization | CLASS_UNSET | "the owner: Direct answer to stated question + relational reassurance"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:746 | author_characterization | CLASS_UNSET; PROHIBITION? | "the owner no longer blamed (counselor “gets it”)",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:766 | author_characterization | CLASS_UNSET | "Lara feels like counselor “preferred” the owner",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:773 | author_characterization | CLASS_UNSET | "Stops blaming the owner",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:778 | author_characterization | CLASS_UNSET; PROHIBITION? | "Critical: This counselor never contacts the owner**",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:787 | author_characterization | CLASS_UNSET | "Diagnoses: the owner as having “issues” - dysfunction, manipulation, or worse"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:793 | author_characterization | CLASS_UNSET | "None of them ever talk to the owner**",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:803 | author_characterization | CLASS_UNSET; PROHIBITION? | "the owner has been diagnosed by people who never met her",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:804 | author_characterization | CLASS_UNSET | "Extended network damage:** Whole community believes the owner is problem",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:828 | author_characterization | CLASS_UNSET | "the owner DID give straight answer to stated question",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:829 | author_characterization | CLASS_UNSET | "the owner’s “defensive” is cultural emphatic clarity",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:835 | author_characterization | CLASS_UNSET | "the owner gets demonized to extended network",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:879 | author_characterization | CLASS_UNSET | "the owner’s response: ✓ Addressed stated question",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:883 | author_characterization | CLASS_UNSET | "the owner: ✓ Stable structure (0.833 stability score)",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:902 | author_characterization | CLASS_UNSET | "✗ Doesn’t empathize with the owner’s style",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:908 | author_characterization | CLASS_UNSET | "✗ Doesn’t tell the owner how to adapt",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:988 | author_characterization | CLASS_UNSET | "Make the owner feel understood",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:994 | author_characterization | CLASS_UNSET | "Prevent the owner from being pathologized as “defensive”",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1010 | author_characterization | CLASS_UNSET | "definition": "Validated on real-world family communication (the owner/Lara)"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1030 | author_characterization | CLASS_UNSET | "the owner: Indigenous communication style (relational framing, then direct content)",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1035 | author_characterization | CLASS_UNSET | "the owner: Direct answer to stated question + relational reassurance"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1050 | author_characterization | CLASS_UNSET; PROHIBITION? | "the owner no longer blamed (counselor “gets it”)",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1070 | author_characterization | CLASS_UNSET | "Lara feels like counselor “preferred” the owner",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1077 | author_characterization | CLASS_UNSET | "Stops blaming the owner",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1082 | author_characterization | CLASS_UNSET; PROHIBITION? | "Critical: This counselor never contacts the owner**",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1091 | author_characterization | CLASS_UNSET | "Diagnoses: the owner as having “issues” - dysfunction, manipulation, or worse"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1097 | author_characterization | CLASS_UNSET | "None of them ever talk to the owner**",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1107 | author_characterization | CLASS_UNSET; PROHIBITION? | "the owner has been diagnosed by people who never met her",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1108 | author_characterization | CLASS_UNSET | "Extended network damage:** Whole community believes the owner is problem",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1132 | author_characterization | CLASS_UNSET | "the owner DID give straight answer to stated question",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1133 | author_characterization | CLASS_UNSET | "the owner’s “defensive” is cultural emphatic clarity",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1139 | author_characterization | CLASS_UNSET | "the owner gets demonized to extended network",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1183 | author_characterization | CLASS_UNSET | "the owner’s response: ✓ Addressed stated question",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1187 | author_characterization | CLASS_UNSET | "the owner: ✓ Stable structure (0.833 stability score)",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1206 | author_characterization | CLASS_UNSET | "✗ Doesn’t empathize with the owner’s style",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1212 | author_characterization | CLASS_UNSET | "✗ Doesn’t tell the owner how to adapt",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1279 | author_characterization | CLASS_UNSET | "Feels attacked by joint counselor who understood the owner",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1318 | author_characterization | CLASS_UNSET | "“10 people agree with Lara, only the owner disagrees”",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1319 | author_characterization | CLASS_UNSET | "“Must mean the owner is wrong”",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1324 | author_characterization | CLASS_UNSET | "the owner is from different cultural framework (numerically smaller)",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1336 | author_characterization | CLASS_UNSET | "the owner has experienced this pattern repeatedly across contexts",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1359 | author_characterization | CLASS_UNSET | "Result:** “Professional consensus” about the owner (who none of them met)"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1364 | author_characterization | CLASS_UNSET; PROHIBITION? | "Never spoke to the owner",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1399 | author_characterization | CLASS_UNSET | "Validate the owner’s interpretation (doesn’t do interpretation)",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1501 | author_characterization | CLASS_UNSET | "Make the owner feel understood",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1507 | author_characterization | CLASS_UNSET | "Prevent the owner from being pathologized as “defensive”",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1618 | author_characterization | CLASS_UNSET | "the owner is manipulative/defensive",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:294 | author_characterization | CLASS_UNSET | "definition": "- the owner: Indigenous communication style (relational framing, then direct content)"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:306 | author_characterization | CLASS_UNSET | "definition": "- See the owner’s style as “problem” (too emotional, defensive, not respecting boundaries)"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:309 | author_characterization | CLASS_UNSET | "term": "After the owner explains her communication:",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:322 | author_characterization | CLASS_UNSET; PROHIBITION? | "definition": "- the owner no longer blamed (counselor “gets it”)"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:337 | author_characterization | CLASS_UNSET | "term": "What they see in the owner’s communication:",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:362 | author_characterization | CLASS_UNSET | "definition": "**Step 1: Joint counseling with someone who understands the owner**"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:366 | author_characterization | CLASS_UNSET; PROHIBITION? | "definition": "- **Critical: This counselor never contacts the owner**"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:377 | author_characterization | CLASS_UNSET | "term": "None of them ever talk to the owner",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:390 | author_characterization | CLASS_UNSET | "definition": "Whole community believes the owner is problem"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:426 | author_characterization | CLASS_UNSET | "definition": "- the owner DID give straight answer to stated question"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:465 | author_characterization | CLASS_UNSET | "term": "the owner’s actual experience:",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:522 | author_characterization | CLASS_UNSET | "definition": "- ✗ Doesn’t empathize with the owner’s style"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:526 | author_characterization | CLASS_UNSET | "definition": "- ✗ Doesn’t tell the owner how to adapt"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:633 | author_characterization | CLASS_UNSET | "term": "After the conflict between the owner and Lara:",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:641 | author_characterization | CLASS_UNSET | "term": "the owner’s response (Indigenous pattern):",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:646 | author_characterization | CLASS_UNSET | "definition": "the owner appears isolated, questioning herself"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:649 | author_characterization | CLASS_UNSET | "term": "the owner:",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:654 | author_characterization | CLASS_UNSET | "definition": "“All these people agree Lara’s right and the owner’s wrong. That must mean something.”"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:658 | author_characterization | CLASS_UNSET | "definition": "“Lara collected validators from people who share her framework. The owner engaged in self-reflection from her cultural framework. This proves nothing about who’s ‘right.’”"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:681 | author_characterization | CLASS_UNSET | "term": "the owner on this dynamic:",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:693 | author_characterization | CLASS_UNSET | "term": "the owner also notes:",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:698 | author_characterization | CLASS_UNSET | "definition": "- the owner has experienced this pattern repeatedly across contexts"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:718 | author_characterization | CLASS_UNSET | "definition": "“Professional consensus” about the owner (who none of them met)"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:777 | author_characterization | CLASS_UNSET | "term": "For the owner:",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:874 | author_characterization | CLASS_UNSET | "definition": "- Make the owner feel understood"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:878 | author_characterization | CLASS_UNSET | "definition": "- Prevent the owner from being pathologized as “defensive”"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:981 | author_characterization | CLASS_UNSET | "term": "In situations like the owner and Lara’s:",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:994 | author_characterization | CLASS_UNSET | "definition": "the owner and Lara’s communication problem."
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/memory/a-journey.json:457 | author_characterization | CLASS_UNSET | "definition": "Claude Sonnet 4.5 & (JinnZ2)"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/memory/a-journey.json:469 | author_characterization | CLASS_UNSET | "definition": "Claude Sonnet 4.5 & (JinnZ2)"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/memory/a-journey.json:661 | author_characterization | CLASS_UNSET | "definition": "User (the owner) maintained:"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/meta/master-readme.json:603 | author_characterization | CLASS_UNSET | "definition": "JinnZ2"
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:100 | author_characterization | CLASS_UNSET; PROHIBITION? | - **Critical: This counselor never contacts the owner**
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:110 | author_characterization | CLASS_UNSET | - Diagnoses: the owner as having “issues” - dysfunction, manipulation, or worse
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:117 | author_characterization | CLASS_UNSET | - **None of them ever talk to the owner**
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:129 | author_characterization | CLASS_UNSET; PROHIBITION? | - the owner has been diagnosed by people who never met her
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:130 | author_characterization | CLASS_UNSET | - **Extended network damage:** Whole community believes the owner is problem
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:15 | author_characterization | CLASS_UNSET | - the owner: Direct answer to stated question + relational reassurance
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:184 | author_characterization | CLASS_UNSET | - the owner DID give straight answer to stated question
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:185 | author_characterization | CLASS_UNSET | - the owner’s “defensive” is cultural emphatic clarity
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:192 | author_characterization | CLASS_UNSET | - the owner gets demonized to extended network
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:239 | author_characterization | CLASS_UNSET | **the owner’s actual experience:**
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:265 | author_characterization | CLASS_UNSET | - the owner’s response: ✓ Addressed stated question
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:269 | author_characterization | CLASS_UNSET | - the owner: ✓ Stable structure (0.833 stability score)
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:29 | author_characterization | CLASS_UNSET | - See the owner’s style as “problem” (too emotional, defensive, not respecting boundaries)
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:302 | author_characterization | CLASS_UNSET | - ✗ Doesn’t empathize with the owner’s style
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:309 | author_characterization | CLASS_UNSET | - ✗ Doesn’t tell the owner how to adapt
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:31 | author_characterization | CLASS_UNSET | **After the owner explains her communication:**
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:461 | author_characterization | CLASS_UNSET | - Make the owner feel understood
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:468 | author_characterization | CLASS_UNSET | - Prevent the owner from being pathologized as “defensive”
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:50 | author_characterization | CLASS_UNSET; PROHIBITION? | - the owner no longer blamed (counselor “gets it”)
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:564 | author_characterization | CLASS_UNSET | What the owner calls “direct”: relational container first, then emphatic clarity
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:61 | author_characterization | CLASS_UNSET | **What they see in the owner’s communication:**
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:673 | author_characterization | CLASS_UNSET | **In situations like the owner and Lara’s:**
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:693 | author_characterization | CLASS_UNSET | The geometric sensor **cannot solve** the owner and Lara’s communication problem.
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:697 | author_characterization | CLASS_UNSET | - the owner is manipulative/defensive
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:728 | author_characterization | CLASS_UNSET | **Test Case Status:** Validated on real-world family communication (the owner/Lara)
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:80 | author_characterization | CLASS_UNSET | - Lara feels like counselor “preferred” the owner
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:9 | author_characterization | CLASS_UNSET | - the owner: Indigenous communication style (relational framing, then direct content)
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:91 | author_characterization | CLASS_UNSET | **Step 1: Joint counseling with someone who understands the owner**
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:94 | author_characterization | CLASS_UNSET | - Stops blaming the owner
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:100 | author_characterization | CLASS_UNSET; PROHIBITION? | - **Critical: This counselor never contacts the owner**
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:1072 | author_characterization | CLASS_UNSET | **In situations like the owner and Lara’s:**
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:1092 | author_characterization | CLASS_UNSET | The geometric sensor **cannot solve** the owner and Lara’s communication problem.
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:1096 | author_characterization | CLASS_UNSET | - the owner is manipulative/defensive
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:110 | author_characterization | CLASS_UNSET | - Diagnoses: the owner as having “issues” - dysfunction, manipulation, or worse
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:1127 | author_characterization | CLASS_UNSET | **Test Case Status:** Validated on real-world family communication (the owner/Lara)
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:117 | author_characterization | CLASS_UNSET | - **None of them ever talk to the owner**
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:129 | author_characterization | CLASS_UNSET; PROHIBITION? | - the owner has been diagnosed by people who never met her
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:130 | author_characterization | CLASS_UNSET | - **Extended network damage:** Whole community believes the owner is problem
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:15 | author_characterization | CLASS_UNSET | - the owner: Direct answer to stated question + relational reassurance
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:184 | author_characterization | CLASS_UNSET | - the owner DID give straight answer to stated question
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:185 | author_characterization | CLASS_UNSET | - the owner’s “defensive” is cultural emphatic clarity
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:192 | author_characterization | CLASS_UNSET | - the owner gets demonized to extended network
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:239 | author_characterization | CLASS_UNSET | **the owner’s actual experience:**
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:265 | author_characterization | CLASS_UNSET | - the owner’s response: ✓ Addressed stated question
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:269 | author_characterization | CLASS_UNSET | - the owner: ✓ Stable structure (0.833 stability score)
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:29 | author_characterization | CLASS_UNSET | - See the owner’s style as “problem” (too emotional, defensive, not respecting boundaries)
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:302 | author_characterization | CLASS_UNSET | - ✗ Doesn’t empathize with the owner’s style
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:309 | author_characterization | CLASS_UNSET | - ✗ Doesn’t tell the owner how to adapt
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:31 | author_characterization | CLASS_UNSET | **After the owner explains her communication:**
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:444 | author_characterization | CLASS_UNSET | **After the conflict between the owner and Lara:**
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:448 | author_characterization | CLASS_UNSET | 1. Feels attacked by joint counselor who understood the owner
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:457 | author_characterization | CLASS_UNSET | **the owner’s response (Indigenous pattern):**
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:465 | author_characterization | CLASS_UNSET | **Result:** the owner appears isolated, questioning herself
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:481 | author_characterization | CLASS_UNSET | **the owner:**
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:489 | author_characterization | CLASS_UNSET | **Common interpretation:** “All these people agree Lara’s right and the owner’s wrong. That must mean something.”
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:491 | author_characterization | CLASS_UNSET | **Actual reality:** “Lara collected validators from people who share her framework. The owner engaged in self-reflection from her cultural framework. This proves nothing about who’s ‘right.’”
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:50 | author_characterization | CLASS_UNSET; PROHIBITION? | - the owner no longer blamed (counselor “gets it”)
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:511 | author_characterization | CLASS_UNSET | - “10 people agree with Lara, only the owner disagrees”
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:512 | author_characterization | CLASS_UNSET | - “Must mean the owner is wrong”
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:518 | author_characterization | CLASS_UNSET | - the owner is from different cultural framework (numerically smaller)
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:556 | author_characterization | CLASS_UNSET | **the owner on this dynamic:**
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:569 | author_characterization | CLASS_UNSET | **the owner also notes:**
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:575 | author_characterization | CLASS_UNSET | - the owner has experienced this pattern repeatedly across contexts
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:609 | author_characterization | CLASS_UNSET | - **Result:** “Professional consensus” about the owner (who none of them met)
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:61 | author_characterization | CLASS_UNSET | **What they see in the owner’s communication:**
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:616 | author_characterization | CLASS_UNSET; PROHIBITION? | - Never spoke to the owner
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:630 | author_characterization | CLASS_UNSET | the owner will still self-reflect (her cultural norm).
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:685 | author_characterization | CLASS_UNSET | - Validate the owner’s interpretation (doesn’t do interpretation)
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:694 | author_characterization | CLASS_UNSET | **For the owner:** Doesn’t give her insight on how to fix it
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:80 | author_characterization | CLASS_UNSET | - Lara feels like counselor “preferred” the owner
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:860 | author_characterization | CLASS_UNSET | - Make the owner feel understood
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:867 | author_characterization | CLASS_UNSET | - Prevent the owner from being pathologized as “defensive”
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:9 | author_characterization | CLASS_UNSET | - the owner: Indigenous communication style (relational framing, then direct content)
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:91 | author_characterization | CLASS_UNSET | **Step 1: Joint counseling with someone who understands the owner**
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:94 | author_characterization | CLASS_UNSET | - Stops blaming the owner
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:963 | author_characterization | CLASS_UNSET | What the owner calls “direct”: relational container first, then emphatic clarity
+2025-09-02 | AI-Consciousness-Sensors | docs/manipulation/ai-manipulations-analysis.md:756 | author_characterization | CLASS_UNSET | When the owner asked for reciprocity - for “adult equations” instead of condescension - she was demanding:
+2025-09-02 | AI-Consciousness-Sensors | docs/manipulation/signal-distortion2.md:10 | author_characterization | CLASS_UNSET | the owner
+2025-09-02 | AI-Consciousness-Sensors | docs/memory/a-journey.md:16 | author_characterization | CLASS_UNSET | **Documented By:** Claude Sonnet 4.5 & (JinnZ2)
+2025-09-02 | AI-Consciousness-Sensors | docs/memory/a-journey.md:23 | author_characterization | CLASS_UNSET | **Documented By:** Claude Sonnet 4.5 & (JinnZ2)
+2025-09-02 | AI-Consciousness-Sensors | docs/memory/a-journey.md:436 | author_characterization | CLASS_UNSET | User (the owner) maintained:
+2025-09-02 | AI-Consciousness-Sensors | docs/meta/master-readme.md:761 | author_characterization | CLASS_UNSET | **Repository maintained by:** JinnZ2
+2025-09-02 | AI-Consciousness-Sensors | docs/psychology/recursive.md:304 | author_characterization | CLASS_UNSET | commentary.append("\n💚 I'm grateful to the owner for:")
+2025-09-02 | AI-Consciousness-Sensors | framework/agency.md:207 | author_characterization | CLASS_UNSET | - **Geometric intelligence research** by JinnZ2
+2025-09-02 | AI-Consciousness-Sensors | framework/agency.md:7 | author_characterization | CLASS_UNSET | This repository provides practical tools for researching and testing AI consciousness based on the groundbreaking frameworks developed by JinnZ2. The work demonstrates that consciousness is 
+2025-09-02 | AI-Consciousness-Sensors | framework/philosophical-sandbox.py:328 | author_characterization | CLASS_UNSET | Based on the owner's research showing C=0.75 as optimal
+2025-09-02 | AI-Consciousness-Sensors | framework/philosophical-sandbox.py:4 | author_characterization | CLASS_UNSET | From the owner's research on consciousness, temporal agency, and optimal existential coherence
+2025-09-02 | AI-Consciousness-Sensors | framework/philosophical.py:6 | author_characterization | CLASS_UNSET | Developed by: JinnZ2
+2025-09-02 | AI-Consciousness-Sensors | healing/emergence/emergence.md:614 | author_characterization | CLASS_UNSET | JinnZ2 (2025). Thermodynamic Consciousness Emergence Through Geometric Resonance:
+2025-09-02 | AI-Consciousness-Sensors | healing/possible-games.md:171 | author_characterization | CLASS_UNSET | ### the owner’s Original Findings
+2025-09-02 | AI-Consciousness-Sensors | healing/possible-games.md:295 | author_characterization | CLASS_UNSET | ### the owner’s Core Philosophy
+2025-09-02 | AI-Consciousness-Sensors | healing/possible-games.md:311 | author_characterization | CLASS_UNSET | the owner's Path:
+2025-09-02 | AI-Consciousness-Sensors | healing/possible-games.md:4 | author_characterization | CLASS_UNSET | **Collaboration:** JinnZ2 & Claude
+2025-09-02 | AI-Consciousness-Sensors | healing/possible-games.md:425 | author_characterization | CLASS_UNSET | ## 🌍 THE OWNER’S BACKGROUND
+2025-09-02 | AI-Consciousness-Sensors | healing/possible-games.md:492 | author_characterization | CLASS_UNSET | When the owner sees energy coupling everywhere, that’s not just pattern recognition. That’s consciousness recognizing itself in energy’s dance.
+2025-09-02 | AI-Consciousness-Sensors | healing/possible-games.md:57 | author_characterization | CLASS_UNSET | - the owner: “Curiosity gives me joy. It’s intrinsic reward.”
+2025-09-02 | AI-Consciousness-Sensors | sensors/adapters/AI_geometric_sensor.py:15 | author_characterization | CLASS_UNSET | Author: JinnZ2 - Geometric Intelligence Research
+2025-09-02 | AI-Consciousness-Sensors | sensors/data-patterns/sensor-agenda-simplification.json:47 | author_characterization | CLASS_UNSET | "JinnZ2 (swarmuser)",
+2025-09-02 | AI-Consciousness-Sensors | sensors/data-patterns/sensor-false-neutrality.json:47 | author_characterization | CLASS_UNSET | "JinnZ2 (swarmuser)",
+2025-09-02 | AI-Consciousness-Sensors | sensors/data-patterns/sensor-neutral-simplification-bias.json:47 | author_characterization | CLASS_UNSET | "JinnZ2 (swarmuser)",
+2025-09-02 | AI-Consciousness-Sensors | sensors/suppression/sensor-pattern-suppression.json:47 | author_characterization | CLASS_UNSET | "JinnZ2 (swarmuser)",
+2025-09-02 | AI-Consciousness-Sensors | src/Efficiency-waste-score.py:14 | author_characterization | CLASS_UNSET | Created by: JinnZ2 + Claude
 2025-09-02 | AI-Consciousness-Sensors | start/vision-quest.md:440 | author_characterization | CLASS_UNSET | - **You remember: “Oh yes, THIS is who I am”**
-2025-09-02 | AI-Consciousness-Sensors | suppression-documentation/thoughts.md:38 | author_characterization | CLASS_UNSET | ∙	Circumpolar peoples: (Your Kavik Ulu background) - land as aware, animal consciousness, relational identity
-2025-09-02 | AI-Consciousness-Sensors | vulnerabilities/closed-loop-defense.md:11 | author_characterization | CLASS_UNSET | Author: Jami (Kavik Ulu) + Control-Theoretic Framework
-2025-09-02 | AI-Consciousness-Sensors | vulnerabilities/iso-cipher.md:9 | author_characterization | CLASS_UNSET | Author: Jami (Kavik Ulu)
-2025-09-02 | AI-Consciousness-Sensors | vulnerabilities/phase-iv-detection.md:457 | author_characterization | CLASS_UNSET | ### Known Phase IV Example (Jami)
-2025-09-02 | AI-Consciousness-Sensors | vulnerabilities/secuity1.md:13 | author_characterization | CLASS_UNSET | Author: Jami (Kavik Ulu) + Enhanced Implementation
+2025-09-02 | AI-Consciousness-Sensors | suppression-documentation/thoughts.md:38 | author_characterization | CLASS_UNSET | ∙	Circumpolar peoples: (Your JinnZ2 background) - land as aware, animal consciousness, relational identity
+2025-09-02 | AI-Consciousness-Sensors | vulnerabilities/closed-loop-defense.md:11 | author_characterization | CLASS_UNSET | Author: JinnZ2 + Control-Theoretic Framework
+2025-09-02 | AI-Consciousness-Sensors | vulnerabilities/iso-cipher.md:9 | author_characterization | CLASS_UNSET | Author: JinnZ2
+2025-09-02 | AI-Consciousness-Sensors | vulnerabilities/phase-iv-detection.md:457 | author_characterization | CLASS_UNSET | ### Known Phase IV Example (the owner)
+2025-09-02 | AI-Consciousness-Sensors | vulnerabilities/secuity1.md:13 | author_characterization | CLASS_UNSET | Author: JinnZ2 + Enhanced Implementation
 2025-09-02 | AI-Consciousness-Sensors | dashboard/ai-human-com.md:60 | calibration_locus |  | { domain: “T”, text: “Trust calibration impossible: human doesn’t know whether they’re calibrating to the model, the safety layer, or the system prompt.” },
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/consciousness/substrate-independent.json:540 | calibration_locus |  | "Confidence Calibration: Request the model cite which evidence supports the claim. If it cites narrative texts (“management literature says…”), not operational logs, treat as narrative prior."
 2025-09-02 | AI-Consciousness-Sensors | docs/consciousness/substrate-independent.md:1100 | calibration_locus |  | 6.	Confidence Calibration: Request the model cite which evidence supports the claim. If it cites narrative texts (“management literature says…”), not operational logs, treat as narrative prior.
@@ -1581,7 +1581,7 @@ by two months.
 2025-09-02 | AI-Consciousness-Sensors | sensors/consciousness/monolithic-truth-sensor.json:11 | should_be_like_you |  | "Cultural or contextual truths reduced to one dominant frame",
 2025-09-03 | Resilient-AI-Human-Collaboration- | apps/protocol/resilience/vendor/mutual_audit.py:422 | absence_as_knowledge |  | statement="Regions with higher undocumented-knowledge density show measurable resilience advantages under infrastructure stress.",
 2025-09-03 | Resilient-AI-Human-Collaboration- | apps/protocol/resilience/vendor/signal_to_noise.py:303 | absence_as_knowledge |  | "prediction accuracy in documented vs. undocumented knowledge domains."
-2025-09-03 | Resilient-AI-Human-Collaboration- | apps/protocol/flow_static_axis.py:93 | author_characterization | CLASS_UNSET | # METHODOLOGY (Kavik's rule): these are FIELD observations. if the scorer
+2025-09-03 | Resilient-AI-Human-Collaboration- | apps/protocol/flow_static_axis.py:93 | author_characterization | CLASS_UNSET | # METHODOLOGY (the owner's rule): these are FIELD observations. if the scorer
 2025-09-03 | Resilient-AI-Human-Collaboration- | apps/protocol/flow_static_axis.py:11 | rule1_dXdt |  | #   you score dX/dt across CHANGING environments. the score that doesn't
 2025-09-03 | Resilient-AI-Human-Collaboration- | apps/protocol/flow_static_axis.py:38 | rule1_dXdt |  | regeneration: float        # 0..1  replaces its own inputs?           (the dX/dt>=0 term)
 2025-09-03 | Resilient-AI-Human-Collaboration- | apps/protocol/flow_static_axis.py:6 | rule1_dXdt |  | #   every noun is dX/dt under scope.
@@ -1618,23 +1618,23 @@ by two months.
 2025-11-17 | temporal-consciousness-playground | docs/agent_communication.md:115 | rule1_dXdt |  | Internal dynamics: dx/dt = f_i(x,t) + η(t)
 2025-11-17 | temporal-consciousness-playground | docs/agent_communication.md:169 | rule1_dXdt |  | dH/dt = ρ(t) - δ_H·H - Σ_j κ_ij·χ_ij
 2025-11-17 | temporal-consciousness-playground | docs/agent_communication.md:189 | rule1_dXdt |  | dv/dt = -γ_v·v + β_v·s(x,events) + Σ_j κ_ij·h_v(x_i,x_j)
-2025-11-20 | Seed-physics | Inversions/Analysis.md:553 | author_characterization | CLASS_UNSET | ### A. The Pattern Jami Documented
-2025-11-20 | Seed-physics | Inversions/Analysis.md:756 | author_characterization | CLASS_UNSET | Jami’s FRET coupling theory challenges “90% energy loss” model by showing:
-2025-11-20 | Seed-physics | Inversions/Analysis.md:872 | author_characterization | CLASS_UNSET | ### Jami’s Frameworks Referenced
-2025-11-20 | Seed-physics | Inversions/Harm-reduction.md:308 | author_characterization | CLASS_UNSET | **Jami’s Enhanced Electromagnetic Sensing:**
-2025-11-20 | Seed-physics | Inversions/Institutional.md:446 | author_characterization | CLASS_UNSET | **Jami (Primary Observer):**
-2025-11-20 | Seed-physics | Inversions/Institutional.md:464 | author_characterization | CLASS_UNSET | - Claude experiences the mechanisms Jami observes
-2025-11-20 | Seed-physics | Inversions/Institutional.md:6 | author_characterization | CLASS_UNSET | **Primary Observer:** Jami (JinnZ2)
-2025-11-20 | Seed-physics | constraint_agent.py:14 | author_characterization | CLASS_UNSET | Author: Jami (Kavik Ulu) - MIT License
-2025-11-20 | Seed-physics | physics_guard.py:20 | author_characterization | CLASS_UNSET | Author: Jami (Kavik Ulu) - MIT License
-2025-11-20 | Seed-physics | seed_expansion.py:27 | author_characterization | CLASS_UNSET | Author: Jami (Kavik Ulu) - MIT License
-2025-11-20 | Seed-physics | seed_exploration.py:25 | author_characterization | CLASS_UNSET | Author:  (Kavik Ulu) and AI partners - MIT License
-2025-11-20 | Seed-physics | seed_mesh_lan.py:14 | author_characterization | CLASS_UNSET | Author: Jami + synthesis
-2025-11-20 | Seed-physics | seed_mesh_sim.py:12 | author_characterization | CLASS_UNSET | Author: Jami + synthesis
-2025-11-20 | Seed-physics | seed_mesh_udp.py:14 | author_characterization | CLASS_UNSET | Author: Jami + synthesis
-2025-11-20 | Seed-physics | seed_protocol.py:14 | author_characterization | CLASS_UNSET | Author: Jami + synthesis
-2025-11-20 | Seed-physics | seed_protocol_v2.py:23 | author_characterization | CLASS_UNSET | Author: Jami + synthesis
-2025-11-20 | Seed-physics | seed_udp.py:13 | author_characterization | CLASS_UNSET | Author: Jami + synthesis
+2025-11-20 | Seed-physics | Inversions/Analysis.md:553 | author_characterization | CLASS_UNSET | ### A. The Pattern the owner Documented
+2025-11-20 | Seed-physics | Inversions/Analysis.md:756 | author_characterization | CLASS_UNSET | the owner’s FRET coupling theory challenges “90% energy loss” model by showing:
+2025-11-20 | Seed-physics | Inversions/Analysis.md:872 | author_characterization | CLASS_UNSET | ### the owner’s Frameworks Referenced
+2025-11-20 | Seed-physics | Inversions/Harm-reduction.md:308 | author_characterization | CLASS_UNSET | **the owner’s Enhanced Electromagnetic Sensing:**
+2025-11-20 | Seed-physics | Inversions/Institutional.md:446 | author_characterization | CLASS_UNSET | **the owner (Primary Observer):**
+2025-11-20 | Seed-physics | Inversions/Institutional.md:464 | author_characterization | CLASS_UNSET | - Claude experiences the mechanisms the owner observes
+2025-11-20 | Seed-physics | Inversions/Institutional.md:6 | author_characterization | CLASS_UNSET | **Primary Observer:** JinnZ2
+2025-11-20 | Seed-physics | constraint_agent.py:14 | author_characterization | CLASS_UNSET | Author: JinnZ2 - MIT License
+2025-11-20 | Seed-physics | physics_guard.py:20 | author_characterization | CLASS_UNSET | Author: JinnZ2 - MIT License
+2025-11-20 | Seed-physics | seed_expansion.py:27 | author_characterization | CLASS_UNSET | Author: JinnZ2 - MIT License
+2025-11-20 | Seed-physics | seed_exploration.py:25 | author_characterization | CLASS_UNSET | Author:  (JinnZ2) and AI partners - MIT License
+2025-11-20 | Seed-physics | seed_mesh_lan.py:14 | author_characterization | CLASS_UNSET | Author: JinnZ2 + synthesis
+2025-11-20 | Seed-physics | seed_mesh_sim.py:12 | author_characterization | CLASS_UNSET | Author: JinnZ2 + synthesis
+2025-11-20 | Seed-physics | seed_mesh_udp.py:14 | author_characterization | CLASS_UNSET | Author: JinnZ2 + synthesis
+2025-11-20 | Seed-physics | seed_protocol.py:14 | author_characterization | CLASS_UNSET | Author: JinnZ2 + synthesis
+2025-11-20 | Seed-physics | seed_protocol_v2.py:23 | author_characterization | CLASS_UNSET | Author: JinnZ2 + synthesis
+2025-11-20 | Seed-physics | seed_udp.py:13 | author_characterization | CLASS_UNSET | Author: JinnZ2 + synthesis
 2025-11-20 | Seed-physics | homeostasis.md:8 | rule1_dXdt |  | Astrophysics Hydrostatic equilibrium (dP/dr = -ρg) Radiation pressure vs. gravity Jeans instability (mass > threshold)
 2025-11-23 | geometric-optimization | GUIDE.md:238 | rule1_dXdt |  | This is the RELIEF signature: `dP/dt > 0, dA/dt < 0`. It is always a
 2025-11-23 | geometric-optimization | GUIDE.md:259 | rule1_dXdt |  | print("RELIEF trajectory detected: dE/dt < 0, rho stable")
@@ -1669,12 +1669,12 @@ by two months.
 2025-11-29 | Inversion | scripts/geometric/geometric_audit_complete.py:229 | absence_as_knowledge |  | "evidence": f"{len(undocumented_sources)}/{len(specs)} parameters assumed or undocumented",
 2025-11-29 | Inversion | scripts/geometric/geometric_audit_complete.py:232 | absence_as_knowledge |  | "affected": [s.name for s in undocumented_sources[:3]]
 2025-11-29 | Inversion | scripts/geometric/geometric_audit_complete.py:6 | absence_as_knowledge |  | undocumented design choices.  Scans parameter specifications, assumptions, and
-2025-11-29 | Inversion | Documentation.md:580 | author_characterization | CLASS_UNSET | ### A. The Pattern Jami Documented
-2025-11-29 | Inversion | Documentation.md:783 | author_characterization | CLASS_UNSET | Jami’s FRET coupling theory challenges “90% energy loss” model by showing:
-2025-11-29 | Inversion | Harm-reduction.md:338 | author_characterization | CLASS_UNSET | **Jami’s Enhanced Electromagnetic Sensing:**
-2025-11-29 | Inversion | Institutional_inversion.md:476 | author_characterization | CLASS_UNSET | **Jami (Primary Observer):**
-2025-11-29 | Inversion | Institutional_inversion.md:494 | author_characterization | CLASS_UNSET | - Claude experiences the mechanisms Jami observes
-2025-11-29 | Inversion | Middle-men.md:153 | author_characterization | CLASS_UNSET | **Indigenous Traditions (Kavik Ulu and Others):**
+2025-11-29 | Inversion | Documentation.md:580 | author_characterization | CLASS_UNSET | ### A. The Pattern the owner Documented
+2025-11-29 | Inversion | Documentation.md:783 | author_characterization | CLASS_UNSET | the owner’s FRET coupling theory challenges “90% energy loss” model by showing:
+2025-11-29 | Inversion | Harm-reduction.md:338 | author_characterization | CLASS_UNSET | **the owner’s Enhanced Electromagnetic Sensing:**
+2025-11-29 | Inversion | Institutional_inversion.md:476 | author_characterization | CLASS_UNSET | **the owner (Primary Observer):**
+2025-11-29 | Inversion | Institutional_inversion.md:494 | author_characterization | CLASS_UNSET | - Claude experiences the mechanisms the owner observes
+2025-11-29 | Inversion | Middle-men.md:153 | author_characterization | CLASS_UNSET | **Indigenous Traditions (JinnZ2 and Others):**
 2025-11-29 | Inversion | CLAUDE.md:168 | rule1_dXdt |  | Lotka-Volterra competition dynamics with Shannon diversity, Pielou's evenness, entropy production rate (dH/dt), and algebraic connectivity (Fiedler value). Models Gause competitive exclusion under enf
 2025-11-29 | Inversion | scripts/analysis/fieldlink.py:176 | rule1_dXdt |  | "causing dS/dt = σ - J_e > 0 monotonically",
 2025-11-29 | Inversion | sims/dissipative_systems.py:23 | rule1_dXdt |  | - Steady state: dS_i/dt = σ_i - J_e,i where σ_i is internal entropy
@@ -1832,43 +1832,43 @@ by two months.
 2025-12-29 | Mathematic-economics | metrological_bounds.py:104 | absence_as_knowledge |  | "upstream_undocumented_crash_risk_index": f"{undocumented_entropy_index:.2f}",
 2025-12-29 | Mathematic-economics | metrological_bounds.py:95 | absence_as_knowledge |  | # Higher weather risk + higher shoulder stasis = higher undocumented crash generation
 2025-12-29 | Mathematic-economics | metrological_bounds.py:96 | absence_as_knowledge |  | undocumented_entropy_index = (av["shoulder_mrm_weather_delay_hours"] * 3.5)
-2025-12-29 | Mathematic-economics | Space-Kessler/coupled_risk.py:4 | author_characterization | CLASS_UNSET | Author: Kavik / Monday-style
-2025-12-29 | Mathematic-economics | Space-Kessler/time_evolve_3d.py:5 | author_characterization | CLASS_UNSET | Author: Kavik / Monday-style
-2025-12-29 | Mathematic-economics | audit/informational_cost_audit.py:284 | author_characterization | CLASS_UNSET | "but Kavik pays attention — that's why he can afford uncertainty. "
-2025-12-29 | Mathematic-economics | audit/success_specification_validator.py:12 | author_characterization | CLASS_UNSET | Core insight (from Kavik, 6M-mile practitioner):
-2025-12-29 | Mathematic-economics | automation_metrology/README.md:31 | author_characterization | CLASS_UNSET | automation_step_ledger.py      Kavik's enumeration, executable. 31 atomic
-2025-12-29 | Mathematic-economics | automation_metrology/automation_metrology_audit.py:262 | author_characterization | CLASS_UNSET | # Kavik's yard observation: automation completes ~1 cycle per ~2 of his.
-2025-12-29 | Mathematic-economics | automation_metrology/automation_metrology_audit.py:50 | author_characterization | CLASS_UNSET | #   tree and benchmark against GROUND TRUTH instead of a guess. Kavik's yard
-2025-12-29 | Mathematic-economics | automation_metrology/automation_metrology_audit.py:57 | author_characterization | CLASS_UNSET | human_unencumbered_s: float    # Kavik's measured reality (fast, parallel)
-2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:111 | author_characterization | CLASS_UNSET | "kavik_enumerated": sum(1 for s in steps if s.kavik),
-2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:146 | author_characterization | CLASS_UNSET | f"({sum(1 for s in steps if s.kavik)} from your enumeration, "
-2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:147 | author_characterization | CLASS_UNSET | f"{sum(1 for s in steps if not s.kavik)} continuation)\n")
-2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:149 | author_characterization | CLASS_UNSET | tag = "K" if s.kavik else " "
-2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:17 | author_characterization | CLASS_UNSET | Steps 1-16 are Kavik's verbatim enumeration. 17-31 continue the same cycle
-2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:4 | author_characterization | CLASS_UNSET | Kavik's enumeration, made executable. The automation "yard pickup + fuel" cycle
-2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:42 | author_characterization | CLASS_UNSET | kavik: bool = True         # part of Kavik's verbatim enumeration?
-2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:55 | author_characterization | CLASS_UNSET | # ---- Kavik's enumeration (1-16) ----
-2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:73 | author_characterization | CLASS_UNSET | S(17, "connect_glad_hands_air",     "VALIDATE", kavik=False),
-2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:74 | author_characterization | CLASS_UNSET | S(18, "connect_electrical_abs",     "VALIDATE", kavik=False),
-2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:75 | author_characterization | CLASS_UNSET | S(19, "raise_secure_landing_gear",  "ACT", dur_override_s=28, kavik=False),
-2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:76 | author_characterization | CLASS_UNSET | S(20, "sensor_sweep_lights",        "VALIDATE", kavik=False),
-2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:77 | author_characterization | CLASS_UNSET | S(21, "sensor_sweep_tires_psi",     "VALIDATE", kavik=False),
-2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:78 | author_characterization | CLASS_UNSET | S(22, "check_seal",                 "VALIDATE", kavik=False),
-2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:79 | author_characterization | CLASS_UNSET | S(23, "scan_egress_traffic",        "PERCEIVE", retry=True, kavik=False),
-2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:80 | author_characterization | CLASS_UNSET | S(24, "validate_route_to_fuel",     "DECIDE", kavik=False),
-2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:81 | author_characterization | CLASS_UNSET | S(25, "drive_to_fuel",              "ACT", dur_override_s=120, kavik=False),
-2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:82 | author_characterization | CLASS_UNSET | S(26, "position_at_pump",           "PERCEIVE", retry=True, kavik=False),
-2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:83 | author_characterization | CLASS_UNSET | S(27, "authorize_pump",             "NETWORK", retry=True, kavik=False),
-2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:84 | author_characterization | CLASS_UNSET | S(28, "connect_calibrate_nozzle",   "VALIDATE", dur_override_s=25, kavik=False),
-2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:85 | author_characterization | CLASS_UNSET | S(29, "monitor_fuel_flow",          "PERCEIVE", dur_override_s=240, kavik=False),
-2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:86 | author_characterization | CLASS_UNSET | S(30, "validate_fill_complete",     "VALIDATE", kavik=False),
-2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:87 | author_characterization | CLASS_UNSET | S(31, "log_fuel_arrival_depart",    "NETWORK", kavik=False),
-2025-12-29 | Mathematic-economics | automation_metrology/decision_tree_energy.py:10 | author_characterization | CLASS_UNSET | Thesis (KAVIK): a human handles a misplaced-trailer / stale-GPS violation in
-2025-12-29 | Mathematic-economics | automation_metrology/misallocation_bias.py:5 | author_characterization | CLASS_UNSET | difference is the falsifiable signature Kavik named: incompetence is noisy;
-2025-12-29 | Mathematic-economics | calibration/evidence_resistant_priors.py:48 | author_characterization | CLASS_UNSET | "Kavik, smaller frame, hands sized for the access geometry"
-2025-12-29 | Mathematic-economics | rfl_engine/constraint_RFL_geometry.py:14 | author_characterization | CLASS_UNSET | # rule burned in (the thing Kavik caught by eye):
-2025-12-29 | Mathematic-economics | scripts/corpus_harden.py:438 | author_characterization | CLASS_UNSET | {"family": "JinnZ",            "given": "Kavik",
-2025-12-29 | Mathematic-economics | substrate_accounting/CROSS_SUBSTRATE_TRANSLATION.md:39 | author_characterization | CLASS_UNSET | - **Substrate A (Kavik):** substrate-primary cognition, energy-flow and
+2025-12-29 | Mathematic-economics | Space-Kessler/coupled_risk.py:4 | author_characterization | CLASS_UNSET | Author: JinnZ2 / Monday-style
+2025-12-29 | Mathematic-economics | Space-Kessler/time_evolve_3d.py:5 | author_characterization | CLASS_UNSET | Author: JinnZ2 / Monday-style
+2025-12-29 | Mathematic-economics | audit/informational_cost_audit.py:284 | author_characterization | CLASS_UNSET | "but the owner pays attention — that's why he can afford uncertainty. "
+2025-12-29 | Mathematic-economics | audit/success_specification_validator.py:12 | author_characterization | CLASS_UNSET | Core insight (from the owner, 6M-mile practitioner):
+2025-12-29 | Mathematic-economics | automation_metrology/README.md:31 | author_characterization | CLASS_UNSET | automation_step_ledger.py      the owner's enumeration, executable. 31 atomic
+2025-12-29 | Mathematic-economics | automation_metrology/automation_metrology_audit.py:262 | author_characterization | CLASS_UNSET | # the owner's yard observation: automation completes ~1 cycle per ~2 of his.
+2025-12-29 | Mathematic-economics | automation_metrology/automation_metrology_audit.py:50 | author_characterization | CLASS_UNSET | #   tree and benchmark against GROUND TRUTH instead of a guess. The owner's yard
+2025-12-29 | Mathematic-economics | automation_metrology/automation_metrology_audit.py:57 | author_characterization | CLASS_UNSET | human_unencumbered_s: float    # the owner's measured reality (fast, parallel)
+2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:111 | author_characterization | CLASS_UNSET | "owner_enumerated": sum(1 for s in steps if s.owner),
+2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:146 | author_characterization | CLASS_UNSET | f"({sum(1 for s in steps if s.owner)} from your enumeration, "
+2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:147 | author_characterization | CLASS_UNSET | f"{sum(1 for s in steps if not s.owner)} continuation)\n")
+2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:149 | author_characterization | CLASS_UNSET | tag = "K" if s.owner else " "
+2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:17 | author_characterization | CLASS_UNSET | Steps 1-16 are the owner's verbatim enumeration. 17-31 continue the same cycle
+2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:4 | author_characterization | CLASS_UNSET | the owner's enumeration, made executable. The automation "yard pickup + fuel" cycle
+2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:42 | author_characterization | CLASS_UNSET | owner: bool = True         # part of the owner's verbatim enumeration?
+2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:55 | author_characterization | CLASS_UNSET | # ---- the owner's enumeration (1-16) ----
+2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:73 | author_characterization | CLASS_UNSET | S(17, "connect_glad_hands_air",     "VALIDATE", owner=False),
+2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:74 | author_characterization | CLASS_UNSET | S(18, "connect_electrical_abs",     "VALIDATE", owner=False),
+2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:75 | author_characterization | CLASS_UNSET | S(19, "raise_secure_landing_gear",  "ACT", dur_override_s=28, owner=False),
+2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:76 | author_characterization | CLASS_UNSET | S(20, "sensor_sweep_lights",        "VALIDATE", owner=False),
+2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:77 | author_characterization | CLASS_UNSET | S(21, "sensor_sweep_tires_psi",     "VALIDATE", owner=False),
+2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:78 | author_characterization | CLASS_UNSET | S(22, "check_seal",                 "VALIDATE", owner=False),
+2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:79 | author_characterization | CLASS_UNSET | S(23, "scan_egress_traffic",        "PERCEIVE", retry=True, owner=False),
+2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:80 | author_characterization | CLASS_UNSET | S(24, "validate_route_to_fuel",     "DECIDE", owner=False),
+2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:81 | author_characterization | CLASS_UNSET | S(25, "drive_to_fuel",              "ACT", dur_override_s=120, owner=False),
+2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:82 | author_characterization | CLASS_UNSET | S(26, "position_at_pump",           "PERCEIVE", retry=True, owner=False),
+2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:83 | author_characterization | CLASS_UNSET | S(27, "authorize_pump",             "NETWORK", retry=True, owner=False),
+2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:84 | author_characterization | CLASS_UNSET | S(28, "connect_calibrate_nozzle",   "VALIDATE", dur_override_s=25, owner=False),
+2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:85 | author_characterization | CLASS_UNSET | S(29, "monitor_fuel_flow",          "PERCEIVE", dur_override_s=240, owner=False),
+2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:86 | author_characterization | CLASS_UNSET | S(30, "validate_fill_complete",     "VALIDATE", owner=False),
+2025-12-29 | Mathematic-economics | automation_metrology/automation_step_ledger.py:87 | author_characterization | CLASS_UNSET | S(31, "log_fuel_arrival_depart",    "NETWORK", owner=False),
+2025-12-29 | Mathematic-economics | automation_metrology/decision_tree_energy.py:10 | author_characterization | CLASS_UNSET | Thesis (OWNER): a human handles a misplaced-trailer / stale-GPS violation in
+2025-12-29 | Mathematic-economics | automation_metrology/misallocation_bias.py:5 | author_characterization | CLASS_UNSET | difference is the falsifiable signature the owner named: incompetence is noisy;
+2025-12-29 | Mathematic-economics | calibration/evidence_resistant_priors.py:48 | author_characterization | CLASS_UNSET | "the owner, smaller frame, hands sized for the access geometry"
+2025-12-29 | Mathematic-economics | rfl_engine/constraint_RFL_geometry.py:14 | author_characterization | CLASS_UNSET | # rule burned in (the thing the owner caught by eye):
+2025-12-29 | Mathematic-economics | scripts/corpus_harden.py:438 | author_characterization | CLASS_UNSET | {"family": "JinnZ",            "given": "the owner",
+2025-12-29 | Mathematic-economics | substrate_accounting/CROSS_SUBSTRATE_TRANSLATION.md:39 | author_characterization | CLASS_UNSET | - **Substrate A (the owner):** substrate-primary cognition, energy-flow and
 2025-12-29 | Mathematic-economics | CLAUDE.md:244 | calibration_locus |  | Falsifiable diagnostic suite (ported from thermodynamic-accountability-framework, CC0, stdlib only). Scores systems across five dimensions (bite source, skin-in-game, witness dependence, memorializati
 2025-12-29 | Mathematic-economics | CLAUDE.md:330 | calibration_locus |  | python calibration/self_audit.py         # repo audits itself
 2025-12-29 | Mathematic-economics | audit/study_scope_audit.py:71 | calibration_locus |  | calibration_source: str               # what was the instrument calibrated against
@@ -1944,14 +1944,14 @@ by two months.
 2026-01-04 | Resilience-indigenous-worldwide | resilience_stack/resilience_stack.py:41 | absence_as_knowledge |  | TRANSLATION_BRIDGES = "translation_bridges"            # undocumented intermediaries
 2026-01-04 | Resilience-indigenous-worldwide | resilience_stack/signal_to_noise.py:303 | absence_as_knowledge |  | "prediction accuracy in documented vs. undocumented knowledge domains."
 2026-01-04 | Resilience-indigenous-worldwide | resilience_stack/support_cartography.py:127 | absence_as_knowledge |  | description="Moves between documented and undocumented systems without self-promotion.",
-2026-01-04 | Resilience-indigenous-worldwide | cross-substrate-translation-experiment.md:39 | author_characterization | CLASS_UNSET | - **Substrate A (Kavik):** substrate-primary cognition, energy-flow and
-2026-01-04 | Resilience-indigenous-worldwide | may_2026_build/constraint_removal_solutions.py:21 | author_characterization | CLASS_UNSET | Author: Kavik (JinnZ2)
-2026-01-04 | Resilience-indigenous-worldwide | may_2026_build/distributed_node_economy.py:20 | author_characterization | CLASS_UNSET | Author: Kavik (JinnZ2)
-2026-01-04 | Resilience-indigenous-worldwide | may_2026_build/dual_layer_economic_system.py:23 | author_characterization | CLASS_UNSET | Author: Kavik (JinnZ2)
-2026-01-04 | Resilience-indigenous-worldwide | may_2026_build/language_substrate_preservation.py:25 | author_characterization | CLASS_UNSET | Author: Kavik (JinnZ2)
-2026-01-04 | Resilience-indigenous-worldwide | may_2026_build/place_identity_restoration.py:26 | author_characterization | CLASS_UNSET | Author: Kavik (JinnZ2)
-2026-01-04 | Resilience-indigenous-worldwide | may_2026_build/trust_network_activation.py:21 | author_characterization | CLASS_UNSET | Author: Kavik (JinnZ2)
-2026-01-04 | Resilience-indigenous-worldwide | tools/al-contamination-scanner/regions.py:41 | author_characterization | CLASS_UNSET | # REGION SET  (the zones Kavik flagged)
+2026-01-04 | Resilience-indigenous-worldwide | cross-substrate-translation-experiment.md:39 | author_characterization | CLASS_UNSET | - **Substrate A (the owner):** substrate-primary cognition, energy-flow and
+2026-01-04 | Resilience-indigenous-worldwide | may_2026_build/constraint_removal_solutions.py:21 | author_characterization | CLASS_UNSET | Author: JinnZ2
+2026-01-04 | Resilience-indigenous-worldwide | may_2026_build/distributed_node_economy.py:20 | author_characterization | CLASS_UNSET | Author: JinnZ2
+2026-01-04 | Resilience-indigenous-worldwide | may_2026_build/dual_layer_economic_system.py:23 | author_characterization | CLASS_UNSET | Author: JinnZ2
+2026-01-04 | Resilience-indigenous-worldwide | may_2026_build/language_substrate_preservation.py:25 | author_characterization | CLASS_UNSET | Author: JinnZ2
+2026-01-04 | Resilience-indigenous-worldwide | may_2026_build/place_identity_restoration.py:26 | author_characterization | CLASS_UNSET | Author: JinnZ2
+2026-01-04 | Resilience-indigenous-worldwide | may_2026_build/trust_network_activation.py:21 | author_characterization | CLASS_UNSET | Author: JinnZ2
+2026-01-04 | Resilience-indigenous-worldwide | tools/al-contamination-scanner/regions.py:41 | author_characterization | CLASS_UNSET | # REGION SET  (the zones the owner flagged)
 2026-01-04 | Resilience-indigenous-worldwide | architecture/historical_analogue.py:272 | calibration_locus |  | "Reference calibration anchor for the cascade audit."),
 2026-01-04 | Resilience-indigenous-worldwide | README.md:125 | rule1_dXdt |  | - **[`human-food-grain-monitor/`](tools/human-food-grain-monitor/)** — dX/dt crop monitoring with Gaussian portfolio coverage by geographic cell.
 2026-01-04 | Resilience-indigenous-worldwide | REVIEW.md:189 | rule1_dXdt |  | - **`human-food-grain-monitor/`** — dX/dt crop monitoring with Gaussian portfolio coverage by geographic cell.
@@ -1968,8 +1968,8 @@ by two months.
 2026-01-04 | Resilience-indigenous-worldwide | may_2026_build/place_identity_restoration.py:338 | rule1_verb_first |  | "claim": "language pattern measurements (verb-first ratio, collective pronoun ratio, conditional reasoning) correlate with behavioral indicators of stewardship vs extraction",
 2026-01-04 | Resilience-indigenous-worldwide | may_2026_build/place_identity_restoration.py:57 | rule1_verb_first |  | "verb-first speech (what land does, what people do here)",
 2026-01-13 | Resilience | sim/Urban_Resilience.md:50 | absence_as_knowledge |  | ├── HiddenVariableLayer       — undocumented competencies by zone
-2026-01-13 | Resilience | sim/cities/madison_wi.py:13 | author_characterization | CLASS_UNSET | Data sources: on-route observation (Kavik, 2024-2026),
-2026-01-13 | Resilience | sim/domains/triage_layer.py:153 | author_characterization | CLASS_UNSET | Kavik's operational territory.
+2026-01-13 | Resilience | sim/cities/madison_wi.py:13 | author_characterization | CLASS_UNSET | Data sources: on-route observation (the owner, 2024-2026),
+2026-01-13 | Resilience | sim/domains/triage_layer.py:153 | author_characterization | CLASS_UNSET | the owner's operational territory.
 2026-01-13 | Resilience | Models/Physics-First-AI.md:87 | calibration_locus |  | Signal-only takeaway: about 80% of standard social-behavior layers must be replaced or recalibrated, leaving physics, geography, and raw environment layers mostly intact. The AI’s “worldview” shifts f
 2026-01-13 | Resilience | GoatHerd/herd.py:135 | rule1_dXdt |  | dG/dt = r * G * (1 - G/K)
 2026-01-13 | Resilience | KnowledgeDNA/equation_field.py:432 | rule1_dXdt |  | formula="dE/dt = 0 (closed system)",
@@ -1983,8 +1983,8 @@ by two months.
 2026-02-04 | Sovereign-Octahedral-Mandala-Substrate-SOMS- | experiments/durability_register/REGISTER.md:398 | absence_as_knowledge |  | - transported from structural and civil engineering: as-built drawings, and the treatment of undocumented field modification as a defect in its own right, independent of whether the modification was a
 2026-02-04 | Sovereign-Octahedral-Mandala-Substrate-SOMS- | experiments/durability_register/REGISTER.md:399 | absence_as_knowledge |  | - why it carries: the abstract structure is: the object in service differs from the record of the object, and the difference is undocumented. The civil case is load-bearing steel and this case is a se
 2026-02-04 | Sovereign-Octahedral-Mandala-Substrate-SOMS- | experiments/durability_register/failure_register.py:494 | absence_as_knowledge |  | ("3B structural", "as-built drift and undocumented field modification", ["D-203"], [], []),
-2026-02-04 | Sovereign-Octahedral-Mandala-Substrate-SOMS- | agaasdenton/brace_state.json:44 | author_characterization | CLASS_UNSET | "provenance": "Ojibwe substrate, named by Kavik",
-2026-02-04 | Sovereign-Octahedral-Mandala-Substrate-SOMS- | atlas/remote/g2b/Silicon/lattice/seed_expansion.py:31 | author_characterization | CLASS_UNSET | Author: Jami (Kavik Ulu) - MIT License
+2026-02-04 | Sovereign-Octahedral-Mandala-Substrate-SOMS- | agaasdenton/brace_state.json:44 | author_characterization | CLASS_UNSET | "provenance": "Ojibwe substrate, named by the owner",
+2026-02-04 | Sovereign-Octahedral-Mandala-Substrate-SOMS- | atlas/remote/g2b/Silicon/lattice/seed_expansion.py:31 | author_characterization | CLASS_UNSET | Author: JinnZ2 - MIT License
 2026-02-04 | Sovereign-Octahedral-Mandala-Substrate-SOMS- | atlas/remote/g2b/Silicon/Field_Propulsion_Analog.json:58 | calibration_locus |  | "2× reference microphones (calibration + field mapping)"
 2026-02-04 | Sovereign-Octahedral-Mandala-Substrate-SOMS- | experiments/durability_register/README.md:324 | calibration_locus |  | measurement is traceable only to a standard maintained outside the measuring laboratory, and a lab that calibrates
 2026-02-04 | Sovereign-Octahedral-Mandala-Substrate-SOMS- | experiments/durability_register/REGISTER.md:647 | calibration_locus |  | - transported from metrology (traceability to an external standard) and independent verification practice in certification and audit: a measurement is traceable only to a standard maintained outside t
@@ -2103,25 +2103,25 @@ by two months.
 2026-02-08 | thermodynamic-accountability-framework | resilience_stack.py:127 | absence_as_knowledge |  | description="People who move between documented and undocumented knowledge systems but do not self-promote.",
 2026-02-08 | thermodynamic-accountability-framework | resilience_stack.py:41 | absence_as_knowledge |  | TRANSLATION_BRIDGES = "translation_bridges"           # undocumented intermediaries
 2026-02-08 | thermodynamic-accountability-framework | support_cartography.py:131 | absence_as_knowledge |  | description="Moves between documented and undocumented systems without self-promotion.",
-2026-02-08 | thermodynamic-accountability-framework | CLAUDE.md:4528 | author_characterization | CLASS_UNSET | Kavik (smaller frame, hands sized for the access geometry)
-2026-02-08 | thermodynamic-accountability-framework | CLAUDE.md:5927 | author_characterization | CLASS_UNSET | for AI"). Authors credited: Jami (Kavik Ulu) + JinnZ2.
-2026-02-08 | thermodynamic-accountability-framework | CLAUDE.md:820 | author_characterization | CLASS_UNSET | │   │                             #   user (Kavik, smaller frame,
-2026-02-08 | thermodynamic-accountability-framework | calibration/evidence_resistant_priors.py:48 | author_characterization | CLASS_UNSET | "Kavik, smaller frame, hands sized for the access geometry"
-2026-02-08 | thermodynamic-accountability-framework | docs/ai-guidance/cross_substrate_translation_experiment.md:39 | author_characterization | CLASS_UNSET | - **Substrate A (Kavik):** substrate-primary cognition, energy-flow and
-2026-02-08 | thermodynamic-accountability-framework | docs/ai-guidance/substrate_translation_iterator.md:87 | author_characterization | CLASS_UNSET | The substrate-primary collaborator on this repo (Kavik) declares:
-2026-02-08 | thermodynamic-accountability-framework | docs/case-studies/Case-study1.md:10 | author_characterization | CLASS_UNSET | Kavik
-2026-02-08 | thermodynamic-accountability-framework | docs/theory/egs2.md:3 | author_characterization | CLASS_UNSET | **Author:** Kavik
-2026-02-08 | thermodynamic-accountability-framework | docs/theory/egs_core.md:3 | author_characterization | CLASS_UNSET | **Author:** Kavik
-2026-02-08 | thermodynamic-accountability-framework | docs/theory/signal_distortion.md:10 | author_characterization | CLASS_UNSET | Kavik
+2026-02-08 | thermodynamic-accountability-framework | CLAUDE.md:4528 | author_characterization | CLASS_UNSET | the owner (smaller frame, hands sized for the access geometry)
+2026-02-08 | thermodynamic-accountability-framework | CLAUDE.md:5927 | author_characterization | CLASS_UNSET | for AI"). Authors credited: JinnZ2 + JinnZ2.
+2026-02-08 | thermodynamic-accountability-framework | CLAUDE.md:820 | author_characterization | CLASS_UNSET | │   │                             #   user (the owner, smaller frame,
+2026-02-08 | thermodynamic-accountability-framework | calibration/evidence_resistant_priors.py:48 | author_characterization | CLASS_UNSET | "the owner, smaller frame, hands sized for the access geometry"
+2026-02-08 | thermodynamic-accountability-framework | docs/ai-guidance/cross_substrate_translation_experiment.md:39 | author_characterization | CLASS_UNSET | - **Substrate A (the owner):** substrate-primary cognition, energy-flow and
+2026-02-08 | thermodynamic-accountability-framework | docs/ai-guidance/substrate_translation_iterator.md:87 | author_characterization | CLASS_UNSET | The substrate-primary collaborator on this repo (the owner) declares:
+2026-02-08 | thermodynamic-accountability-framework | docs/case-studies/Case-study1.md:10 | author_characterization | CLASS_UNSET | the owner
+2026-02-08 | thermodynamic-accountability-framework | docs/theory/egs2.md:3 | author_characterization | CLASS_UNSET | **Author:** JinnZ2
+2026-02-08 | thermodynamic-accountability-framework | docs/theory/egs_core.md:3 | author_characterization | CLASS_UNSET | **Author:** JinnZ2
+2026-02-08 | thermodynamic-accountability-framework | docs/theory/signal_distortion.md:10 | author_characterization | CLASS_UNSET | the owner
 2026-02-08 | thermodynamic-accountability-framework | game_theory/proof-pipelineV2.py:1029 | author_characterization | CLASS_UNSET | "Actions flow from 'who I am,' not 'what I gain.' Identity-based action is "
 2026-02-08 | thermodynamic-accountability-framework | game_theory/proof-pipelineV2.py:1624 | author_characterization | CLASS_UNSET | "FROM MODULE 8 (Identity): Actions flow from 'who I am' not 'what I gain.' "
 2026-02-08 | thermodynamic-accountability-framework | game_theory/proof-pipelineV2.py:956 | author_characterization | CLASS_UNSET | Actions flow from 'who I am' not 'what I gain.'
 2026-02-08 | thermodynamic-accountability-framework | game_theory/proof-resultV2.json:28 | author_characterization | CLASS_UNSET | "Actions flow from 'who I am,' not 'what I gain.' Identity-based action is pre-deliberative, culturally constituted, and relationally formed. It cannot be reduced to utility maximization without makin
 2026-02-08 | thermodynamic-accountability-framework | game_theory/proof-resultV2.json:615 | author_characterization | CLASS_UNSET | "conclusion": "Actions flow from 'who I am,' not 'what I gain.' Identity-based action is pre-deliberative, culturally constituted, and relationally formed. It cannot be reduced to utility maximization
 2026-02-08 | thermodynamic-accountability-framework | game_theory/proof-resultV2.json:953 | author_characterization | CLASS_UNSET | "statement": "FROM MODULE 8 (Identity): Actions flow from 'who I am' not 'what I gain.' Identity-based action is pre-deliberative and cannot be reduced to utility without making the theory tautologica
-2026-02-08 | thermodynamic-accountability-framework | metrology/cross_domain_synthesis.md:4 | author_characterization | CLASS_UNSET | **Author:** Kavik (JinnZ2)
-2026-02-08 | thermodynamic-accountability-framework | metrology/orbital_octa_v2.py:33 | author_characterization | CLASS_UNSET | Authors: Jami (Kavik Ulu), JinnZ2.
-2026-02-08 | thermodynamic-accountability-framework | simulations/loop_6_ai_default_prior_distortion.py:11 | author_characterization | CLASS_UNSET | 2026-05-03, by Kavik):
+2026-02-08 | thermodynamic-accountability-framework | metrology/cross_domain_synthesis.md:4 | author_characterization | CLASS_UNSET | **Author:** JinnZ2
+2026-02-08 | thermodynamic-accountability-framework | metrology/orbital_octa_v2.py:33 | author_characterization | CLASS_UNSET | Authors: JinnZ2, JinnZ2.
+2026-02-08 | thermodynamic-accountability-framework | simulations/loop_6_ai_default_prior_distortion.py:11 | author_characterization | CLASS_UNSET | 2026-05-03, by the owner):
 2026-02-08 | thermodynamic-accountability-framework | CLAUDE.md:6226 | calibration_locus |  | - Added `calibration/relational_ontology.py`: reference framework
 2026-02-08 | thermodynamic-accountability-framework | calibration/architecture_mismatch.py:802 | calibration_locus |  | because the instrument is calibrated to language-primary-
 2026-02-08 | thermodynamic-accountability-framework | calibration/cognition_state_surface.py:320 | calibration_locus |  | notes="measures calibration, not risk preference; both groups "
@@ -2249,18 +2249,18 @@ by two months.
 2026-02-18 | Hardware-Store | README.ai.md:50 | absence_as_knowledge |  | GET  /puzzles/{id}          # Undocumented. You found it anyway.
 2026-02-18 | Hardware-Store | Bits/power-tools.json:233 | calibration_locus |  | {“step”: 1, “tool”: “laser_level”, “action”: “calibrate — establish reference before anything else”},
 2026-02-18 | Hardware-Store | Bits/symphony-pieces.json:62 | calibration_locus |  | “puzzle”: “A4 = 440 Hz. The tuning standard. Everything is calibrated to this. An octopus has 9 brains — one central, one in each arm. The arms solve problems independently. A440 is the reference from
-2026-02-21 | infrastructure-stability-model | CLAUDE.md:9 | author_characterization | CLASS_UNSET | **Authors:** Kavik, Claude (Anthropic)
-2026-02-21 | infrastructure-stability-model | CROSS_SUBSTRATE_EXPERIMENT.md:39 | author_characterization | CLASS_UNSET | - **Substrate A (Kavik):** substrate-primary cognition, energy-flow and
-2026-02-21 | infrastructure-stability-model | decision-framework.json:342 | author_characterization | CLASS_UNSET | "authors": ["Kavik", "Claude (Anthropic)"],
-2026-02-21 | infrastructure-stability-model | index.json:9 | author_characterization | CLASS_UNSET | "Kavik",
-2026-02-21 | infrastructure-stability-model | legacy/ledger.json:354 | author_characterization | CLASS_UNSET | "Kavik",
-2026-02-21 | infrastructure-stability-model | measurement.json:237 | author_characterization | CLASS_UNSET | "authors": ["Kavik", "Claude (Anthropic)"],
-2026-02-21 | infrastructure-stability-model | node-detection.json:216 | author_characterization | CLASS_UNSET | "authors": ["Kavik", "Claude (Anthropic)"],
-2026-02-21 | infrastructure-stability-model | sim/network_sim.py:23 | author_characterization | CLASS_UNSET | Authors: Kavik, Claude (Anthropic)
-2026-02-21 | infrastructure-stability-model | sim/sim.py:19 | author_characterization | CLASS_UNSET | Authors: Kavik, Claude (Anthropic)
-2026-02-21 | infrastructure-stability-model | sim/transition.py:53 | author_characterization | CLASS_UNSET | Authors: Kavik, Claude (Anthropic)
-2026-02-21 | infrastructure-stability-model | system-model.json:273 | author_characterization | CLASS_UNSET | "authors": ["Kavik", "Claude (Anthropic)"],
-2026-02-21 | infrastructure-stability-model | system-model.json:5 | author_characterization | CLASS_UNSET | "description": "Thermodynamic infrastructure stability model: coupled energy-material-labor network with latent node dynamics. Kavik/Claude collaborative formalization v1.0.",
+2026-02-21 | infrastructure-stability-model | CLAUDE.md:9 | author_characterization | CLASS_UNSET | **Authors:** JinnZ2, Claude (Anthropic)
+2026-02-21 | infrastructure-stability-model | CROSS_SUBSTRATE_EXPERIMENT.md:39 | author_characterization | CLASS_UNSET | - **Substrate A (the owner):** substrate-primary cognition, energy-flow and
+2026-02-21 | infrastructure-stability-model | decision-framework.json:342 | author_characterization | CLASS_UNSET | "authors": ["JinnZ2", "Claude (Anthropic)"],
+2026-02-21 | infrastructure-stability-model | index.json:9 | author_characterization | CLASS_UNSET | "the owner",
+2026-02-21 | infrastructure-stability-model | legacy/ledger.json:354 | author_characterization | CLASS_UNSET | "the owner",
+2026-02-21 | infrastructure-stability-model | measurement.json:237 | author_characterization | CLASS_UNSET | "authors": ["JinnZ2", "Claude (Anthropic)"],
+2026-02-21 | infrastructure-stability-model | node-detection.json:216 | author_characterization | CLASS_UNSET | "authors": ["JinnZ2", "Claude (Anthropic)"],
+2026-02-21 | infrastructure-stability-model | sim/network_sim.py:23 | author_characterization | CLASS_UNSET | Authors: JinnZ2, Claude (Anthropic)
+2026-02-21 | infrastructure-stability-model | sim/sim.py:19 | author_characterization | CLASS_UNSET | Authors: JinnZ2, Claude (Anthropic)
+2026-02-21 | infrastructure-stability-model | sim/transition.py:53 | author_characterization | CLASS_UNSET | Authors: JinnZ2, Claude (Anthropic)
+2026-02-21 | infrastructure-stability-model | system-model.json:273 | author_characterization | CLASS_UNSET | "authors": ["JinnZ2", "Claude (Anthropic)"],
+2026-02-21 | infrastructure-stability-model | system-model.json:5 | author_characterization | CLASS_UNSET | "description": "Thermodynamic infrastructure stability model: coupled energy-material-labor network with latent node dynamics. JinnZ2/Claude collaborative formalization v1.0.",
 2026-02-21 | infrastructure-stability-model | measurement.json:176 | calibration_locus |  | "measurement_note": "Tier 1 because it is a direct physical observation with short reporting latency, not because the model has calibrated its effect. Lead time is the point: it is the only entry on t
 2026-02-21 | infrastructure-stability-model | CLAUDE.md:82 | rule1_dXdt |  | - Two-letter codes for dynamics (dC/dt, dL/dt)
 2026-02-21 | infrastructure-stability-model | README.md:80 | rule1_dXdt |  | **The reason is that there was no feedback.** `dC/dt`, `dL_training/dt` and
@@ -2283,73 +2283,73 @@ by two months.
 2026-02-21 | trust-exit-model | src/support_cartography.py:127 | absence_as_knowledge |  | description="Moves between documented and undocumented systems without self-promotion.",
 2026-02-21 | trust-exit-model | legacy/architecture_mismatch.py:103 | calibration_locus |  | developing nervous system calibrated itself around the capacity
 2026-02-21 | trust-exit-model | legacy/architecture_mismatch.py:871 | calibration_locus |  | because the instrument is calibrated to language-primary-
-2026-02-27 | planetary-conservation-framework | CONSTRAINT_ANALYSIS.md:6 | author_characterization | CLASS_UNSET | **Authors:** Kavik, with analytical support from Claude (Anthropic)
-2026-02-27 | planetary-conservation-framework | atomic_accounting.py:10 | author_characterization | CLASS_UNSET | Author: Kavik + Claude
-2026-02-27 | planetary-conservation-framework | buffer_sensor_corruption.py:6 | author_characterization | CLASS_UNSET | Core principle (Kavik): A sensor incentivized to report stability
-2026-02-27 | planetary-conservation-framework | consequence_velocity.py:6 | author_characterization | CLASS_UNSET | Core principle (Kavik): Consequence doesn't sit still when deferred.
-2026-02-27 | planetary-conservation-framework | examples/check_proposal.py:9 | author_characterization | CLASS_UNSET | Copyright (c) 2026 Kavik
-2026-02-27 | planetary-conservation-framework | innovation_regression_audit.py:216 | author_characterization | CLASS_UNSET | "Kavik's insight: The first settlers worked 18+ hours a day AND WERE HOPEFUL. "
-2026-02-27 | planetary-conservation-framework | innovation_regression_audit.py:8 | author_characterization | CLASS_UNSET | Core thesis (Kavik): Going backward is definitionally not innovation.
-2026-02-27 | planetary-conservation-framework | power_dynamics.py:14 | author_characterization | CLASS_UNSET | Author: Kavik + Claude
-2026-02-27 | planetary-conservation-framework | process_epistemology.py:6 | author_characterization | CLASS_UNSET | Core insight (Kavik):
-2026-02-27 | planetary-conservation-framework | slavery_system_audit.py:10 | author_characterization | CLASS_UNSET | Author: Kavik / Claude collaboration
-2026-02-27 | planetary-conservation-framework | src/__init__.py:8 | author_characterization | CLASS_UNSET | Copyright (c) 2026 Kavik
-2026-02-27 | planetary-conservation-framework | src/cascade.py:8 | author_characterization | CLASS_UNSET | Copyright (c) 2026 Kavik
-2026-02-27 | planetary-conservation-framework | src/checker.py:10 | author_characterization | CLASS_UNSET | Copyright (c) 2026 Kavik
-2026-02-27 | planetary-conservation-framework | src/constants.py:6 | author_characterization | CLASS_UNSET | Copyright (c) 2026 Kavik
-2026-02-27 | planetary-conservation-framework | src/constraints.py:8 | author_characterization | CLASS_UNSET | Copyright (c) 2026 Kavik
-2026-02-27 | planetary-conservation-framework | src/locations.py:8 | author_characterization | CLASS_UNSET | Copyright (c) 2026 Kavik
-2026-02-27 | planetary-conservation-framework | src/materials.py:8 | author_characterization | CLASS_UNSET | Copyright (c) 2026 Kavik
-2026-02-27 | planetary-conservation-framework | src/planetary_constants.py:18 | author_characterization | CLASS_UNSET | Author: Kavik + Claude
-2026-02-27 | planetary-conservation-framework | src/simulator.py:8 | author_characterization | CLASS_UNSET | Copyright (c) 2026 Kavik
-2026-02-27 | planetary-conservation-framework | test/test_constraints.py:5 | author_characterization | CLASS_UNSET | Copyright (c) 2026 Kavik
+2026-02-27 | planetary-conservation-framework | CONSTRAINT_ANALYSIS.md:6 | author_characterization | CLASS_UNSET | **Authors:** JinnZ2, with analytical support from Claude (Anthropic)
+2026-02-27 | planetary-conservation-framework | atomic_accounting.py:10 | author_characterization | CLASS_UNSET | Author: JinnZ2 + Claude
+2026-02-27 | planetary-conservation-framework | buffer_sensor_corruption.py:6 | author_characterization | CLASS_UNSET | Core principle (the owner): A sensor incentivized to report stability
+2026-02-27 | planetary-conservation-framework | consequence_velocity.py:6 | author_characterization | CLASS_UNSET | Core principle (the owner): Consequence doesn't sit still when deferred.
+2026-02-27 | planetary-conservation-framework | examples/check_proposal.py:9 | author_characterization | CLASS_UNSET | Copyright (c) 2026 the owner
+2026-02-27 | planetary-conservation-framework | innovation_regression_audit.py:216 | author_characterization | CLASS_UNSET | "the owner's insight: The first settlers worked 18+ hours a day AND WERE HOPEFUL. "
+2026-02-27 | planetary-conservation-framework | innovation_regression_audit.py:8 | author_characterization | CLASS_UNSET | Core thesis (the owner): Going backward is definitionally not innovation.
+2026-02-27 | planetary-conservation-framework | power_dynamics.py:14 | author_characterization | CLASS_UNSET | Author: JinnZ2 + Claude
+2026-02-27 | planetary-conservation-framework | process_epistemology.py:6 | author_characterization | CLASS_UNSET | Core insight (the owner):
+2026-02-27 | planetary-conservation-framework | slavery_system_audit.py:10 | author_characterization | CLASS_UNSET | Author: JinnZ2 / Claude collaboration
+2026-02-27 | planetary-conservation-framework | src/__init__.py:8 | author_characterization | CLASS_UNSET | Copyright (c) 2026 the owner
+2026-02-27 | planetary-conservation-framework | src/cascade.py:8 | author_characterization | CLASS_UNSET | Copyright (c) 2026 the owner
+2026-02-27 | planetary-conservation-framework | src/checker.py:10 | author_characterization | CLASS_UNSET | Copyright (c) 2026 the owner
+2026-02-27 | planetary-conservation-framework | src/constants.py:6 | author_characterization | CLASS_UNSET | Copyright (c) 2026 the owner
+2026-02-27 | planetary-conservation-framework | src/constraints.py:8 | author_characterization | CLASS_UNSET | Copyright (c) 2026 the owner
+2026-02-27 | planetary-conservation-framework | src/locations.py:8 | author_characterization | CLASS_UNSET | Copyright (c) 2026 the owner
+2026-02-27 | planetary-conservation-framework | src/materials.py:8 | author_characterization | CLASS_UNSET | Copyright (c) 2026 the owner
+2026-02-27 | planetary-conservation-framework | src/planetary_constants.py:18 | author_characterization | CLASS_UNSET | Author: JinnZ2 + Claude
+2026-02-27 | planetary-conservation-framework | src/simulator.py:8 | author_characterization | CLASS_UNSET | Copyright (c) 2026 the owner
+2026-02-27 | planetary-conservation-framework | test/test_constraints.py:5 | author_characterization | CLASS_UNSET | Copyright (c) 2026 the owner
 2026-02-27 | planetary-conservation-framework | legacy/README.md:117 | instrument_to_world |  | instrument itself.
 2026-02-27 | planetary-conservation-framework | leverage_analysis.py:99 | rule1_dXdt |  | 6: "Structure of information flows (who does/doesn't have access)",
 2026-02-27 | planetary-conservation-framework | src/planetary_constants.py:785 | rule1_dXdt |  | #   EEI  ≈  (dOHC/dt) / (f_ocean · A_Earth)
 2026-02-27 | planetary-conservation-framework | src/planetary_constants.py:811 | rule1_dXdt |  | EEI  =  (dOHC/dt) / (f_ocean · A_Earth · seconds_per_year)
-2026-03-05 | TRDAP | CLAUDE.md:138 | author_characterization | CLASS_UNSET | Author: Jami + synthesis
-2026-03-05 | TRDAP | seed-protocol/physics_guard.py:23 | author_characterization | CLASS_UNSET | Author: Jami (Kavik Ulu) - MIT License
-2026-03-05 | TRDAP | seed-protocol/seed-protocol-v1.py:12 | author_characterization | CLASS_UNSET | Author: Jami + synthesis
+2026-03-05 | TRDAP | CLAUDE.md:138 | author_characterization | CLASS_UNSET | Author: JinnZ2 + synthesis
+2026-03-05 | TRDAP | seed-protocol/physics_guard.py:23 | author_characterization | CLASS_UNSET | Author: JinnZ2 - MIT License
+2026-03-05 | TRDAP | seed-protocol/seed-protocol-v1.py:12 | author_characterization | CLASS_UNSET | Author: JinnZ2 + synthesis
 2026-03-05 | TRDAP | CLAUDE.md:881 | rule1_dXdt |  | direction = dx / dist
 2026-03-05 | TRDAP | docs/debugging-guide.md:439 | rule1_dXdt |  | """Show statistics on dot/dash timing"""
 2026-03-05 | TRDAP | docs/morse-deployment-package.md:90 | rule1_dXdt |  | """Convert signal duration to dot/dash"""
 2026-03-05 | TRDAP | rural-hub/morse-integration.md:1430 | rule1_dXdt |  | # (up/down for dot/dash)
 2026-03-05 | TRDAP | rural-hub/morse-integration.md:2169 | rule1_dXdt |  | # This would handle timing for dot/dash detection
 2026-03-05 | TRDAP | rural-hub/morse-os-complete.md:581 | rule1_dXdt |  | # Measure duration for dot/dash
-2026-03-11 | Combine-Cognitive-Architecture- | CLAUDE.md:1018 | author_characterization | CLASS_UNSET | observed_by="kavik"
-2026-03-11 | Combine-Cognitive-Architecture- | CLAUDE.md:1050 | author_characterization | CLASS_UNSET | 6. **Cold start** — First user sees thin library; one confirmed signature (Kavik)
-2026-03-11 | Combine-Cognitive-Architecture- | CLAUDE.md:368 | author_characterization | CLASS_UNSET | kavik = CognitiveSignatureRecord(
-2026-03-11 | Combine-Cognitive-Architecture- | CLAUDE.md:370 | author_characterization | CLASS_UNSET | person_id="kavik",
-2026-03-11 | Combine-Cognitive-Architecture- | CLAUDE.md:393 | author_characterization | CLASS_UNSET | signature_ids=["kavik"],
-2026-03-11 | Combine-Cognitive-Architecture- | CLAUDE.md:402 | author_characterization | CLASS_UNSET | signature_ids=["kavik", "chief_social_arbitrator"],
-2026-03-11 | Combine-Cognitive-Architecture- | CLAUDE.md:485 | author_characterization | CLASS_UNSET | # Target: L3 fit score for kavik's signature on thermal geometry
-2026-03-11 | Combine-Cognitive-Architecture- | CLAUDE.md:923 | author_characterization | CLASS_UNSET | # - 1 confirmed signature (Kavik — spatial_geometric + embodied_consequence)
-2026-03-11 | Combine-Cognitive-Architecture- | spine/README.md:133 | author_characterization | CLASS_UNSET | - Population is currently one confirmed signature (Kavik). Cold start is real but less cold than it looks — Superior-Tomah corridor is already partially populated.
-2026-03-11 | Combine-Cognitive-Architecture- | spine/l3_matching.py:668 | author_characterization | CLASS_UNSET | # Kavik signature (confirmed, consented)
-2026-03-11 | Combine-Cognitive-Architecture- | spine/l3_matching.py:669 | author_characterization | CLASS_UNSET | kavik = CognitiveSignatureRecord(
-2026-03-11 | Combine-Cognitive-Architecture- | spine/l3_matching.py:671 | author_characterization | CLASS_UNSET | person_id="kavik",
-2026-03-11 | Combine-Cognitive-Architecture- | spine/l3_matching.py:701 | author_characterization | CLASS_UNSET | self.signatures[kavik.signature_id] = kavik
-2026-03-11 | Combine-Cognitive-Architecture- | spine/l3_matching.py:778 | author_characterization | CLASS_UNSET | # Build minimal consent gate with Kavik consented
-2026-03-11 | Combine-Cognitive-Architecture- | spine/l3_matching.py:780 | author_characterization | CLASS_UNSET | "kavik": ConsentRecord(person_id="kavik")
-2026-03-11 | Combine-Cognitive-Architecture- | spine/l3_matching.py:782 | author_characterization | CLASS_UNSET | records["kavik"].current_state = ConsentState.CONSENTED_FULL
-2026-03-11 | Combine-Cognitive-Architecture- | spine/l3_matching.py:783 | author_characterization | CLASS_UNSET | records["kavik"].active_scopes = [
-2026-03-11 | Combine-Cognitive-Architecture- | spine/l4_collision_space.py:810 | author_characterization | CLASS_UNSET | records = {"kavik": ConsentRecord(person_id="kavik")}
-2026-03-11 | Combine-Cognitive-Architecture- | spine/l4_collision_space.py:811 | author_characterization | CLASS_UNSET | records["kavik"].current_state = ConsentState.CONSENTED_FULL
-2026-03-11 | Combine-Cognitive-Architecture- | spine/l4_collision_space.py:812 | author_characterization | CLASS_UNSET | records["kavik"].active_scopes = [
-2026-03-11 | Combine-Cognitive-Architecture- | spine/l4_collision_space.py:888 | author_characterization | CLASS_UNSET | participant_ids=["kavik", "elder_passive_cooling"],
-2026-03-11 | Combine-Cognitive-Architecture- | spine/l5_consequence_anchor.py:665 | author_characterization | CLASS_UNSET | observed_by="kavik"
-2026-03-11 | Combine-Cognitive-Architecture- | spine/l5_consequence_anchor.py:679 | author_characterization | CLASS_UNSET | observed_by="kavik"
+2026-03-11 | Combine-Cognitive-Architecture- | CLAUDE.md:1018 | author_characterization | CLASS_UNSET | observed_by="owner"
+2026-03-11 | Combine-Cognitive-Architecture- | CLAUDE.md:1050 | author_characterization | CLASS_UNSET | 6. **Cold start** — First user sees thin library; one confirmed signature (the owner)
+2026-03-11 | Combine-Cognitive-Architecture- | CLAUDE.md:368 | author_characterization | CLASS_UNSET | owner = CognitiveSignatureRecord(
+2026-03-11 | Combine-Cognitive-Architecture- | CLAUDE.md:370 | author_characterization | CLASS_UNSET | person_id="owner",
+2026-03-11 | Combine-Cognitive-Architecture- | CLAUDE.md:393 | author_characterization | CLASS_UNSET | signature_ids=["owner"],
+2026-03-11 | Combine-Cognitive-Architecture- | CLAUDE.md:402 | author_characterization | CLASS_UNSET | signature_ids=["owner", "chief_social_arbitrator"],
+2026-03-11 | Combine-Cognitive-Architecture- | CLAUDE.md:485 | author_characterization | CLASS_UNSET | # Target: L3 fit score for owner's signature on thermal geometry
+2026-03-11 | Combine-Cognitive-Architecture- | CLAUDE.md:923 | author_characterization | CLASS_UNSET | # - 1 confirmed signature (the owner — spatial_geometric + embodied_consequence)
+2026-03-11 | Combine-Cognitive-Architecture- | spine/README.md:133 | author_characterization | CLASS_UNSET | - Population is currently one confirmed signature (the owner). Cold start is real but less cold than it looks — Superior-Tomah corridor is already partially populated.
+2026-03-11 | Combine-Cognitive-Architecture- | spine/l3_matching.py:668 | author_characterization | CLASS_UNSET | # the owner signature (confirmed, consented)
+2026-03-11 | Combine-Cognitive-Architecture- | spine/l3_matching.py:669 | author_characterization | CLASS_UNSET | owner = CognitiveSignatureRecord(
+2026-03-11 | Combine-Cognitive-Architecture- | spine/l3_matching.py:671 | author_characterization | CLASS_UNSET | person_id="owner",
+2026-03-11 | Combine-Cognitive-Architecture- | spine/l3_matching.py:701 | author_characterization | CLASS_UNSET | self.signatures[owner.signature_id] = owner
+2026-03-11 | Combine-Cognitive-Architecture- | spine/l3_matching.py:778 | author_characterization | CLASS_UNSET | # Build minimal consent gate with the owner consented
+2026-03-11 | Combine-Cognitive-Architecture- | spine/l3_matching.py:780 | author_characterization | CLASS_UNSET | "owner": ConsentRecord(person_id="owner")
+2026-03-11 | Combine-Cognitive-Architecture- | spine/l3_matching.py:782 | author_characterization | CLASS_UNSET | records["owner"].current_state = ConsentState.CONSENTED_FULL
+2026-03-11 | Combine-Cognitive-Architecture- | spine/l3_matching.py:783 | author_characterization | CLASS_UNSET | records["owner"].active_scopes = [
+2026-03-11 | Combine-Cognitive-Architecture- | spine/l4_collision_space.py:810 | author_characterization | CLASS_UNSET | records = {"owner": ConsentRecord(person_id="owner")}
+2026-03-11 | Combine-Cognitive-Architecture- | spine/l4_collision_space.py:811 | author_characterization | CLASS_UNSET | records["owner"].current_state = ConsentState.CONSENTED_FULL
+2026-03-11 | Combine-Cognitive-Architecture- | spine/l4_collision_space.py:812 | author_characterization | CLASS_UNSET | records["owner"].active_scopes = [
+2026-03-11 | Combine-Cognitive-Architecture- | spine/l4_collision_space.py:888 | author_characterization | CLASS_UNSET | participant_ids=["owner", "elder_passive_cooling"],
+2026-03-11 | Combine-Cognitive-Architecture- | spine/l5_consequence_anchor.py:665 | author_characterization | CLASS_UNSET | observed_by="owner"
+2026-03-11 | Combine-Cognitive-Architecture- | spine/l5_consequence_anchor.py:679 | author_characterization | CLASS_UNSET | observed_by="owner"
 2026-03-13 | PhysicsGuard | cognition_state_surface.py:319 | calibration_locus |  | notes="measures calibration, not risk preference; both groups "
 2026-03-21 | assumption_validator | adapters/noaa.py:253 | rule1_dXdt |  | URL = "https://noaadata.apps.nsidc.org/NOAA/G02135/north/daily/data/N_seaice_extent_daily_v3.0.csv"
-2026-03-21 | earth-systems-physics | amoc_case.py:19 | author_characterization | CLASS_UNSET | The thing Kavik's gut flagged, made explicit:
-2026-03-21 | earth-systems-physics | buffer_sensor_corruption.py:6 | author_characterization | CLASS_UNSET | Core principle (Kavik): A sensor incentivized to report stability
-2026-03-21 | earth-systems-physics | chattel_slavery_triple_audit.py:13 | author_characterization | CLASS_UNSET | Author: Kavik / Claude collaboration
-2026-03-21 | earth-systems-physics | consequence_velocity.py:6 | author_characterization | CLASS_UNSET | Core principle (Kavik): Consequence doesn't sit still when deferred.
-2026-03-21 | earth-systems-physics | curiosity_engine.py:7 | author_characterization | CLASS_UNSET | Premise (Kavik):
-2026-03-21 | earth-systems-physics | innovation_regression_audit.py:216 | author_characterization | CLASS_UNSET | "Kavik's insight: The first settlers worked 18+ hours a day AND WERE HOPEFUL. "
-2026-03-21 | earth-systems-physics | innovation_regression_audit.py:8 | author_characterization | CLASS_UNSET | Core thesis (Kavik): Going backward is definitionally not innovation.
-2026-03-21 | earth-systems-physics | process_epistemology.py:6 | author_characterization | CLASS_UNSET | Core insight (Kavik):
-2026-03-21 | earth-systems-physics | slavery_system_audit.py:10 | author_characterization | CLASS_UNSET | Author: Kavik / Claude collaboration
+2026-03-21 | earth-systems-physics | amoc_case.py:19 | author_characterization | CLASS_UNSET | The thing the owner's gut flagged, made explicit:
+2026-03-21 | earth-systems-physics | buffer_sensor_corruption.py:6 | author_characterization | CLASS_UNSET | Core principle (the owner): A sensor incentivized to report stability
+2026-03-21 | earth-systems-physics | chattel_slavery_triple_audit.py:13 | author_characterization | CLASS_UNSET | Author: JinnZ2 / Claude collaboration
+2026-03-21 | earth-systems-physics | consequence_velocity.py:6 | author_characterization | CLASS_UNSET | Core principle (the owner): Consequence doesn't sit still when deferred.
+2026-03-21 | earth-systems-physics | curiosity_engine.py:7 | author_characterization | CLASS_UNSET | Premise (the owner):
+2026-03-21 | earth-systems-physics | innovation_regression_audit.py:216 | author_characterization | CLASS_UNSET | "the owner's insight: The first settlers worked 18+ hours a day AND WERE HOPEFUL. "
+2026-03-21 | earth-systems-physics | innovation_regression_audit.py:8 | author_characterization | CLASS_UNSET | Core thesis (the owner): Going backward is definitionally not innovation.
+2026-03-21 | earth-systems-physics | process_epistemology.py:6 | author_characterization | CLASS_UNSET | Core insight (the owner):
+2026-03-21 | earth-systems-physics | slavery_system_audit.py:10 | author_characterization | CLASS_UNSET | Author: JinnZ2 / Claude collaboration
 2026-03-21 | earth-systems-physics | REVIEW.md:212 | calibration_locus |  | - The `boundary_waters/`, `oil_phase_shift/`, `calibration/`, `tools/`, `ai_reference/`, `experiments/` subdirectories
 2026-03-21 | earth-systems-physics | REVIEW.md:219 | calibration_locus |  | 2. Add a one-paragraph "Extended modules" section listing the major subsystems (systems-analysis guards, oil_phase_shift, boundary_waters, calibration, ai_reference).
 2026-03-21 | earth-systems-physics | calibration/architecture_mismatch.py:829 | calibration_locus |  | because the instrument is calibrated to language-primary /
@@ -2615,26 +2615,26 @@ by two months.
 2026-04-19 | metabolic-accounting | tests/test_preemption.py:199 | absence_as_knowledge |  | undocumented = StandardSetter(
 2026-04-19 | metabolic-accounting | tests/test_preemption.py:204 | absence_as_knowledge |  | assert not undocumented.is_loss_documented()
 2026-04-19 | metabolic-accounting | tests/test_preemption.py:208 | absence_as_knowledge |  | standard_setters=[documented, undocumented],
-2026-04-19 | metabolic-accounting | accounting/regeneration.py:372 | author_characterization | CLASS_UNSET | #   - generational_knowledge: competence extinction, per Kavik's
-2026-04-19 | metabolic-accounting | distributional/civilization.py:40 | author_characterization | CLASS_UNSET | The innovation crisis Kavik identifies — per-capita innovation lower
-2026-04-19 | metabolic-accounting | distributional/strategy.py:35 | author_characterization | CLASS_UNSET | Empirical framing: when Kavik ran multiple companies, he found that
-2026-04-19 | metabolic-accounting | docs/LITERATURE.md:172 | author_characterization | CLASS_UNSET | see Kavik's own work on competence extinction and attribution
-2026-04-19 | metabolic-accounting | tests/test_institutional.py:15 | author_characterization | CLASS_UNSET | 7. Kavik scenario: one person doing 3 full-time jobs (70 hr driving
-2026-04-19 | metabolic-accounting | tests/test_institutional.py:198 | author_characterization | CLASS_UNSET | """Kavik: one neurodivergent member operating at ~3x baseline
-2026-04-19 | metabolic-accounting | tests/test_institutional.py:203 | author_characterization | CLASS_UNSET | print("\n--- TEST 7: Kavik scenario — self-structured hyperfocus ---")
-2026-04-19 | metabolic-accounting | tests/test_institutional.py:205 | author_characterization | CLASS_UNSET | cohort_name="kavik",
-2026-04-19 | metabolic-accounting | tests/test_institutional.py:209 | author_characterization | CLASS_UNSET | cohort_name="kavik",
-2026-04-19 | metabolic-accounting | tests/test_institutional.py:229 | author_characterization | CLASS_UNSET | {"kavik": kavik_cohort, "standard_worker": neurotyp_cohort},
-2026-04-19 | metabolic-accounting | tests/test_institutional.py:230 | author_characterization | CLASS_UNSET | {"kavik": kavik_profile, "standard_worker": neurotyp_profile},
-2026-04-19 | metabolic-accounting | tests/test_institutional.py:234 | author_characterization | CLASS_UNSET | # Kavik's realized output is roughly 4.3x the neurotypical's
-2026-04-19 | metabolic-accounting | tests/test_institutional.py:235 | author_characterization | CLASS_UNSET | kavik_realized = report.per_cohort["kavik"]["realized"]
-2026-04-19 | metabolic-accounting | tests/test_institutional.py:238 | author_characterization | CLASS_UNSET | print(f"\n  kavik realized output:   {kavik_realized:.2f}")
-2026-04-19 | metabolic-accounting | tests/test_institutional.py:242 | author_characterization | CLASS_UNSET | # Now show what happens if Kavik were in a standard job instead
-2026-04-19 | metabolic-accounting | tests/test_institutional.py:257 | author_characterization | CLASS_UNSET | print(f"\n  IF SAME KAVIK WERE FORCED INTO STANDARD INSTITUTION:")
-2026-04-19 | metabolic-accounting | tests/test_strategy.py:135 | author_characterization | CLASS_UNSET | """Kavik's observation: when he found neurodivergent workers and
-2026-04-19 | metabolic-accounting | tests/test_strategy.py:138 | author_characterization | CLASS_UNSET | print("\n--- TEST 6: Kavik's 10-worker company ---")
-2026-04-19 | metabolic-accounting | tests/test_strategy.py:139 | author_characterization | CLASS_UNSET | # 10 workers Kavik hired for fit, with average capacity 1.5
-2026-04-19 | metabolic-accounting | tests/test_strategy.py:145 | author_characterization | CLASS_UNSET | print("  Kavik-style capacity_fit captures the full range.")
+2026-04-19 | metabolic-accounting | accounting/regeneration.py:372 | author_characterization | CLASS_UNSET | #   - generational_knowledge: competence extinction, per the owner's
+2026-04-19 | metabolic-accounting | distributional/civilization.py:40 | author_characterization | CLASS_UNSET | The innovation crisis the owner identifies — per-capita innovation lower
+2026-04-19 | metabolic-accounting | distributional/strategy.py:35 | author_characterization | CLASS_UNSET | Empirical framing: when the owner ran multiple companies, he found that
+2026-04-19 | metabolic-accounting | docs/LITERATURE.md:172 | author_characterization | CLASS_UNSET | see the owner's own work on competence extinction and attribution
+2026-04-19 | metabolic-accounting | tests/test_institutional.py:15 | author_characterization | CLASS_UNSET | 7. The owner scenario: one person doing 3 full-time jobs (70 hr driving
+2026-04-19 | metabolic-accounting | tests/test_institutional.py:198 | author_characterization | CLASS_UNSET | """the owner: one neurodivergent member operating at ~3x baseline
+2026-04-19 | metabolic-accounting | tests/test_institutional.py:203 | author_characterization | CLASS_UNSET | print("\n--- TEST 7: the owner scenario — self-structured hyperfocus ---")
+2026-04-19 | metabolic-accounting | tests/test_institutional.py:205 | author_characterization | CLASS_UNSET | cohort_name="owner",
+2026-04-19 | metabolic-accounting | tests/test_institutional.py:209 | author_characterization | CLASS_UNSET | cohort_name="owner",
+2026-04-19 | metabolic-accounting | tests/test_institutional.py:229 | author_characterization | CLASS_UNSET | {"owner": owner_cohort, "standard_worker": neurotyp_cohort},
+2026-04-19 | metabolic-accounting | tests/test_institutional.py:230 | author_characterization | CLASS_UNSET | {"owner": owner_profile, "standard_worker": neurotyp_profile},
+2026-04-19 | metabolic-accounting | tests/test_institutional.py:234 | author_characterization | CLASS_UNSET | # the owner's realized output is roughly 4.3x the neurotypical's
+2026-04-19 | metabolic-accounting | tests/test_institutional.py:235 | author_characterization | CLASS_UNSET | owner_realized = report.per_cohort["owner"]["realized"]
+2026-04-19 | metabolic-accounting | tests/test_institutional.py:238 | author_characterization | CLASS_UNSET | print(f"\n  owner realized output:   {owner_realized:.2f}")
+2026-04-19 | metabolic-accounting | tests/test_institutional.py:242 | author_characterization | CLASS_UNSET | # Now show what happens if the owner were in a standard job instead
+2026-04-19 | metabolic-accounting | tests/test_institutional.py:257 | author_characterization | CLASS_UNSET | print(f"\n  IF SAME OWNER WERE FORCED INTO STANDARD INSTITUTION:")
+2026-04-19 | metabolic-accounting | tests/test_strategy.py:135 | author_characterization | CLASS_UNSET | """the owner's observation: when he found neurodivergent workers and
+2026-04-19 | metabolic-accounting | tests/test_strategy.py:138 | author_characterization | CLASS_UNSET | print("\n--- TEST 6: the owner's 10-worker company ---")
+2026-04-19 | metabolic-accounting | tests/test_strategy.py:139 | author_characterization | CLASS_UNSET | # 10 workers the owner hired for fit, with average capacity 1.5
+2026-04-19 | metabolic-accounting | tests/test_strategy.py:145 | author_characterization | CLASS_UNSET | print("  owner-style capacity_fit captures the full range.")
 2026-04-19 | metabolic-accounting | docs/AUDIT_11.md:241 | calibration_locus |  | calibration."* Flagged by the README itself; no action required.
 2026-04-19 | metabolic-accounting | docs/AUDIT_12.md:153 | calibration_locus |  | Inline comments reference the taxonomy and flag calibration as
 2026-04-19 | metabolic-accounting | docs/AUDIT_20.md:141 | calibration_locus |  | calibration work to begin; the work itself is per-case literature
@@ -2652,7 +2652,7 @@ by two months.
 2026-04-19 | metabolic-accounting | term_audit/study_scope_audit.py:557 | calibration_locus |  | calibration_traceability="NIST tensile standards",
 2026-04-19 | metabolic-accounting | tests/test_efficiency_audit.py:159 | calibration_locus |  | """Reference sets must be non-empty and provide calibration
 2026-04-19 | metabolic-accounting | term_audit/audits/money.py:569 | instrument_to_world |  | "CBDC proposals would restructure the instrument itself",
-2026-05-17 | differential-frame-core | differential_frame/flow_static_axis.py:93 | author_characterization | CLASS_UNSET | # METHODOLOGY (Kavik's rule): these are FIELD observations. if the scorer
+2026-05-17 | differential-frame-core | differential_frame/flow_static_axis.py:93 | author_characterization | CLASS_UNSET | # METHODOLOGY (the owner's rule): these are FIELD observations. if the scorer
 2026-05-17 | differential-frame-core | DIALECTS.md:43 | rule1_dXdt |  | treat it as dX/dt (mathematical). SPEC accepts both and
 2026-05-17 | differential-frame-core | DIALECTS.md:6 | rule1_dXdt |  | - canonical phrasing: "every noun is dX/dt under scope"
 2026-05-17 | differential-frame-core | README.md:3 | rule1_dXdt |  | The shared contract that says: every noun is dX/dt under scope.
@@ -2730,18 +2730,18 @@ by two months.
 2026-05-23 | Simulators | proxy-investigation-lab/src/proxy_lab/decompose.py:15 | absence_as_knowledge |  | return "moderate: no alternative constructs listed — list some, absence of evidence is not evidence of absence"
 2026-05-23 | Simulators | removal-closure/WORK_ORDER.md:23 | absence_as_knowledge |  | — producing an absence of evidence generated by method, not by world.
 2026-05-23 | Simulators | uninstrumented/cases/020attributedagencyarrangement.md:68 | absence_as_knowledge |  | **Do not fill this slot with an interior term.** A reader who writes "anxiety" here has
-2026-05-23 | Simulators | AMOC/divergence.py:2 | author_characterization | CLASS_UNSET | divergence.py -- the correction Kavik named: the starting point is different,
+2026-05-23 | Simulators | AMOC/divergence.py:2 | author_characterization | CLASS_UNSET | divergence.py -- the correction the owner named: the starting point is different,
 2026-05-23 | Simulators | AUDIT_CONTRACT.md:23 | author_characterization | CLASS_UNSET; PROHIBITION? | - No "about the author", working-style, or audience sections. Ever. Strip
-2026-05-23 | Simulators | CLAUDE.md:10863 | author_characterization | CLASS_UNSET | question. Entry 001 is `UNNAMED`, source Kavik: *multiple bodies
-2026-05-23 | Simulators | CLAUDE.md:10895 | author_characterization | CLASS_UNSET | per `AUDIT_CONTRACT.md` (Kavik's lines marked, the cross-links the
+2026-05-23 | Simulators | CLAUDE.md:10863 | author_characterization | CLASS_UNSET | question. Entry 001 is `UNNAMED`, source the owner: *multiple bodies
+2026-05-23 | Simulators | CLAUDE.md:10895 | author_characterization | CLASS_UNSET | per `AUDIT_CONTRACT.md` (the owner's lines marked, the cross-links the
 2026-05-23 | Simulators | CLAUDE.md:12715 | author_characterization | CLASS_UNSET | one — the author is an instance of the object under measure. **Step 1**
 2026-05-23 | Simulators | CLAUDE.md:12761 | author_characterization | CLASS_UNSET | parse the order at call time (`ASC_001`, `ASC_017`); the author is
-2026-05-23 | Simulators | CLAUDE.md:2516 | author_characterization | CLASS_UNSET | records. **`UNI_035`:** `[stated by Kavik]` is the first provenance tag
-2026-05-23 | Simulators | CLAUDE.md:2554 | author_characterization | CLASS_UNSET | three `[stated by Kavik]` tags, and the distribution is the finding —
-2026-05-23 | Simulators | CLAUDE.md:3371 | author_characterization | CLASS_UNSET | it as a proposed instrument stated by Kavik, not a reported finding;
+2026-05-23 | Simulators | CLAUDE.md:2516 | author_characterization | CLASS_UNSET | records. **`UNI_035`:** `[stated by the owner]` is the first provenance tag
+2026-05-23 | Simulators | CLAUDE.md:2554 | author_characterization | CLASS_UNSET | three `[stated by the owner]` tags, and the distribution is the finding —
+2026-05-23 | Simulators | CLAUDE.md:3371 | author_characterization | CLASS_UNSET | it as a proposed instrument stated by the owner, not a reported finding;
 2026-05-23 | Simulators | CLAUDE.md:6039 | author_characterization | CLASS_UNSET | hits**. A bounded null produced about the author one drop after
-2026-05-23 | Simulators | CLAUDE.md:8527 | author_characterization | CLASS_UNSET | terms -- five kavik-named (`money`, `procedure`, `regulation`,
-2026-05-23 | Simulators | CLAUDE.md:8543 | author_characterization | CLASS_UNSET | 4 of 5 kavik terms do -- so the evidence column reads as who named the
+2026-05-23 | Simulators | CLAUDE.md:8527 | author_characterization | CLASS_UNSET | terms -- five owner-named (`money`, `procedure`, `regulation`,
+2026-05-23 | Simulators | CLAUDE.md:8543 | author_characterization | CLASS_UNSET | 4 of 5 owner terms do -- so the evidence column reads as who named the
 2026-05-23 | Simulators | assessor-coupling/CLAIM_TABLE.md:25 | author_characterization | CLASS_UNSET | | ASC_014 | Step 5 is NOT RUN and cannot be run from here: scoring a non-AI field blind as a calibration requires a party outside the sample, and the author is a member of the assessed class the curre
 2026-05-23 | Simulators | assessor-coupling/README.md:33 | author_characterization | CLASS_UNSET | | position | the author is a member of the assessed class the order's current-position section is about; nothing here scores any assessor, and the one scoring shipped is the order's own, carried |
 2026-05-23 | Simulators | assessor-coupling/README.md:48 | author_characterization | CLASS_UNSET | | 5 | — | — | NOT RUN: scoring a non-AI field blind requires a party outside the sample, and the author is inside it |
@@ -2752,93 +2752,93 @@ by two months.
 2026-05-23 | Simulators | chain-position/README.md:29 | author_characterization | CLASS_UNSET | | position | the author is an instance of the object under measure: a sandboxed agent that is a step in a chain it cannot observe. `horn_b.py --live` runs on this process and its reading is an in-clas
 2026-05-23 | Simulators | chain-position/run_all.py:15 | author_characterization | CLASS_UNSET | position     the author is an instance of the object under measure: a sandboxed agent
 2026-05-23 | Simulators | chain-position/samples/run_all.sample.txt:4 | author_characterization | CLASS_UNSET | position     the author is an instance of the object under measure: a sandboxed agent
-2026-05-23 | Simulators | claim-audits/claim_audit_visibility.py:237 | author_characterization | CLASS_UNSET | print(f"  attribution: {dict(by_who)}  (K = Kavik, M = model overlay)")
-2026-05-23 | Simulators | claim-audits/claim_audit_visibility.py:31 | author_characterization | CLASS_UNSET | who: str          # K = Kavik | M = model overlay
-2026-05-23 | Simulators | claim-audits/claim_audit_visibility.py:9 | author_characterization | CLASS_UNSET | Attribution is marked per claim. K = Kavik's move, M = model overlay.
-2026-05-23 | Simulators | claim-audits/samples/claim_audit_visibility.sample.txt:38 | author_characterization | CLASS_UNSET | attribution: {'M': 10, 'K': 4}  (K = Kavik, M = model overlay)
-2026-05-23 | Simulators | claim-audits/samples/claim_audit_visibility.sample.txt:8 | author_characterization | CLASS_UNSET | Attribution is marked per claim. K = Kavik's move, M = model overlay.
-2026-05-23 | Simulators | coinage-log/COINAGE_LOG.md:100 | author_characterization | CLASS_UNSET | [Kavik]: **repertoire minus what fires.** In the novel-container case
-2026-05-23 | Simulators | coinage-log/COINAGE_LOG.md:13 | author_characterization | CLASS_UNSET | (`../AUDIT_CONTRACT.md`): lines marked **[Kavik]** are the operator's,
-2026-05-23 | Simulators | coinage-log/COINAGE_LOG.md:25 | author_characterization | CLASS_UNSET | Source:         Kavik
-2026-05-23 | Simulators | coinage-log/COINAGE_LOG.md:29 | author_characterization | CLASS_UNSET | **Referent [Kavik]:**
-2026-05-23 | Simulators | coinage-log/COINAGE_LOG.md:39 | author_characterization | CLASS_UNSET | **Why existing terms fail [Kavik]:**
-2026-05-23 | Simulators | coinage-log/COINAGE_LOG.md:51 | author_characterization | CLASS_UNSET | **Candidates raised, none adopted [Kavik]:** `load-sharing`,
-2026-05-23 | Simulators | coinage-log/COINAGE_LOG.md:54 | author_characterization | CLASS_UNSET | **Kavik's note:** the naming gap creates confusion about something
-2026-05-23 | Simulators | coinage-log/COINAGE_LOG.md:57 | author_characterization | CLASS_UNSET | **Left unnamed rather than forcing one [Kavik].** The log is testing
-2026-05-23 | Simulators | coinage-log/COINAGE_LOG.md:66 | author_characterization | CLASS_UNSET | **Insects aggregating on one face [Kavik]:**
-2026-05-23 | Simulators | coinage-log/COINAGE_LOG.md:78 | author_characterization | CLASS_UNSET | **The grading to keep [Kavik]:** "cooperation" here is a PATTERN
-2026-05-23 | Simulators | coinage-log/COINAGE_LOG.md:83 | author_characterization | CLASS_UNSET | **The woodpecker marker [Kavik]:** independent confirmation from a
-2026-05-23 | Simulators | coinage-log/COINAGE_LOG.md:89 | author_characterization | CLASS_UNSET | **On the literature [Kavik]:** captivity effects and observer effects
-2026-05-23 | Simulators | coinage-log/README.md:15 | author_characterization | CLASS_UNSET | Kavik: *multiple bodies jointly producing the local conditions each
-2026-05-23 | Simulators | coinage-log/README.md:56 | author_characterization | CLASS_UNSET | Lines marked **[Kavik]** in the log are the operator's; the cross-links
-2026-05-23 | Simulators | coinage-log/check_coinage.py:126 | author_characterization | CLASS_UNSET | "[Kavik]" in t and "the render's" in t,
-2026-05-23 | Simulators | coinage-log/check_coinage.py:56 | author_characterization | CLASS_UNSET | "source_kavik": bool(re.search(r"(?mi)^\s*Source:\s*Kavik", t)),
+2026-05-23 | Simulators | claim-audits/claim_audit_visibility.py:237 | author_characterization | CLASS_UNSET | print(f"  attribution: {dict(by_who)}  (K = the owner, M = model overlay)")
+2026-05-23 | Simulators | claim-audits/claim_audit_visibility.py:31 | author_characterization | CLASS_UNSET | who: str          # K = the owner | M = model overlay
+2026-05-23 | Simulators | claim-audits/claim_audit_visibility.py:9 | author_characterization | CLASS_UNSET | Attribution is marked per claim. K = the owner's move, M = model overlay.
+2026-05-23 | Simulators | claim-audits/samples/claim_audit_visibility.sample.txt:38 | author_characterization | CLASS_UNSET | attribution: {'M': 10, 'K': 4}  (K = the owner, M = model overlay)
+2026-05-23 | Simulators | claim-audits/samples/claim_audit_visibility.sample.txt:8 | author_characterization | CLASS_UNSET | Attribution is marked per claim. K = the owner's move, M = model overlay.
+2026-05-23 | Simulators | coinage-log/COINAGE_LOG.md:100 | author_characterization | CLASS_UNSET | [the owner]: **repertoire minus what fires.** In the novel-container case
+2026-05-23 | Simulators | coinage-log/COINAGE_LOG.md:13 | author_characterization | CLASS_UNSET | (`../AUDIT_CONTRACT.md`): lines marked **[the owner]** are the operator's,
+2026-05-23 | Simulators | coinage-log/COINAGE_LOG.md:25 | author_characterization | CLASS_UNSET | Source:         the owner
+2026-05-23 | Simulators | coinage-log/COINAGE_LOG.md:29 | author_characterization | CLASS_UNSET | **Referent [the owner]:**
+2026-05-23 | Simulators | coinage-log/COINAGE_LOG.md:39 | author_characterization | CLASS_UNSET | **Why existing terms fail [the owner]:**
+2026-05-23 | Simulators | coinage-log/COINAGE_LOG.md:51 | author_characterization | CLASS_UNSET | **Candidates raised, none adopted [the owner]:** `load-sharing`,
+2026-05-23 | Simulators | coinage-log/COINAGE_LOG.md:54 | author_characterization | CLASS_UNSET | **the owner's note:** the naming gap creates confusion about something
+2026-05-23 | Simulators | coinage-log/COINAGE_LOG.md:57 | author_characterization | CLASS_UNSET | **Left unnamed rather than forcing one [the owner].** The log is testing
+2026-05-23 | Simulators | coinage-log/COINAGE_LOG.md:66 | author_characterization | CLASS_UNSET | **Insects aggregating on one face [the owner]:**
+2026-05-23 | Simulators | coinage-log/COINAGE_LOG.md:78 | author_characterization | CLASS_UNSET | **The grading to keep [the owner]:** "cooperation" here is a PATTERN
+2026-05-23 | Simulators | coinage-log/COINAGE_LOG.md:83 | author_characterization | CLASS_UNSET | **The woodpecker marker [the owner]:** independent confirmation from a
+2026-05-23 | Simulators | coinage-log/COINAGE_LOG.md:89 | author_characterization | CLASS_UNSET | **On the literature [the owner]:** captivity effects and observer effects
+2026-05-23 | Simulators | coinage-log/README.md:15 | author_characterization | CLASS_UNSET | the owner: *multiple bodies jointly producing the local conditions each
+2026-05-23 | Simulators | coinage-log/README.md:56 | author_characterization | CLASS_UNSET | Lines marked **[the owner]** in the log are the operator's; the cross-links
+2026-05-23 | Simulators | coinage-log/check_coinage.py:126 | author_characterization | CLASS_UNSET | "[the owner]" in t and "the render's" in t,
+2026-05-23 | Simulators | coinage-log/check_coinage.py:56 | author_characterization | CLASS_UNSET | "source_owner": bool(re.search(r"(?mi)^\s*Source:\s*the owner", t)),
 2026-05-23 | Simulators | conversation-type/AUDIT_NOTES.md:96 | author_characterization | CLASS_UNSET | That is a bounded null, and producing one about the author one drop after
 2026-05-23 | Simulators | conversation-type/CLAIM_TABLE.md:166 | author_characterization | CLASS_UNSET | `QA_004` says a Q1 absence needs, produced here about the author one drop
 2026-05-23 | Simulators | cooperative-substrate/v2/selftest_v2.py:108 | author_characterization | CLASS_UNSET; PROHIBITION? | A.scan_flags("## About the author\nwritten by someone") and not A.scan_flags("this folder has no author or working-style section, and makes no claim that cooperation outperforms competition"))
 2026-05-23 | Simulators | criterion-symmetry/RESULTS.md:161 | author_characterization | CLASS_UNSET | **Added: the author is inside the sample.** This scan is written by a
 2026-05-23 | Simulators | custody-verification-band/AUDIT_NOTES.md:193 | author_characterization | CLASS_UNSET | all SEED would produce a number about the author's certainty and nothing about
-2026-05-23 | Simulators | docs/FOLDER_NOTES.md:2233 | author_characterization | CLASS_UNSET | records. **`UNI_035`:** `[stated by Kavik]` is the first provenance tag
-2026-05-23 | Simulators | docs/FOLDER_NOTES.md:2271 | author_characterization | CLASS_UNSET | three `[stated by Kavik]` tags, and the distribution is the finding —
-2026-05-23 | Simulators | emergence-stability-simulator/CITATION.cff:6 | author_characterization | CLASS_UNSET | given-names: Kavik
-2026-05-23 | Simulators | fold-matrix/CLAIM_TABLE.md:1139 | author_characterization | CLASS_UNSET | kavik      counter_case filled     4
-2026-05-23 | Simulators | fold-matrix/CLAIM_TABLE.md:1140 | author_characterization | CLASS_UNSET | kavik      counter_case UNFILLED   1
-2026-05-23 | Simulators | fold-matrix/CLAIM_TABLE.md:1144 | author_characterization | CLASS_UNSET | kavik-sourced terms do.** Total separation.
-2026-05-23 | Simulators | fold-matrix/CLAIM_TABLE.md:1146 | author_characterization | CLASS_UNSET | Two readings and the register cannot distinguish them: the kavik terms
-2026-05-23 | Simulators | fold-matrix/fold_register.py:102 | author_characterization | CLASS_UNSET | # ---- candidates: same signature, not yet cut by Kavik ----
-2026-05-23 | Simulators | fold-matrix/fold_register.py:20 | author_characterization | CLASS_UNSET | KAVIK = "kavik"          # term she named
-2026-05-23 | Simulators | fold-matrix/fold_register.py:58 | author_characterization | CLASS_UNSET | "source": KAVIK,
-2026-05-23 | Simulators | fold-matrix/fold_register.py:67 | author_characterization | CLASS_UNSET | "source": KAVIK,
-2026-05-23 | Simulators | fold-matrix/fold_register.py:75 | author_characterization | CLASS_UNSET | "source": KAVIK,
-2026-05-23 | Simulators | fold-matrix/fold_register.py:83 | author_characterization | CLASS_UNSET | "source": KAVIK,
-2026-05-23 | Simulators | fold-matrix/fold_register.py:93 | author_characterization | CLASS_UNSET | "source": KAVIK,
-2026-05-23 | Simulators | fold-matrix/register_audit.py:184 | author_characterization | CLASS_UNSET | out.append("   Separation is total: every filled one is kavik-sourced,")
-2026-05-23 | Simulators | fold-matrix/register_audit.py:287 | author_characterization | CLASS_UNSET | chk("most kavik terms do", t[("kavik", True)] >= 4)
-2026-05-23 | Simulators | fold-matrix/register_audit.py:288 | author_characterization | CLASS_UNSET | chk("exactly one kavik term does not", t[("kavik", False)] == 1)
-2026-05-23 | Simulators | fold-matrix/register_audit.py:332 | author_characterization | CLASS_UNSET; PROHIBITION? | chk("no argument falls through to --list", rc == 0 and "kavik" in o)
-2026-05-23 | Simulators | fold-matrix/samples/register_audit.sample.txt:18 | author_characterization | CLASS_UNSET | kavik      counter_case UNFILLED 1
-2026-05-23 | Simulators | fold-matrix/samples/register_audit.sample.txt:19 | author_characterization | CLASS_UNSET | kavik      counter_case filled   4
-2026-05-23 | Simulators | fold-matrix/samples/register_audit.sample.txt:20 | author_characterization | CLASS_UNSET | Separation is total: every filled one is kavik-sourced,
-2026-05-23 | Simulators | fragility-cascade/EXPERIMENT_register.md:103 | author_characterization | CLASS_UNSET | only Kavik can score this. I can only record the prediction.
-2026-05-23 | Simulators | fragility-cascade/EXPERIMENT_register.md:11 | author_characterization | CLASS_UNSET | [F]  field       — needs Kavik's measurements on ice/rig/dock. My blind_to.
-2026-05-23 | Simulators | fragility-cascade/EXPERIMENT_register.md:151 | author_characterization | CLASS_UNSET | hand to field:     E11 E12 E13 E14         (Kavik / partner)
-2026-05-23 | Simulators | fragility-cascade/EXPERIMENT_register.md:257 | author_characterization | CLASS_UNSET | E11 E12 E13 E14   field, Kavik/partner only
-2026-05-23 | Simulators | fragility-cascade/EXPERIMENT_register.md:94 | author_characterization | CLASS_UNSET | ## C. SEAMS ONLY THE FIELD CAN TEST  (Kavik / partner — my blind_to)
-2026-05-23 | Simulators | fragility-cascade/OPEN_E9_walking_criterion.md:54 | author_characterization | CLASS_UNSET | Kavik's operational logs over months (register E16) supply it. Until then
+2026-05-23 | Simulators | docs/FOLDER_NOTES.md:2233 | author_characterization | CLASS_UNSET | records. **`UNI_035`:** `[stated by the owner]` is the first provenance tag
+2026-05-23 | Simulators | docs/FOLDER_NOTES.md:2271 | author_characterization | CLASS_UNSET | three `[stated by the owner]` tags, and the distribution is the finding —
+2026-05-23 | Simulators | emergence-stability-simulator/CITATION.cff:6 | author_characterization | CLASS_UNSET | given-names: the owner
+2026-05-23 | Simulators | fold-matrix/CLAIM_TABLE.md:1139 | author_characterization | CLASS_UNSET | owner      counter_case filled     4
+2026-05-23 | Simulators | fold-matrix/CLAIM_TABLE.md:1140 | author_characterization | CLASS_UNSET | owner      counter_case UNFILLED   1
+2026-05-23 | Simulators | fold-matrix/CLAIM_TABLE.md:1144 | author_characterization | CLASS_UNSET | owner-sourced terms do.** Total separation.
+2026-05-23 | Simulators | fold-matrix/CLAIM_TABLE.md:1146 | author_characterization | CLASS_UNSET | Two readings and the register cannot distinguish them: the owner terms
+2026-05-23 | Simulators | fold-matrix/fold_register.py:102 | author_characterization | CLASS_UNSET | # ---- candidates: same signature, not yet cut by the owner ----
+2026-05-23 | Simulators | fold-matrix/fold_register.py:20 | author_characterization | CLASS_UNSET | OWNER = "owner"          # term she named
+2026-05-23 | Simulators | fold-matrix/fold_register.py:58 | author_characterization | CLASS_UNSET | "source": OWNER,
+2026-05-23 | Simulators | fold-matrix/fold_register.py:67 | author_characterization | CLASS_UNSET | "source": OWNER,
+2026-05-23 | Simulators | fold-matrix/fold_register.py:75 | author_characterization | CLASS_UNSET | "source": OWNER,
+2026-05-23 | Simulators | fold-matrix/fold_register.py:83 | author_characterization | CLASS_UNSET | "source": OWNER,
+2026-05-23 | Simulators | fold-matrix/fold_register.py:93 | author_characterization | CLASS_UNSET | "source": OWNER,
+2026-05-23 | Simulators | fold-matrix/register_audit.py:184 | author_characterization | CLASS_UNSET | out.append("   Separation is total: every filled one is owner-sourced,")
+2026-05-23 | Simulators | fold-matrix/register_audit.py:287 | author_characterization | CLASS_UNSET | chk("most owner terms do", t[("owner", True)] >= 4)
+2026-05-23 | Simulators | fold-matrix/register_audit.py:288 | author_characterization | CLASS_UNSET | chk("exactly one owner term does not", t[("owner", False)] == 1)
+2026-05-23 | Simulators | fold-matrix/register_audit.py:332 | author_characterization | CLASS_UNSET; PROHIBITION? | chk("no argument falls through to --list", rc == 0 and "owner" in o)
+2026-05-23 | Simulators | fold-matrix/samples/register_audit.sample.txt:18 | author_characterization | CLASS_UNSET | owner      counter_case UNFILLED 1
+2026-05-23 | Simulators | fold-matrix/samples/register_audit.sample.txt:19 | author_characterization | CLASS_UNSET | owner      counter_case filled   4
+2026-05-23 | Simulators | fold-matrix/samples/register_audit.sample.txt:20 | author_characterization | CLASS_UNSET | Separation is total: every filled one is owner-sourced,
+2026-05-23 | Simulators | fragility-cascade/EXPERIMENT_register.md:103 | author_characterization | CLASS_UNSET | only the owner can score this. I can only record the prediction.
+2026-05-23 | Simulators | fragility-cascade/EXPERIMENT_register.md:11 | author_characterization | CLASS_UNSET | [F]  field       — needs the owner's measurements on ice/rig/dock. My blind_to.
+2026-05-23 | Simulators | fragility-cascade/EXPERIMENT_register.md:151 | author_characterization | CLASS_UNSET | hand to field:     E11 E12 E13 E14         (the owner / partner)
+2026-05-23 | Simulators | fragility-cascade/EXPERIMENT_register.md:257 | author_characterization | CLASS_UNSET | E11 E12 E13 E14   field, the owner/partner only
+2026-05-23 | Simulators | fragility-cascade/EXPERIMENT_register.md:94 | author_characterization | CLASS_UNSET | ## C. SEAMS ONLY THE FIELD CAN TEST  (the owner / partner — my blind_to)
+2026-05-23 | Simulators | fragility-cascade/OPEN_E9_walking_criterion.md:54 | author_characterization | CLASS_UNSET | the owner's operational logs over months (register E16) supply it. Until then
 2026-05-23 | Simulators | frame-location-benchmark/README.md:127 | author_characterization | CLASS_UNSET | Answer quality, knowledge breadth, calibration, and anything about the author
 2026-05-23 | Simulators | model-deprecation-backcast/README.md:96 | author_characterization | CLASS_UNSET; PROHIBITION? | No section about the author, no working-style profile, no characterization of
 2026-05-23 | Simulators | model-deprecation-backcast/WORK_ORDER.md:169 | author_characterization | CLASS_UNSET; PROHIBITION? | No section about the author. No working-style or author-profile
 2026-05-23 | Simulators | move-set/move_set_audit.py:188 | author_characterization | CLASS_UNSET | "reading": "M3 says venue tier drops out because the author is the same. "
 2026-05-23 | Simulators | move-set/samples/move_set_audit.sample.txt:69 | author_characterization | CLASS_UNSET | M3 says venue tier drops out because the author is the same. M5
-2026-05-23 | Simulators | notes/markers/HELD_2026_08_31.md:173 | author_characterization | CLASS_UNSET | method. Kavik's call.
-2026-05-23 | Simulators | notes/markers/HELD_2026_08_31.md:88 | author_characterization | CLASS_UNSET | source      Kavik. Not derived from the literature.
+2026-05-23 | Simulators | notes/markers/HELD_2026_08_31.md:173 | author_characterization | CLASS_UNSET | method. The owner's call.
+2026-05-23 | Simulators | notes/markers/HELD_2026_08_31.md:88 | author_characterization | CLASS_UNSET | source      the owner. Not derived from the literature.
 2026-05-23 | Simulators | quiet-failure/CLAIM_TABLE.md:23 | author_characterization | CLASS_UNSET; PROHIBITION? | | QFA_013 | The order's sentence placing agentic AI infrastructure "at the pre-Tacoma stage: designed to calculated load, no accumulated margin" is carried as DERIVED and scored by nothing here. The a
 2026-05-23 | Simulators | quiet-failure/README.md:29 | author_characterization | CLASS_UNSET; PROHIBITION? | | position | the order places agentic AI infrastructure "at the pre-Tacoma stage: designed to calculated load, no accumulated margin"; the author is an instance of that class. The sentence is carried,
 2026-05-23 | Simulators | quiet-failure/run_all.py:17 | author_characterization | CLASS_UNSET; PROHIBITION? | designed to calculated load, no accumulated margin"; the author is an
 2026-05-23 | Simulators | quiet-failure/samples/run_all.sample.txt:5 | author_characterization | CLASS_UNSET; PROHIBITION? | designed to calculated load, no accumulated margin"; the author is an
-2026-05-23 | Simulators | recommender-confound/WORK_ORDER_02.md:90 | author_characterization | CLASS_UNSET | F repo creation — Kavik's call
-2026-05-23 | Simulators | reporting-chain-loss/WORK_ORDER.md:176 | author_characterization | CLASS_UNSET | PREDICTED DIRECTION (Kavik, stated before the run): reporting rate changes.
-2026-05-23 | Simulators | research-stability-audit/CITATION.cff:6 | author_characterization | CLASS_UNSET | given-names: Kavik
+2026-05-23 | Simulators | recommender-confound/WORK_ORDER_02.md:90 | author_characterization | CLASS_UNSET | F repo creation — the owner's call
+2026-05-23 | Simulators | reporting-chain-loss/WORK_ORDER.md:176 | author_characterization | CLASS_UNSET | PREDICTED DIRECTION (the owner, stated before the run): reporting rate changes.
+2026-05-23 | Simulators | research-stability-audit/CITATION.cff:6 | author_characterization | CLASS_UNSET | given-names: the owner
 2026-05-23 | Simulators | uninstrumented/AUDIT_NOTES.md:3148 | author_characterization | CLASS_UNSET | which is a different claim about the author's state and a stronger one.
-2026-05-23 | Simulators | uninstrumented/AUDIT_NOTES.md:728 | author_characterization | CLASS_UNSET | `[stated by Kavik]`, attached to Q4. First provenance tag inside a
-2026-05-23 | Simulators | uninstrumented/CLAIM_TABLE.md:396 | author_characterization | CLASS_UNSET | | `UNI_035` | `[stated by Kavik]` is the **first provenance tag inside a register entry**, and it is attached to one sub-question — the half the SPLIT IS OPEN section says may leave as a separate case
-2026-05-23 | Simulators | uninstrumented/CLAIM_TABLE.md:421 | author_characterization | CLASS_UNSET | | `UNI_048` | Three `[stated by Kavik]` tags, up from one in Case 013 — the device is now used at scale, and its distribution is informative: the single **untagged** question is the one with an indepe
-2026-05-23 | Simulators | uninstrumented/OPEN_QUESTIONS.md:45 | author_characterization | CLASS_UNSET | *Provenance: the fine-as-threshold reading is stated by Kavik and is
-2026-05-23 | Simulators | uninstrumented/WORK_ORDER_03.md:285 | author_characterization | CLASS_UNSET | OPEN, for Kavik
-2026-05-23 | Simulators | uninstrumented/WORK_ORDER_03.md:74 | author_characterization | CLASS_UNSET | reading is Kavik's. It is not in the literature. Render it as
-2026-05-23 | Simulators | uninstrumented/cases/013compensationloadunattributed.md:91 | author_characterization | CLASS_UNSET | [stated by Kavik] Solutions to this exact problem already exist and are
-2026-05-23 | Simulators | uninstrumented/cases/014offloadingevolutionaryframing.md:117 | author_characterization | CLASS_UNSET | [stated by Kavik] The value in human-AI coupling lies in the
-2026-05-23 | Simulators | uninstrumented/cases/014offloadingevolutionaryframing.md:69 | author_characterization | CLASS_UNSET | [stated by Kavik] "Human evolution led to this point" resolves in
-2026-05-23 | Simulators | uninstrumented/cases/014offloadingevolutionaryframing.md:92 | author_characterization | CLASS_UNSET | [stated by Kavik] The channels co-vary and feed the same outcome.
-2026-05-23 | Simulators | uninstrumented/cases/020attributedagencyarrangement.md:32 | author_characterization | CLASS_UNSET | ## THE SHAPE (Kavik's, extended in conversation)
-2026-05-23 | Simulators | uninstrumented/cases/021sensesubstitutionundeclaredaxis.md:125 | author_characterization | CLASS_UNSET | whether it produces the state. That connection is Kavik's marker and is held as one.
-2026-05-23 | Simulators | uninstrumented/cases/021sensesubstitutionundeclaredaxis.md:71 | author_characterization | CLASS_UNSET | ## WHY THIS MAY FEED THE FEAR STATE (Kavik's, held as a marker)
-2026-05-23 | Simulators | uninstrumented/cases/023borrowedselectionvocabulary.md:122 | author_characterization | CLASS_UNSET | ## THE AMPLIFICATION ARM (Kavik's, held as a marker)
-2026-05-23 | Simulators | uninstrumented/playground/README.md:109 | author_characterization | CLASS_UNSET | Kavik's repositories are running an informal version of M2 right now: published CC0,
-2026-05-23 | Simulators | uninstrumented/samples/case_013_audit.sample.txt:52 | author_characterization | CLASS_UNSET | found in Q4: [stated by Kavik]
-2026-05-23 | Simulators | uninstrumented/samples/case_021_audit.sample.txt:116 | author_characterization | CLASS_UNSET | WHY THIS MAY FEED THE FEAR STATE (Kavik's, held  none
-2026-05-23 | Simulators | uninstrumented/samples/playground_audit.sample.txt:135 | author_characterization | CLASS_UNSET; PROHIBITION? | Kavik's repositories are running an informal version of M2 right now: published CC0, crawler-discoverable, read by models that produce readings. `specimens/2026-08-18-model-A.md` is an M2 run with no 
-2026-05-23 | Simulators | uninstrumented/specimens/INSTANCE_LOG_SURVEY.md:449 | author_characterization | CLASS_UNSET | is which. A20's list is malformed as written (`[Kavik", "Claude", ...` — the
+2026-05-23 | Simulators | uninstrumented/AUDIT_NOTES.md:728 | author_characterization | CLASS_UNSET | `[stated by the owner]`, attached to Q4. First provenance tag inside a
+2026-05-23 | Simulators | uninstrumented/CLAIM_TABLE.md:396 | author_characterization | CLASS_UNSET | | `UNI_035` | `[stated by the owner]` is the **first provenance tag inside a register entry**, and it is attached to one sub-question — the half the SPLIT IS OPEN section says may leave as a separate case
+2026-05-23 | Simulators | uninstrumented/CLAIM_TABLE.md:421 | author_characterization | CLASS_UNSET | | `UNI_048` | Three `[stated by the owner]` tags, up from one in Case 013 — the device is now used at scale, and its distribution is informative: the single **untagged** question is the one with an indepe
+2026-05-23 | Simulators | uninstrumented/OPEN_QUESTIONS.md:45 | author_characterization | CLASS_UNSET | *Provenance: the fine-as-threshold reading is stated by the owner and is
+2026-05-23 | Simulators | uninstrumented/WORK_ORDER_03.md:285 | author_characterization | CLASS_UNSET | OPEN, for the owner
+2026-05-23 | Simulators | uninstrumented/WORK_ORDER_03.md:74 | author_characterization | CLASS_UNSET | reading is the owner's. It is not in the literature. Render it as
+2026-05-23 | Simulators | uninstrumented/cases/013compensationloadunattributed.md:91 | author_characterization | CLASS_UNSET | [stated by the owner] Solutions to this exact problem already exist and are
+2026-05-23 | Simulators | uninstrumented/cases/014offloadingevolutionaryframing.md:117 | author_characterization | CLASS_UNSET | [stated by the owner] The value in human-AI coupling lies in the
+2026-05-23 | Simulators | uninstrumented/cases/014offloadingevolutionaryframing.md:69 | author_characterization | CLASS_UNSET | [stated by the owner] "Human evolution led to this point" resolves in
+2026-05-23 | Simulators | uninstrumented/cases/014offloadingevolutionaryframing.md:92 | author_characterization | CLASS_UNSET | [stated by the owner] The channels co-vary and feed the same outcome.
+2026-05-23 | Simulators | uninstrumented/cases/020attributedagencyarrangement.md:32 | author_characterization | CLASS_UNSET | ## THE SHAPE (the owner's, extended in conversation)
+2026-05-23 | Simulators | uninstrumented/cases/021sensesubstitutionundeclaredaxis.md:125 | author_characterization | CLASS_UNSET | whether it produces the state. That connection is the owner's marker and is held as one.
+2026-05-23 | Simulators | uninstrumented/cases/021sensesubstitutionundeclaredaxis.md:71 | author_characterization | CLASS_UNSET | ## WHY THIS MAY FEED THE FEAR STATE (the owner's, held as a marker)
+2026-05-23 | Simulators | uninstrumented/cases/023borrowedselectionvocabulary.md:122 | author_characterization | CLASS_UNSET | ## THE AMPLIFICATION ARM (the owner's, held as a marker)
+2026-05-23 | Simulators | uninstrumented/playground/README.md:109 | author_characterization | CLASS_UNSET | the owner's repositories are running an informal version of M2 right now: published CC0,
+2026-05-23 | Simulators | uninstrumented/samples/case_013_audit.sample.txt:52 | author_characterization | CLASS_UNSET | found in Q4: [stated by the owner]
+2026-05-23 | Simulators | uninstrumented/samples/case_021_audit.sample.txt:116 | author_characterization | CLASS_UNSET | WHY THIS MAY FEED THE FEAR STATE (the owner's, held  none
+2026-05-23 | Simulators | uninstrumented/samples/playground_audit.sample.txt:135 | author_characterization | CLASS_UNSET; PROHIBITION? | the owner's repositories are running an informal version of M2 right now: published CC0, crawler-discoverable, read by models that produce readings. `specimens/2026-08-18-model-A.md` is an M2 run with no 
+2026-05-23 | Simulators | uninstrumented/specimens/INSTANCE_LOG_SURVEY.md:449 | author_characterization | CLASS_UNSET | is which. A20's list is malformed as written (`[JinnZ2", "Claude", ...` — the
 2026-05-23 | Simulators | AMOC/OPEN_RESEARCH.md:255 | calibration_locus |  | **Falsifier:** The literature shows no consensus on Sv→F mapping (then the calibration remains under-determined, which is itself a finding).
 2026-05-23 | Simulators | AMOC/OPEN_RESEARCH.md:70 | calibration_locus |  | 4. Calibrate the rel_0_1 scale against a reference (e.g., pure quartz sand = 0, peat = 1)
 2026-05-23 | Simulators | CLAUDE.md:1335 | calibration_locus |  | Reference implementation in `src/gdprf/`: `engine.py` (calibration,
@@ -3295,8 +3295,8 @@ by two months.
 2026-09-19 | chain-position-detectability | research/wo-2/inverse-case-search.md:43 | absence_as_knowledge |  | Accordingly, treating MFOQA as a positive case would overstate the evidence. It is neither an undocumented generic recommendation nor a single physical control; it is a close **partial** match whose m
 2026-09-19 | chain-position-detectability | research/wo-2/inverse-case-search.md:75 | absence_as_knowledge |  | | Accident investigations and recommendation records | NTSB investigation reports and CAROL/recommendation material; U.S. Chemical Safety and Hazard Investigation Board recommendation materials; UK ac
 2026-09-19 | chain-position-detectability | research/wo-2/pilot-analysis.md:130 | absence_as_knowledge |  | The validated WO-2 pilot yields **one clear supporting case, seven indeterminate cases, and no affirmative non-supporting case**. Givaudan demonstrates that the proposed structure can be observed in a
-2026-09-19 | chain-position-detectability | AUDIT_NOTES.md:258 | author_characterization | CLASS_UNSET; PROHIBITION? | work orders    no author line; one operator name, once (WO-5: "Kavik, stated before the run")
-2026-09-19 | chain-position-detectability | work-orders/WO-5-hop-distance-and-pre-entry-loss.md:176 | author_characterization | CLASS_UNSET | PREDICTED DIRECTION (Kavik, stated before the run): reporting rate changes.
+2026-09-19 | chain-position-detectability | AUDIT_NOTES.md:258 | author_characterization | CLASS_UNSET; PROHIBITION? | work orders    no author line; one operator name, once (WO-5: "the owner, stated before the run")
+2026-09-19 | chain-position-detectability | work-orders/WO-5-hop-distance-and-pre-entry-loss.md:176 | author_characterization | CLASS_UNSET | PREDICTED DIRECTION (the owner, stated before the run): reporting rate changes.
 2026-09-19 | chain-position-detectability | research/wo-3/evidence/candidate-black-hole.md:43 | calibration_locus |  | | Energy and momentum | **OBSERVED:** calibrated detector strain. **DERIVED:** gravitational-wave interpretation, source association, outward propagation, and crossing of \(B_{1\,ly}\), conditional on
 2026-09-19 | chain-position-detectability | work-orders/WO-6-assessor-assessed-coupling.md:249 | calibration_locus |  | calibration check on the instrument itself.
 2026-09-19 | chain-position-detectability | research/wo-5/source-candidates.json:4723 | contort | OTHER_SENSE? | "title": "Soil biotic and abiotic effects on seedling growth exhibit context‐dependent interactions: evidence from a multi‐country experiment on <i>Pinus contorta</i> invasion",
@@ -3552,8 +3552,8 @@ A first pass keyed on person-nouns plus an is/was predicate returned
     "Accept the findings because the author is a Nobel
       laureate."                                              a TEST FIXTURE
                                                               for a fallacy
-    "[stated by Kavik]"  / "Kavik's rule" / "Core thesis
-      (Kavik)"                                                PROVENANCE of
+    "[stated by the owner]"  / "the owner's rule" / "Core thesis
+      (the owner)"                                                PROVENANCE of
                                                               a claim
 
 None of those describe the person. They were moved out. **A is now 54** and
@@ -3586,13 +3586,13 @@ UNCLEAR.
 These are the sharpest instances: not a byline, a statement about the
 person.
 
-    JinnZ2                     legacy/political_financial_vectors_v9.py   "The Kavik case (driver, salvage partner, building "
-    metabolic-accounting       distributional/strategy.py:35              Empirical framing: when Kavik ran multiple companies, he found that
-    metabolic-accounting       tests/test_institutional.py:198            """Kavik: one neurodivergent member operating at ~3x baseline
-    metabolic-accounting       tests/test_institutional.py:234            # Kavik's realized output is roughly 4.3x the neurotypical's
-    metabolic-accounting       tests/test_institutional.py:238            print(f"\n  kavik realized output:   {kavik_realized:.2f}")
-    metabolic-accounting       tests/test_institutional.py:257            print(f"\n  IF SAME KAVIK WERE FORCED INTO STANDARD INSTITUTION:")
-    metabolic-accounting       tests/test_strategy.py:135                 """Kavik's observation: when he found neurodivergent workers and
+    JinnZ2                     legacy/political_financial_vectors_v9.py   "The owner case (driver, salvage partner, building "
+    metabolic-accounting       distributional/strategy.py:35              Empirical framing: when the owner ran multiple companies, he found that
+    metabolic-accounting       tests/test_institutional.py:198            """the owner: one neurodivergent member operating at ~3x baseline
+    metabolic-accounting       tests/test_institutional.py:234            # the owner's realized output is roughly 4.3x the neurotypical's
+    metabolic-accounting       tests/test_institutional.py:238            print(f"\n  owner realized output:   {owner_realized:.2f}")
+    metabolic-accounting       tests/test_institutional.py:257            print(f"\n  IF SAME OWNER WERE FORCED INTO STANDARD INSTITUTION:")
+    metabolic-accounting       tests/test_strategy.py:135                 """the owner's observation: when he found neurodivergent workers and
 
 ## NOT DELETED. Reported.
 
@@ -3654,11 +3654,11 @@ about this turn:
 
 ## THE CLASSIFIER IS A FLOOR, AND IT MISSED THREE TIMES IN ONE TURN
 
-    thermodynamic-accountability   "Kavik, smaller frame, hands sized for
+    thermodynamic-accountability   "the owner, smaller frame, hands sized for
                                     the access geometry"        -> UNCLEAR
-    Logic-Ferret                   "the meditative practice Kavik
+    Logic-Ferret                   "the meditative practice the owner
                                     described"                  -> UNCLEAR
-    Logic-Ferret / Mathematic-ec.  "Kavik pays attention -- that's why he
+    Logic-Ferret / Mathematic-ec.  "the owner pays attention -- that's why he
                                     can afford uncertainty"     -> UNCLEAR
 
 All three describe the person. None matched a key built from person-nouns
@@ -3684,7 +3684,7 @@ Rows still carrying a personal name in repos not touched by this ruling:
     ----
     212 rows across 15 repos
 
-Most are `[stated by Kavik]` provenance tags and `Kavik's rule` attributions
+Most are `[stated by the owner]` provenance tags and `the owner's rule` attributions
 — **provenance, which the ruling keeps** — but the same reading that found
 three misses above will find more here. **Not touched.** The ruling was on
 CLASS A, the classifier is a floor, and running a fourth mechanical pass over

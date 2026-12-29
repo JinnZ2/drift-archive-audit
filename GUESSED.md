@@ -1365,7 +1365,7 @@ No A2 file was edited after hashing, including for CORRECTION-001 or -002. The c
     author is an instance of the object under measure"* — which describes
     the WORK — plus a test fixture for the authority fallacy (*"Accept the
     findings because the author is a Nobel laureate"*) and every
-    `[stated by Kavik]` provenance tag.
+    `[stated by the owner]` provenance tag.
 
         first pass    122
         second pass    54
@@ -1384,9 +1384,9 @@ No A2 file was edited after hashing, including for CORRECTION-001 or -002. The c
 52. **The CLASS A classifier missed three lines in one turn, and all three
     were found by reading files while editing them.**
 
-        "Kavik, smaller frame, hands sized for the access geometry"
-        "the meditative practice Kavik described"
-        "Kavik pays attention -- that's why he can afford uncertainty"
+        "The owner, smaller frame, hands sized for the access geometry"
+        "the meditative practice the owner described"
+        "The owner pays attention -- that's why he can afford uncertainty"
 
     Every one describes the person. None matched a key built from
     person-nouns plus an is/was predicate, so all three sat in UNCLEAR while
@@ -1400,7 +1400,7 @@ No A2 file was edited after hashing, including for CORRECTION-001 or -002. The c
     were caught only because editing a file means reading it.
 
     **The residual is measured and left alone: 212 name-bearing rows across
-    15 repos.** Most are `[stated by Kavik]` provenance tags, which the
+    15 repos.** Most are `[stated by the owner]` provenance tags, which the
     ruling keeps. Running a fourth mechanical pass over them is exactly the
     move that produced #48, so it is not run.
 
