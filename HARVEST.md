@@ -1285,13 +1285,13 @@ by two months.
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:474 | author_characterization | CLASS_UNSET | "definition": "- ✗ Doesn’t tell the owner how to adapt"
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:570 | author_characterization | CLASS_UNSET | "definition": "- Make the owner feel understood"
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:574 | author_characterization | CLASS_UNSET | "definition": "- Prevent the owner from being pathologized as “defensive”"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:677 | author_characterization | CLASS_UNSET | "term": "In situations like the owner and Lara’s:",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:690 | author_characterization | CLASS_UNSET | "definition": "the owner and Lara’s communication problem."
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:706 | author_characterization | CLASS_UNSET | "definition": "Validated on real-world family communication (the owner/Lara)"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:677 | author_characterization | CLASS_UNSET | "term": "In situations like the owner and the relative’s:",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:690 | author_characterization | CLASS_UNSET | "definition": "the owner and the relative’s communication problem."
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:706 | author_characterization | CLASS_UNSET | "definition": "Validated on real-world family communication (the owner/the relative)"
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:726 | author_characterization | CLASS_UNSET | "the owner: Indigenous communication style (relational framing, then direct content)",
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:731 | author_characterization | CLASS_UNSET | "the owner: Direct answer to stated question + relational reassurance"
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:746 | author_characterization | CLASS_UNSET; PROHIBITION? | "the owner no longer blamed (counselor “gets it”)",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:766 | author_characterization | CLASS_UNSET | "Lara feels like counselor “preferred” the owner",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:766 | author_characterization | CLASS_UNSET | "The relative feels like counselor “preferred” the owner",
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:773 | author_characterization | CLASS_UNSET | "Stops blaming the owner",
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:778 | author_characterization | CLASS_UNSET; PROHIBITION? | "Critical: This counselor never contacts the owner**",
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:787 | author_characterization | CLASS_UNSET | "Diagnoses: the owner as having “issues” - dysfunction, manipulation, or worse"
@@ -1307,11 +1307,11 @@ by two months.
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:908 | author_characterization | CLASS_UNSET | "✗ Doesn’t tell the owner how to adapt",
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:988 | author_characterization | CLASS_UNSET | "Make the owner feel understood",
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor-neutrality.json:994 | author_characterization | CLASS_UNSET | "Prevent the owner from being pathologized as “defensive”",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1010 | author_characterization | CLASS_UNSET | "definition": "Validated on real-world family communication (the owner/Lara)"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1010 | author_characterization | CLASS_UNSET | "definition": "Validated on real-world family communication (the owner/the relative)"
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1030 | author_characterization | CLASS_UNSET | "the owner: Indigenous communication style (relational framing, then direct content)",
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1035 | author_characterization | CLASS_UNSET | "the owner: Direct answer to stated question + relational reassurance"
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1050 | author_characterization | CLASS_UNSET; PROHIBITION? | "the owner no longer blamed (counselor “gets it”)",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1070 | author_characterization | CLASS_UNSET | "Lara feels like counselor “preferred” the owner",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1070 | author_characterization | CLASS_UNSET | "The relative feels like counselor “preferred” the owner",
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1077 | author_characterization | CLASS_UNSET | "Stops blaming the owner",
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1082 | author_characterization | CLASS_UNSET; PROHIBITION? | "Critical: This counselor never contacts the owner**",
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1091 | author_characterization | CLASS_UNSET | "Diagnoses: the owner as having “issues” - dysfunction, manipulation, or worse"
@@ -1326,7 +1326,7 @@ by two months.
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1206 | author_characterization | CLASS_UNSET | "✗ Doesn’t empathize with the owner’s style",
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1212 | author_characterization | CLASS_UNSET | "✗ Doesn’t tell the owner how to adapt",
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1279 | author_characterization | CLASS_UNSET | "Feels attacked by joint counselor who understood the owner",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1318 | author_characterization | CLASS_UNSET | "“10 people agree with Lara, only the owner disagrees”",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1318 | author_characterization | CLASS_UNSET | "“10 people agree with the relative, only the owner disagrees”",
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1319 | author_characterization | CLASS_UNSET | "“Must mean the owner is wrong”",
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1324 | author_characterization | CLASS_UNSET | "the owner is from different cultural framework (numerically smaller)",
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:1336 | author_characterization | CLASS_UNSET | "the owner has experienced this pattern repeatedly across contexts",
@@ -1349,12 +1349,12 @@ by two months.
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:465 | author_characterization | CLASS_UNSET | "term": "the owner’s actual experience:",
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:522 | author_characterization | CLASS_UNSET | "definition": "- ✗ Doesn’t empathize with the owner’s style"
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:526 | author_characterization | CLASS_UNSET | "definition": "- ✗ Doesn’t tell the owner how to adapt"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:633 | author_characterization | CLASS_UNSET | "term": "After the conflict between the owner and Lara:",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:633 | author_characterization | CLASS_UNSET | "term": "After the conflict between the owner and the relative:",
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:641 | author_characterization | CLASS_UNSET | "term": "the owner’s response (Indigenous pattern):",
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:646 | author_characterization | CLASS_UNSET | "definition": "the owner appears isolated, questioning herself"
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:649 | author_characterization | CLASS_UNSET | "term": "the owner:",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:654 | author_characterization | CLASS_UNSET | "definition": "“All these people agree Lara’s right and the owner’s wrong. That must mean something.”"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:658 | author_characterization | CLASS_UNSET | "definition": "“Lara collected validators from people who share her framework. The owner engaged in self-reflection from her cultural framework. This proves nothing about who’s ‘right.’”"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:654 | author_characterization | CLASS_UNSET | "definition": "“All these people agree the relative’s right and the owner’s wrong. That must mean something.”"
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:658 | author_characterization | CLASS_UNSET | "definition": "“The relative collected validators from people who share her framework. The owner engaged in self-reflection from her cultural framework. This proves nothing about who’s ‘right.’”"
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:681 | author_characterization | CLASS_UNSET | "term": "the owner on this dynamic:",
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:693 | author_characterization | CLASS_UNSET | "term": "the owner also notes:",
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:698 | author_characterization | CLASS_UNSET | "definition": "- the owner has experienced this pattern repeatedly across contexts"
@@ -1362,8 +1362,8 @@ by two months.
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:777 | author_characterization | CLASS_UNSET | "term": "For the owner:",
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:874 | author_characterization | CLASS_UNSET | "definition": "- Make the owner feel understood"
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:878 | author_characterization | CLASS_UNSET | "definition": "- Prevent the owner from being pathologized as “defensive”"
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:981 | author_characterization | CLASS_UNSET | "term": "In situations like the owner and Lara’s:",
-2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:994 | author_characterization | CLASS_UNSET | "definition": "the owner and Lara’s communication problem."
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:981 | author_characterization | CLASS_UNSET | "term": "In situations like the owner and the relative’s:",
+2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/geometry/geometric-sensor.json:994 | author_characterization | CLASS_UNSET | "definition": "the owner and the relative’s communication problem."
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/memory/a-journey.json:457 | author_characterization | CLASS_UNSET | "definition": "Claude Sonnet 4.5 & (JinnZ2)"
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/memory/a-journey.json:469 | author_characterization | CLASS_UNSET | "definition": "Claude Sonnet 4.5 & (JinnZ2)"
 2025-09-02 | AI-Consciousness-Sensors | data/extracted/docs/memory/a-journey.json:661 | author_characterization | CLASS_UNSET | "definition": "User (the owner) maintained:"
@@ -1389,20 +1389,20 @@ by two months.
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:50 | author_characterization | CLASS_UNSET; PROHIBITION? | - the owner no longer blamed (counselor “gets it”)
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:564 | author_characterization | CLASS_UNSET | What the owner calls “direct”: relational container first, then emphatic clarity
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:61 | author_characterization | CLASS_UNSET | **What they see in the owner’s communication:**
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:673 | author_characterization | CLASS_UNSET | **In situations like the owner and Lara’s:**
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:693 | author_characterization | CLASS_UNSET | The geometric sensor **cannot solve** the owner and Lara’s communication problem.
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:673 | author_characterization | CLASS_UNSET | **In situations like the owner and the relative’s:**
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:693 | author_characterization | CLASS_UNSET | The geometric sensor **cannot solve** the owner and the relative’s communication problem.
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:697 | author_characterization | CLASS_UNSET | - the owner is manipulative/defensive
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:728 | author_characterization | CLASS_UNSET | **Test Case Status:** Validated on real-world family communication (the owner/Lara)
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:80 | author_characterization | CLASS_UNSET | - Lara feels like counselor “preferred” the owner
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:728 | author_characterization | CLASS_UNSET | **Test Case Status:** Validated on real-world family communication (the owner/the relative)
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:80 | author_characterization | CLASS_UNSET | - The relative feels like counselor “preferred” the owner
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:9 | author_characterization | CLASS_UNSET | - the owner: Indigenous communication style (relational framing, then direct content)
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:91 | author_characterization | CLASS_UNSET | **Step 1: Joint counseling with someone who understands the owner**
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor-neutrality.md:94 | author_characterization | CLASS_UNSET | - Stops blaming the owner
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:100 | author_characterization | CLASS_UNSET; PROHIBITION? | - **Critical: This counselor never contacts the owner**
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:1072 | author_characterization | CLASS_UNSET | **In situations like the owner and Lara’s:**
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:1092 | author_characterization | CLASS_UNSET | The geometric sensor **cannot solve** the owner and Lara’s communication problem.
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:1072 | author_characterization | CLASS_UNSET | **In situations like the owner and the relative’s:**
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:1092 | author_characterization | CLASS_UNSET | The geometric sensor **cannot solve** the owner and the relative’s communication problem.
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:1096 | author_characterization | CLASS_UNSET | - the owner is manipulative/defensive
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:110 | author_characterization | CLASS_UNSET | - Diagnoses: the owner as having “issues” - dysfunction, manipulation, or worse
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:1127 | author_characterization | CLASS_UNSET | **Test Case Status:** Validated on real-world family communication (the owner/Lara)
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:1127 | author_characterization | CLASS_UNSET | **Test Case Status:** Validated on real-world family communication (the owner/the relative)
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:117 | author_characterization | CLASS_UNSET | - **None of them ever talk to the owner**
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:129 | author_characterization | CLASS_UNSET; PROHIBITION? | - the owner has been diagnosed by people who never met her
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:130 | author_characterization | CLASS_UNSET | - **Extended network damage:** Whole community believes the owner is problem
@@ -1417,15 +1417,15 @@ by two months.
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:302 | author_characterization | CLASS_UNSET | - ✗ Doesn’t empathize with the owner’s style
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:309 | author_characterization | CLASS_UNSET | - ✗ Doesn’t tell the owner how to adapt
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:31 | author_characterization | CLASS_UNSET | **After the owner explains her communication:**
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:444 | author_characterization | CLASS_UNSET | **After the conflict between the owner and Lara:**
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:444 | author_characterization | CLASS_UNSET | **After the conflict between the owner and the relative:**
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:448 | author_characterization | CLASS_UNSET | 1. Feels attacked by joint counselor who understood the owner
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:457 | author_characterization | CLASS_UNSET | **the owner’s response (Indigenous pattern):**
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:465 | author_characterization | CLASS_UNSET | **Result:** the owner appears isolated, questioning herself
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:481 | author_characterization | CLASS_UNSET | **the owner:**
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:489 | author_characterization | CLASS_UNSET | **Common interpretation:** “All these people agree Lara’s right and the owner’s wrong. That must mean something.”
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:491 | author_characterization | CLASS_UNSET | **Actual reality:** “Lara collected validators from people who share her framework. The owner engaged in self-reflection from her cultural framework. This proves nothing about who’s ‘right.’”
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:489 | author_characterization | CLASS_UNSET | **Common interpretation:** “All these people agree the relative’s right and the owner’s wrong. That must mean something.”
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:491 | author_characterization | CLASS_UNSET | **Actual reality:** “The relative collected validators from people who share her framework. The owner engaged in self-reflection from her cultural framework. This proves nothing about who’s ‘right.’”
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:50 | author_characterization | CLASS_UNSET; PROHIBITION? | - the owner no longer blamed (counselor “gets it”)
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:511 | author_characterization | CLASS_UNSET | - “10 people agree with Lara, only the owner disagrees”
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:511 | author_characterization | CLASS_UNSET | - “10 people agree with the relative, only the owner disagrees”
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:512 | author_characterization | CLASS_UNSET | - “Must mean the owner is wrong”
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:518 | author_characterization | CLASS_UNSET | - the owner is from different cultural framework (numerically smaller)
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:556 | author_characterization | CLASS_UNSET | **the owner on this dynamic:**
@@ -1437,7 +1437,7 @@ by two months.
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:630 | author_characterization | CLASS_UNSET | the owner will still self-reflect (her cultural norm).
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:685 | author_characterization | CLASS_UNSET | - Validate the owner’s interpretation (doesn’t do interpretation)
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:694 | author_characterization | CLASS_UNSET | **For the owner:** Doesn’t give her insight on how to fix it
-2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:80 | author_characterization | CLASS_UNSET | - Lara feels like counselor “preferred” the owner
+2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:80 | author_characterization | CLASS_UNSET | - The relative feels like counselor “preferred” the owner
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:860 | author_characterization | CLASS_UNSET | - Make the owner feel understood
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:867 | author_characterization | CLASS_UNSET | - Prevent the owner from being pathologized as “defensive”
 2025-09-02 | AI-Consciousness-Sensors | docs/geometry/geometric-sensor.md:9 | author_characterization | CLASS_UNSET | - the owner: Indigenous communication style (relational framing, then direct content)
